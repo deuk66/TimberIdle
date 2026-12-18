@@ -8047,3 +8047,4 @@ Total: 33.404800 ms (FindLiveObjects: 1.756300 ms CreateObjectMapping: 0.565000 
 Asset Pipeline Refresh (id=9192f2886e4c4e04abee718b25a389b3): Total: 0.035 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 Asset Pipeline Refresh (id=0153168b64b8356438ffab03618be214): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 Asset Pipeline Refresh (id=3800423c5a6f3de499d462843b7d13bd): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
