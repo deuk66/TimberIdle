@@ -1,0 +1,37 @@
+
+Server arguments:
+  --memory-size 1073741824
+  --shared-postfix be4921d23e1adcf38a221cc20f6de98b
+  --working-directory Library/DataStore
+  --silent-console
+  --shutdown-grace 0
+  --client-process-check 0
+  --uds-log-file C:/deuk66/unity/tree idle final1/tree idle1013/Logs/UDS-Service.log
+  --debug-log 2
+  -name
+  Unity.DataStore
+
+Initialising UDS system complete:
+  - System type: Service
+  - Resource namespace: be4921d23e1adcf38a221cc20f6de98b
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+Starting Unity Data Store Application
+[Error] Failed to remove data for hash 7e7143bdecbb2e2a1cc10667221f3eae. Failure received from service
+0x00007ff73e19c665 (Unity.DataStore) uds_wait_handle_complete
+0x00007ff73e15fe85 (Unity.DataStore) uds_cleanup
+0x00007ff73e14ee6f (Unity.DataStore) 
+0x00007ff73e1500bd (Unity.DataStore) 
+0x00007ff73e137395 (Unity.DataStore) 
+0x00007ff73e13681a (Unity.DataStore) 
+0x00007ff73e136aff (Unity.DataStore) 
+0x00007ff73e1328b5 (Unity.DataStore) 
+0x00007ff73e1b80e4 (Unity.DataStore) uds_wait_handle_complete
+0x00007ffc3a16dda7 (KERNEL32) BaseThreadInitThunk
+0x00007ffc3a9d9c6c (ntdll) RtlUserThreadStart
+
+Unity Data Store Application Complete
+[Warning] Shutting down service while there are still connected clients, client count = 2
+Shut down UDS service system complete
