@@ -58,3 +58,5 @@ Starting Unity Data Store Application
 0x00007ffe3eb4dda7 (KERNEL32) BaseThreadInitThunk
 0x00007ffe3f619c6c (ntdll) RtlUserThreadStart
 
+Unity Data Store Application Complete
+Shut down UDS service system complete

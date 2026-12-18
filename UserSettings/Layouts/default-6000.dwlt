@@ -19,7 +19,7 @@ MonoBehaviour:
     width: 1920
     height: 989
   m_ShowMode: 4
-  m_Title: Inspector
+  m_Title: Hierarchy
   m_RootView: {fileID: 11}
   m_MinSize: {x: 875, y: 498}
   m_MaxSize: {x: 10000, y: 10000}
@@ -176,7 +176,7 @@ MonoBehaviour:
   m_MinSize: {x: 400, y: 112}
   m_MaxSize: {x: 32384, y: 16192}
   vertical: 0
-  controlID: 23
+  controlID: 52
   draggingID: 0
 --- !u!114 &8
 MonoBehaviour:
@@ -301,7 +301,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 0
+    y: 43
     width: 1920
     height: 36
   m_SerializedDataModeController:
@@ -565,6 +565,20 @@ MonoBehaviour:
       layout: 4
       size: {x: 0, y: 0}
       sizeOverridden: 0
+    - dockPosition: 1
+      containerId: overlay-toolbar__top
+      displayed: 0
+      id: Pipeline/Server
+      index: 9
+      contents: '{"m_Layout":4,"m_Collapsed":false,"m_Folded":false,"m_Floating":false,"m_FloatingSnapOffset":{"x":0.0,"y":0.0},"m_SnapOffsetDelta":{"x":0.0,"y":0.0},"m_FloatingSnapCorner":0,"m_Size":{"x":0.0,"y":0.0},"m_SizeOverridden":false}'
+      floating: 0
+      collapsed: 0
+      snapOffset: {x: 0, y: 0}
+      snapOffsetDelta: {x: 0, y: 0}
+      snapCorner: 0
+      layout: 4
+      size: {x: 0, y: 0}
+      sizeOverridden: 0
     m_ContainerData:
     - containerId: overlay-toolbar__top
       scrollOffset: 0
@@ -597,7 +611,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 502
+    y: 557
     width: 873
     height: 429
   m_SerializedDataModeController:
@@ -702,7 +716,7 @@ MonoBehaviour:
   m_Pos:
     serializedVersion: 2
     x: 0
-    y: 24
+    y: 79
     width: 873
     height: 452
   m_SerializedDataModeController:
@@ -1272,7 +1286,7 @@ MonoBehaviour:
   m_Rotation:
     m_Target: {x: 0.06408772, y: -0.91119856, z: 0.37647936, w: 0.15508676}
     speed: 2
-    m_Value: {x: 0, y: 0, z: 0, w: 1}
+    m_Value: {x: 0.064082, y: -0.9111172, z: 0.37644574, w: 0.15507291}
   m_Size:
     m_Target: 12.155406
     speed: 2
@@ -1280,7 +1294,7 @@ MonoBehaviour:
   m_Ortho:
     m_Target: 0
     speed: 2
-    m_Value: 1
+    m_Value: 0
   m_CameraSettings:
     m_Speed: 1.0050001
     m_SpeedNormalized: 0.50000006
@@ -1338,8 +1352,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Project\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1157
-    y: 24
+    x: 1156
+    y: 79
     width: 448
     height: 907
   m_SerializedDataModeController:
@@ -1368,7 +1382,7 @@ MonoBehaviour:
     m_SkipHidden: 1
     m_SearchArea: 1
     m_Folders:
-    - Assets/model
+    - Assets
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -1379,7 +1393,7 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 64
   m_LastFolders:
-  - Assets/model
+  - Assets
   m_LastFoldersGridSize: -1
   m_LastProjectPath: C:\deuk66\unity\tree idle final1\tree idle1013
   m_LockTracker:
@@ -1388,15 +1402,15 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_rawData: 1099511655936
+    - m_rawData: 1099511659029
     m_LastClickedID:
-      m_rawData: 1099511655936
+      m_rawData: 1099511659029
     m_ExpandedIDs:
     - m_rawData: 0
+    - m_rawData: 6442450943
     - m_rawData: 1099511659029
     - m_rawData: 1099511660870
     - m_rawData: 1099511660871
-    - m_rawData: 1099511660872
     - m_rawData: 1099511660873
     - m_rawData: 1099511660874
     - m_rawData: 1099511660875
@@ -1418,6 +1432,8 @@ MonoBehaviour:
     - m_rawData: 1099511660891
     - m_rawData: 1099511660892
     - m_rawData: 1099511660893
+    - m_rawData: 1099511661340
+    - m_rawData: 1099511661387
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1503,10 +1519,9 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs:
-    - m_rawData: 1099511665729
+    m_SelectedInstanceIDs: []
     m_LastClickedEntityId:
-      m_rawData: 1099511665729
+      m_rawData: 0
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs:
     - m_rawData: 0
@@ -1561,8 +1576,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Hierarchy\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 875
-    y: 24
+    x: 874
+    y: 79
     width: 280
     height: 907
   m_SerializedDataModeController:
@@ -1582,7 +1597,7 @@ MonoBehaviour:
     m_DynamicPanelBehaviorModified: 0
   m_ViewState:
     ValidContent: 10
-    ViewModelState: 7adaee72040000001c0000006c0000000200000002000000ffffffff2212f54802000000180000000100000076fa4866010000002c00000001000000a84674068735bb4c84ec4db203183e2ebf050000000900000100000002000000c48abb45000000000000000000000000a84674068735bb4c84ec4db203183e2ee56900000003000000000000y
+    ViewModelState: 7adaee72040000001c0000006c0000000200000002000000ffffffff2212f54802000000180000000100000076fa4866010000002c000000010000000000000000000000000000000000000030870000001d0000010000000000000000000000000000000000000000000000000000000000000000000000000000003e870000001d000000000000y
     SearchText: 
     Columns:
     - ColumnId: Visibility
@@ -1642,8 +1657,8 @@ MonoBehaviour:
     m_TextWithWhitespace: "Inspector\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 1607
-    y: 24
+    x: 1606
+    y: 79
     width: 313
     height: 907
   m_SerializedDataModeController:
