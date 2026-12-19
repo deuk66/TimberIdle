@@ -180,6 +180,7 @@ git diff -- Assets/PlayerManger.cs Assets/GameManager2.cs Assets/PlayerUpgrades.
 
 - 當前分支：`LLM_version`。
 - Local HEAD／`origin/LLM_version`：`45e45bb`；tracking 已同步，工作樹不乾淨。
+- 本輪程式 commit：`1cf2b9f`（提交前快照；本節更新後將再建立接手紀錄提交）。
 - 存檔僅供測試；可自由修改存檔與遊戲進度並直接遊玩，無須事後還原。
 - Unity：`6000.6.3f1`；Unity Pipeline 已連線；Editor ready、編譯完成、場景未 dirty。
 - 已完成：Axing 作為視覺子物件接入；`status=0/1/2` 驅動 Animator；Animator Root Motion 關閉。
