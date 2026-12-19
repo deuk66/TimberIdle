@@ -159,3 +159,12 @@ git diff -- Assets/PlayerManger.cs Assets/GameManager2.cs Assets/PlayerUpgrades.
 - `Player_World1_1` 已找到 1 個 `AxingStickCharacter`、1 個 Animator，`applyRootMotion=false`，當前 `status=1`（Run）。
 - 尚需逐一確認剩餘複製玩家的 Axing數量；目前已確認腳本可返回 4 位玩家，但這輪 Console 日誌需完整抽取剩餘記錄。
 - 無法將場景驗證視為完整完成前，不新增場景 Prefab 序列化欄位綁定。
+
+## Axe 修正進度
+
+- 根因已確認：原 Axing Prefab 的巢狀斧頭 source GUID `58ff9614239dedc40bfb5eecc596d16f` 不存在，Runtime 顯示 `Missing Prefab`。
+- 已複製現有可用模型 `Assets/3D Models/Props/Weapons/Axe/Mesh/Axe.FBX` 到 `Assets/Resources/StickModel/Axe_v1.FBX`。
+- `PlayerManger.EnsureVisibleAxe()` 現會移除 Missing/Axe_v1 缺失節點、尋找 RightHand、載入 Resources Axe 並掛到右手。
+- Unity 重新編譯成功；冷啟動 GameScene 驗證 `Player_World1_1` 已有 1 個 `Axe_v1_Visible`，Missing Prefab 計數為 0。
+- 已退出 Play Mode，GameScene 未 dirty，Editor auto tick 已恢復關閉。
+- 待驗證：解鎖世界與額外玩家複製後的斧頭可見性、砍樹動畫切換與最終樹／斧頭位移。

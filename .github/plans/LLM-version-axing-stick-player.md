@@ -76,3 +76,11 @@
 - 已確認 Unity 編譯成功，Axing 視覺整合能讓玩家執行。
 - 已確認 `GameScene` Runtime 找到 4 位 `PlayerManger`；目前第一位玩家只有 1 個 Axing 子物件、Animator 正常、Root Motion 關閉。
 - 執行驗證交由使用者在 Unity Editor 完成：逐一確認複製玩家、動畫狀態、砍樹轉換、移動、房屋隱藏與根位移。
+
+**Axe progress**
+
+- `[completed]` 已確認原巢狀 `Axe_v1` source GUID 缺失，並修正為現有 `Axe.FBX` Resources 資產。
+- `[completed]` `PlayerManger` 已自動移除 Missing Prefab 節點並掛載可見斧頭到 RightHand。
+- `[completed]` Unity 編譯與冷啟動 Runtime 驗證成功；第一世界玩家可見斧頭且無 Missing 節點。
+- `[pending]` 解鎖世界與額外玩家複製後的斧頭可見性。
+- `[pending]` 砍樹動畫、斧頭位移與最終視覺調整。

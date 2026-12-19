@@ -689,10 +689,66 @@ public class PlayerManger : MonoBehaviour
         {
             DestroyOldFallbackModels();
             SetupCharacterAnimation(axing.gameObject);
+            EnsureVisibleAxe(axing);
             return;
         }
 
         CreateFallbackModel();
+    }
+
+    private void EnsureVisibleAxe(Transform axing)
+    {
+        foreach (Transform child in axing.GetComponentsInChildren<Transform>(true))
+        {
+            if (child == null || child == axing)
+            {
+                continue;
+            }
+
+            if (child.name.Contains("Axe_v1") || child.name.Contains("Missing Prefab"))
+            {
+                DestroyImmediate(child.gameObject);
+            }
+        }
+
+        Transform rightHand = axing.Find("Root/Hips/Spine/Spine1/Spine2/RightShoulder/RightArm/RightForeArm/RightHand") ??
+            axing.Find("RightHand");
+
+        if (rightHand == null)
+        {
+            foreach (Transform child in axing.GetComponentsInChildren<Transform>(true))
+            {
+                if (child.name == "RightHand")
+                {
+                    rightHand = child;
+                    break;
+                }
+            }
+        }
+
+        if (rightHand == null)
+        {
+            Debug.LogWarning("Axing right hand could not be found; axe will not be attached.", this);
+            return;
+        }
+
+        if (rightHand.Find("Axe_v1_Visible") != null)
+        {
+            return;
+        }
+
+        GameObject axePrefab = Resources.Load<GameObject>("StickModel/Axe_v1");
+        if (axePrefab == null)
+        {
+            Debug.LogWarning("Visible Axe_v1 asset could not be loaded.", this);
+            return;
+        }
+
+        GameObject visibleAxe = Instantiate(axePrefab, rightHand, false);
+        visibleAxe.name = "Axe_v1_Visible";
+        visibleAxe.transform.localPosition = new Vector3(-0.02241192f, 0.02f, 0.0008436713f);
+        visibleAxe.transform.localRotation = new Quaternion(0.54881495f, -0.48060298f, 0.49154294f, 0.47561383f);
+        visibleAxe.transform.localScale = Vector3.one;
     }
 
     private void DestroyOldFallbackModels()
