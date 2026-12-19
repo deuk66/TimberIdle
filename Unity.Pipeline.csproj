@@ -59,8 +59,8 @@
   <ItemGroup>
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\PipelineService\PipelineServiceDescriptor\RuntimeInstanceDescriptor.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Compilation\EvalCodeCompiler.cs" />
-    <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\PipelineService\PipelineProtocolTransport\PipelineProtocolSession.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Scripting\WaitTimeoutException.cs" />
+    <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\PipelineService\PipelineProtocolTransport\PipelineProtocolSession.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\CommandExecution\CommandExecutor\CommandUnavailableException.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Commands\ConsoleCommand.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Common\CommandNames.cs" />
@@ -171,8 +171,8 @@
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Models\BugReportArgsResponse.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\PlayerSupport\FrameStatsSampler.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Models\ConsoleLogEntry.cs" />
-    <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Models\TestResult.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\CommandExecution\CommandExecutor\ICommandExecutor.cs" />
+    <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Models\TestResult.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Scripting\Wait.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\MethodReload\MethodReloadBaseline.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Compilation\UnityApiCollector.cs" />
