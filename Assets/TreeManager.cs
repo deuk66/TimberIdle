@@ -629,6 +629,11 @@ public class TreeManager : MonoBehaviour
 
                 Vector3 offset = player.transform.position - tree.RestPosition;
                 offset.y = 0f;
+                float diagonalTolerance = 0.15f;
+                if (Mathf.Abs(offset.x) > diagonalTolerance && Mathf.Abs(offset.z) > diagonalTolerance)
+                {
+                    continue;
+                }
                 float distance = offset.sqrMagnitude;
                 if (distance <= nearestDistance)
                 {

@@ -176,16 +176,21 @@ git diff -- Assets/PlayerManger.cs Assets/GameManager2.cs Assets/PlayerUpgrades.
 - Runtime 已讀到實際材質：Wood `RGBA(0.380, 0.160, 0.055, 1)`、Metal `RGBA(0.580, 0.580, 0.600, 1)`。
 - 下一步：確認點擊斧頭時的 warning 內容；若仍有 Unity Missing Prefab／legacy asset warning，再提供完整 Console 訊息。
 
-## 最新權威快照（2026-12-19）
+## 最新權威快照（2026-12-19，最新即時核對）
 
 - 當前分支：`LLM_version`。
-- Local HEAD：`9a55e50`；`origin/LLM_version`：`56c414f`；本地領先 5 個提交。
-- 最新程式提交：`9a55e50` `fix: axe colors`。
-- 已完成：Axing 作為視覺子物件接入；移除 KayKit PlayableGraph；`status=0/1/2` 驅動 Animator；Root Motion 關閉。
-- 已完成：移除缺失巢狀 Axe GUID，改用 `Axe.FBX`；自動掛到 RightHand；移除 Missing Prefab 節點。
-- 已完成：Wood/Metal 材質修正為 URP Lit；Runtime 已確認棕色 Wood 與銀灰 Metal。
-- 已驗證：C# 編譯成功；第一世界玩家冷啟動已有可見斧頭且無 Missing Prefab；角色移動與無漂移正常。
-- 尚待確認：解鎖世界與額外玩家複製後的斧頭；砍樹姿勢與斧頭位移；點擊斧頭時警告的完整訊息。
-- 場景：`menu.unity` 與 `GameScene.unity` 目前均無 diff；兩場景未隨本輪工作保存。
-- 不提交：`Logs/`、UserSettings、ProjectSettings 中的 Unity 執行產物或既有設定修改。
-- 下一步：先取得點擊斧頭的完整 Warning；再確認多世界／額外玩家複製；最後跑編譯與 Play Mode 最終驗證。
+- Local HEAD／`origin/LLM_version`：`45e45bb`；tracking 已同步，工作樹不乾淨。
+- 存檔僅供測試；可自由修改存檔與遊戲進度並直接遊玩，無須事後還原。
+- Unity：`6000.6.3f1`；Unity Pipeline 已連線；Editor ready、編譯完成、場景未 dirty。
+- 已完成：Axing 作為視覺子物件接入；`status=0/1/2` 驅動 Animator；Animator Root Motion 關閉。
+- 已完成：移除缺失巢狀 Axe GUID，改用 `Axe_v1.FBX`；自動掛到 RightHand；移除 Missing Prefab 節點。
+- 已完成：Wood/Metal 材質修正為 URP Lit；Runtime 冷啟動驗證可見斧頭。
+- 本輪砍樹修正：`PlayerManger.TryStartChopping()` 強制正交相鄰格及四方向朝向；拒絕 X/Y 同時偏一格的斜位；結束砍樹後恢復開始前朝向。
+- 本輪砍樹修正：`TreeManager.AssignNearbyTreesToPlayers()` 不再把斜格樹木交給砍樹流程。
+- 驗證：C# `script recompile --wait` 完成，無編譯錯誤；Play Mode 中第一世界玩家實際進入 `砍伐樹木 (8,10)`、`IsChopping=true`、`status=2`、目前 clip 為 `mixamo.com`。
+- 暫不提交：本輪已回復錯誤的 Pickaxing Controller 換檔嘗試，Resources Controller 回復原本 Mixamo `mixamo.com` clip。
+- 未確認：目前截圖仍需使用者確認角色／斜向姿勢是否已消失；若仍有右斜，下一步可調整已加入的 `choppingYawOffset`，不要再修改對話或路徑邏輯。
+- 即時 Console ground truth：`compilationFailed=false`；新一次砍樹驗證沒有新增編譯錯誤或 Warning；舊歷史 buffer 可有既往 warning，不與新測試混淆。
+- 場景：本輪 Play Mode 結束後未保存場景差異。
+- 不提交：`Logs/`、`UserSettings/`、無關 `ProjectSettings/`、既有 `.vscode/settings.json` 或其他使用者工作目錄變更。
+- 下一步：使用者確認最新截圖；若右斜仍存在，再對 `choppingYawOffset` 做少量校準並重跑一次 砍樹截圖／status 驗證。

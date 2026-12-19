@@ -20,6 +20,7 @@ public class PlayerManger : MonoBehaviour
     [SerializeField] private Vector3 axingLocalPosition = Vector3.zero;
     [SerializeField] private Vector3 axingLocalEulerAngles = Vector3.zero;
     [SerializeField] private Vector3 axingLocalScale = Vector3.one;
+    [SerializeField] private float choppingYawOffset = 0f;
 
     private GameManager gameManager;
     private TreeManager treeManager;
@@ -36,6 +37,7 @@ public class PlayerManger : MonoBehaviour
     private bool isJumping;
     private bool isChopping;
     private float chopTimeRemaining;
+    private Quaternion choppingBaseRotation;
     private bool isReturningToStorage;
     private int carriedWood;
     private float carryCapacityMultiplier = 1f;
@@ -265,10 +267,31 @@ public class PlayerManger : MonoBehaviour
 
         Vector3 chopDirection = targetPosition - transform.position;
         chopDirection.y = 0f;
-        if (chopDirection.sqrMagnitude > 0f)
+        if (chopDirection.sqrMagnitude <= 0f)
         {
-            transform.rotation = Quaternion.LookRotation(chopDirection);
+            return false;
         }
+
+        float absX = Mathf.Abs(chopDirection.x);
+        float absZ = Mathf.Abs(chopDirection.z);
+        float diagonalTolerance = 0.15f;
+        if (absX > diagonalTolerance && absZ > diagonalTolerance)
+        {
+            return false;
+        }
+
+        Vector3 snappedDirection;
+        if (absX >= absZ)
+        {
+            snappedDirection = new Vector3(Mathf.Sign(chopDirection.x), 0f, 0f);
+        }
+        else
+        {
+            snappedDirection = new Vector3(0f, 0f, Mathf.Sign(chopDirection.z));
+        }
+
+        choppingBaseRotation = transform.rotation;
+        transform.rotation = Quaternion.LookRotation(snappedDirection) * Quaternion.Euler(0f, choppingYawOffset, 0f);
 
         isChopping = true;
         chopTimeRemaining = duration;
@@ -281,6 +304,7 @@ public class PlayerManger : MonoBehaviour
 
         if (chopTimeRemaining <= 0f)
         {
+            transform.rotation = choppingBaseRotation;
             isChopping = false;
         }
     }
