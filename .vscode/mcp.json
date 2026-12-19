@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "unity": {
+      "type": "stdio",
+      "command": "C:\\Users\\benny\\AppData\\Local\\Microsoft\\WindowsApps\\unity.exe",
+      "args": [
+        "mcp",
+        "--tool-groups"
+      ]
+    }
+  }
+}

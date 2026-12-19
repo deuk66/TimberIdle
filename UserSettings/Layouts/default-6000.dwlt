@@ -20,112 +20,11 @@ MonoBehaviour:
     height: 989
   m_ShowMode: 4
   m_Title: Game
-  m_RootView: {fileID: 5}
+  m_RootView: {fileID: 11}
   m_MinSize: {x: 875, y: 498}
   m_MaxSize: {x: 10000, y: 10000}
   m_Maximized: 1
 --- !u!114 &2
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: GameView
-  m_EditorClassIdentifier: 
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 478
-    width: 874
-    height: 455
-  m_MinSize: {x: 201, y: 226}
-  m_MaxSize: {x: 4001, y: 4026}
-  m_ActualView: {fileID: 13}
-  m_Panes:
-  - {fileID: 13}
-  m_Selected: 0
-  m_LastSelected: 0
---- !u!114 &3
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: ProjectBrowser
-  m_EditorClassIdentifier: 
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 1156
-    y: 0
-    width: 450
-    height: 933
-  m_MinSize: {x: 232, y: 276}
-  m_MaxSize: {x: 10002, y: 10026}
-  m_ActualView: {fileID: 15}
-  m_Panes:
-  - {fileID: 15}
-  m_Selected: 0
-  m_LastSelected: 0
---- !u!114 &4
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12042, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children: []
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 969
-    width: 1920
-    height: 20
-  m_MinSize: {x: 0, y: 0}
-  m_MaxSize: {x: 0, y: 0}
---- !u!114 &5
-MonoBehaviour:
-  m_ObjectHideFlags: 52
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 0}
-  m_Enabled: 1
-  m_EditorHideFlags: 1
-  m_Script: {fileID: 12008, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  m_Children:
-  - {fileID: 6}
-  - {fileID: 11}
-  - {fileID: 4}
-  m_Position:
-    serializedVersion: 2
-    x: 0
-    y: 0
-    width: 1920
-    height: 989
-  m_MinSize: {x: 875, y: 300}
-  m_MaxSize: {x: 10000, y: 10000}
-  m_UseTopView: 1
-  m_TopViewHeight: 36
-  m_UseBottomView: 1
-  m_BottomViewHeight: 20
---- !u!114 &6
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -147,7 +46,7 @@ MonoBehaviour:
   m_MinSize: {x: 50, y: 50}
   m_MaxSize: {x: 4000, y: 4000}
   m_ActualView: {fileID: 12}
---- !u!114 &7
+--- !u!114 &3
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -173,7 +72,7 @@ MonoBehaviour:
   - {fileID: 14}
   m_Selected: 0
   m_LastSelected: 0
---- !u!114 &8
+--- !u!114 &4
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -186,8 +85,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Children:
-  - {fileID: 7}
-  - {fileID: 2}
+  - {fileID: 3}
+  - {fileID: 8}
   m_Position:
     serializedVersion: 2
     x: 0
@@ -199,7 +98,7 @@ MonoBehaviour:
   vertical: 1
   controlID: 23
   draggingID: 0
---- !u!114 &9
+--- !u!114 &5
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -225,7 +124,7 @@ MonoBehaviour:
   - {fileID: 16}
   m_Selected: 0
   m_LastSelected: 0
---- !u!114 &10
+--- !u!114 &6
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -251,7 +150,7 @@ MonoBehaviour:
   - {fileID: 17}
   m_Selected: 0
   m_LastSelected: 0
---- !u!114 &11
+--- !u!114 &7
 MonoBehaviour:
   m_ObjectHideFlags: 52
   m_CorrespondingSourceObject: {fileID: 0}
@@ -264,10 +163,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Children:
-  - {fileID: 8}
+  - {fileID: 4}
+  - {fileID: 5}
   - {fileID: 9}
-  - {fileID: 3}
-  - {fileID: 10}
+  - {fileID: 6}
   m_Position:
     serializedVersion: 2
     x: 0
@@ -279,6 +178,107 @@ MonoBehaviour:
   vertical: 0
   controlID: 51
   draggingID: 0
+--- !u!114 &8
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: GameView
+  m_EditorClassIdentifier: 
+  m_Children: []
+  m_Position:
+    serializedVersion: 2
+    x: 0
+    y: 478
+    width: 874
+    height: 455
+  m_MinSize: {x: 201, y: 226}
+  m_MaxSize: {x: 4001, y: 4026}
+  m_ActualView: {fileID: 13}
+  m_Panes:
+  - {fileID: 13}
+  m_Selected: 0
+  m_LastSelected: 0
+--- !u!114 &9
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 12006, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: ProjectBrowser
+  m_EditorClassIdentifier: 
+  m_Children: []
+  m_Position:
+    serializedVersion: 2
+    x: 1156
+    y: 0
+    width: 450
+    height: 933
+  m_MinSize: {x: 232, y: 276}
+  m_MaxSize: {x: 10002, y: 10026}
+  m_ActualView: {fileID: 15}
+  m_Panes:
+  - {fileID: 15}
+  m_Selected: 0
+  m_LastSelected: 0
+--- !u!114 &10
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 12042, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Children: []
+  m_Position:
+    serializedVersion: 2
+    x: 0
+    y: 969
+    width: 1920
+    height: 20
+  m_MinSize: {x: 0, y: 0}
+  m_MaxSize: {x: 0, y: 0}
+--- !u!114 &11
+MonoBehaviour:
+  m_ObjectHideFlags: 52
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 1
+  m_Script: {fileID: 12008, guid: 0000000000000000e000000000000000, type: 0}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Children:
+  - {fileID: 2}
+  - {fileID: 7}
+  - {fileID: 10}
+  m_Position:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1920
+    height: 989
+  m_MinSize: {x: 875, y: 300}
+  m_MaxSize: {x: 10000, y: 10000}
+  m_UseTopView: 1
+  m_TopViewHeight: 36
+  m_UseBottomView: 1
+  m_BottomViewHeight: 20
 --- !u!114 &12
 MonoBehaviour:
   m_ObjectHideFlags: 52
@@ -1407,31 +1407,31 @@ MonoBehaviour:
       m_rawData: 1099511657229
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 1099511656641
-    - m_rawData: 1099511656642
-    - m_rawData: 1099511656643
-    - m_rawData: 1099511656644
-    - m_rawData: 1099511656645
-    - m_rawData: 1099511656646
-    - m_rawData: 1099511656647
-    - m_rawData: 1099511656648
-    - m_rawData: 1099511656649
-    - m_rawData: 1099511656650
-    - m_rawData: 1099511656651
-    - m_rawData: 1099511656652
-    - m_rawData: 1099511656653
-    - m_rawData: 1099511656654
-    - m_rawData: 1099511656655
-    - m_rawData: 1099511656656
-    - m_rawData: 1099511656657
-    - m_rawData: 1099511656658
-    - m_rawData: 1099511656659
-    - m_rawData: 1099511656660
-    - m_rawData: 1099511656661
-    - m_rawData: 1099511656662
-    - m_rawData: 1099511656663
-    - m_rawData: 1099511656664
-    - m_rawData: 1099511656665
+    - m_rawData: 1099511656400
+    - m_rawData: 1099511657408
+    - m_rawData: 1099511657409
+    - m_rawData: 1099511657410
+    - m_rawData: 1099511657411
+    - m_rawData: 1099511657412
+    - m_rawData: 1099511657413
+    - m_rawData: 1099511657414
+    - m_rawData: 1099511657415
+    - m_rawData: 1099511657416
+    - m_rawData: 1099511657417
+    - m_rawData: 1099511657418
+    - m_rawData: 1099511657419
+    - m_rawData: 1099511657420
+    - m_rawData: 1099511657421
+    - m_rawData: 1099511657422
+    - m_rawData: 1099511657423
+    - m_rawData: 1099511657424
+    - m_rawData: 1099511657425
+    - m_rawData: 1099511657426
+    - m_rawData: 1099511657427
+    - m_rawData: 1099511657428
+    - m_rawData: 1099511657429
+    - m_rawData: 1099511657430
+    - m_rawData: 1099511657431
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 
@@ -1465,31 +1465,31 @@ MonoBehaviour:
       m_rawData: 0
     m_ExpandedIDs:
     - m_rawData: 0
-    - m_rawData: 1099511656641
-    - m_rawData: 1099511656642
-    - m_rawData: 1099511656643
-    - m_rawData: 1099511656644
-    - m_rawData: 1099511656645
-    - m_rawData: 1099511656646
-    - m_rawData: 1099511656647
-    - m_rawData: 1099511656648
-    - m_rawData: 1099511656649
-    - m_rawData: 1099511656650
-    - m_rawData: 1099511656651
-    - m_rawData: 1099511656652
-    - m_rawData: 1099511656653
-    - m_rawData: 1099511656654
-    - m_rawData: 1099511656655
-    - m_rawData: 1099511656656
-    - m_rawData: 1099511656657
-    - m_rawData: 1099511656658
-    - m_rawData: 1099511656659
-    - m_rawData: 1099511656660
-    - m_rawData: 1099511656661
-    - m_rawData: 1099511656662
-    - m_rawData: 1099511656663
-    - m_rawData: 1099511656664
-    - m_rawData: 1099511656665
+    - m_rawData: 1099511656400
+    - m_rawData: 1099511657408
+    - m_rawData: 1099511657409
+    - m_rawData: 1099511657410
+    - m_rawData: 1099511657411
+    - m_rawData: 1099511657412
+    - m_rawData: 1099511657413
+    - m_rawData: 1099511657414
+    - m_rawData: 1099511657415
+    - m_rawData: 1099511657416
+    - m_rawData: 1099511657417
+    - m_rawData: 1099511657418
+    - m_rawData: 1099511657419
+    - m_rawData: 1099511657420
+    - m_rawData: 1099511657421
+    - m_rawData: 1099511657422
+    - m_rawData: 1099511657423
+    - m_rawData: 1099511657424
+    - m_rawData: 1099511657425
+    - m_rawData: 1099511657426
+    - m_rawData: 1099511657427
+    - m_rawData: 1099511657428
+    - m_rawData: 1099511657429
+    - m_rawData: 1099511657430
+    - m_rawData: 1099511657431
     m_RenameOverlay:
       m_UserAcceptedRename: 0
       m_Name: 

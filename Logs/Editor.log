@@ -1,24 +1,24 @@
-VBCSCompilerPreWarmer: watching VBCSCompiler (PID 5380)
-VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 17796)
-VBCSCompiler prewarm took 32.69 ms
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 18564)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 18304)
+VBCSCompiler prewarm took 21.80 ms
 [Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-deuk" at "2026-12-19T09:48:38.3480581Z"
 Built from '6000.6/staging' branch; Version is '6000.6.3f1 (45d8eee7de74) revision 4577518'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26300) Core' Language: 'zh' Physical Memory: 15791 MB
 BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-19T09:37:28Z
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-deuk" at "2026-12-19T09:37:28.1067882Z"
+Date: 2026-12-19T09:48:38Z
 [Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 1776, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              4e434b4793b64cfb8236d57389b8e091
+  Session Id:              8584cf372ed8463e90893a6d9a2e715d
   Correlation Id:          8a9fc4f4492f824147983f46c631c440
-  External correlation Id: 733235090886478671
+  External correlation Id: 2137943247065640400
   Machine Id:              WE8g4XzBHJJmEpjuncl2O8v4hnw=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-deuk" (connect: 0.00s, validation: 0.00s, handshake: 0.10s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-deuk-notifications" at "2026-12-19T09:37:28.2102596Z"
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-deuk" (connect: 0.00s, validation: 0.00s, handshake: 0.07s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-deuk-notifications" at "2026-12-19T09:48:38.4202696Z"
 [Licensing::Client] Successfully updated the access token
 [Licensing::Module] Successfully updated the access token OzKTY3lKKo...
 [Licensing::Client] Successfully resolved entitlement details
@@ -29,7 +29,7 @@ Date: 2026-12-19T09:37:28Z
   Expiration: Unlimited
 [Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
 [Licensing::Client] Successfully resolved entitlement details
-[Licensing::Module] Licensing Background thread has ended after 0.12s
+[Licensing::Module] Licensing Background thread has ended after 0.08s
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Unity.exe
@@ -85,20 +85,20 @@ C:/deuk66/unity/tree idle final1/tree idle1013
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [21340]  Target information:
+Player connection [10628]  Target information:
 
-Player connection [21340]  * "[IP] 192.168.0.11 [Port] 55504 [Flags] 2 [Guid] 2561784809 [EditorId] 2561784809 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [10628]  * "[IP] 192.168.0.11 [Port] 55504 [Flags] 2 [Guid] 996547526 [EditorId] 996547526 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [21340]  * "[IP] 26.90.222.27 [Port] 55504 [Flags] 2 [Guid] 2561784809 [EditorId] 2561784809 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [10628]  * "[IP] 26.90.222.27 [Port] 55504 [Flags] 2 [Guid] 996547526 [EditorId] 996547526 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [21340]  * "[IP] 172.16.0.2 [Port] 55504 [Flags] 2 [Guid] 2561784809 [EditorId] 2561784809 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [10628]  * "[IP] 172.16.0.2 [Port] 55504 [Flags] 2 [Guid] 996547526 [EditorId] 996547526 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [21340] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [21340] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [10628] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [10628] Host joined alternative multi-casting on [225.0.0.222:34997]...
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-[Package Manager] Connected to IPC stream "Upm-20504" after 0.4 seconds.
+[Package Manager] Connected to IPC stream "Upm-15664" after 0.3 seconds.
 [Licensing::Client] Successfully resolved entitlement details
 Library Redirect Path: Library/
 Initialising UDS system complete:
@@ -141,38 +141,36 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56504
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56664
 CodeReloadManager initialized
 ImportWorker Server TCP listen port: 0
 AcceleratorClientConnectionCallback - disconnected - :0
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.003425 seconds.
+Registered in 0.003183 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
 - Finished resetting the current domain, in  1.043 seconds
-Domain Reload Profiling: 1810ms
-	BeginReloadAssembly (196ms)
-		CreateAndSetChildDomain (4ms)
-	RebuildCommonClasses (7ms)
-	RebuildNativeTypeToScriptingClass (24ms)
-	initialDomainReloadingComplete (95ms)
-	LoadAllAssembliesAndSetupDomain (443ms)
-		LoadAssemblies (187ms)
-		TypeCache.Refresh (303ms)
-			TypeCache.ScanAssembly (286ms)
+Domain Reload Profiling: 1812ms
+	BeginReloadAssembly (179ms)
+		CreateAndSetChildDomain (7ms)
+	RebuildCommonClasses (6ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (96ms)
+	LoadAllAssembliesAndSetupDomain (463ms)
+		LoadAssemblies (167ms)
+		TypeCache.Refresh (291ms)
+			TypeCache.ScanAssembly (272ms)
 		AnalyzeDomain (1ms)
 	FinalizeReload (1045ms)
 		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (3ms)
-			InitializePlatformSupportModulesInManaged (3ms)
-			BeforeProcessingInitializeOnLoad (163ms)
-			ProcessInitializeOnLoadAttributes (177ms)
-			ProcessInitializeOnLoadMethodAttributes (356ms)
-			EditorAssembliesLoaded (6ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			BeforeProcessingInitializeOnLoad (178ms)
+			ProcessInitializeOnLoadAttributes (163ms)
+			ProcessInitializeOnLoadMethodAttributes (372ms)
 [Licensing::Client] Successfully resolved entitlement details
 Application.AssetDatabase Initial Refresh Start
 [Package Manager] Restoring resolved packages state from cache
@@ -254,122 +252,590 @@ Application.AssetDatabase Initial Refresh Start
     com.unity.burst@2.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.burst@626e66ab421b)
     com.unity.test-framework.performance@6.6.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.test-framework.performance@b6023decb532)
 [Subsystems] No new subsystems found in resolved package list.
-[Package Manager] Done registering packages in 0.05 seconds
+[Package Manager] Done registering packages in 0.04 seconds
+[Package Manager] Done resolving packages in 2.96 seconds
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 73 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.2d.animation@16.0.1 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.2d.animation@899988b542b9)
+    com.unity.2d.aseprite@6.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.2d.aseprite@ab909e3e9b5f)
+    com.unity.2d.psdimporter@15.0.1 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.2d.psdimporter@e02a9153d8d9)
+    com.unity.2d.spriteshape@16.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.2d.spriteshape@42798c9d35d3)
+    com.unity.2d.tilemap.extras@9.0.1 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.2d.tilemap.extras@9446f3c60919)
+    com.unity.2d.tooling@4.0.1 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.2d.tooling@4e93af4036ee)
+    com.unity.collab-proxy@2.13.6 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.0.38 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.20.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.learn.iet-framework@6.0.7 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.learn.iet-framework@96330db47073)
+    com.unity.visualscripting@1.9.12 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.visualscripting@4edfcc09512f)
+    com.unity.pipeline@1.1.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.pipeline@5d81101b7228)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+    com.unity.nuget.newtonsoft-json@3.2.2 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64)
+    com.unity.settings-manager@2.1.1 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.settings-manager@0b8638c5ce86)
+    com.unity.2d.common@15.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.2d.common@b779c433ed47)
+    com.unity.searcher@4.9.5 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+  Built-in packages:
+    com.unity.2d.sprite@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.2d.sprite@26bcb5e737a2)
+    com.unity.2d.tilemap@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.2d.tilemap@4a51245c030d)
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.render-pipelines.universal@327d93d1cbc8)
+    com.unity.test-framework@1.8.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.test-framework@80f691d4262b)
+    com.unity.timeline@6.6.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.timeline@c56d56b0070b)
+    com.unity.ugui@2.6.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.ugui@0727b404f3a0)
+    com.unity.modules.accessibility@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.render-pipelines.core@02d75770e4b3)
+    com.unity.shadergraph@17.6.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.shadergraph@1dd0fd24b57e)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.editorcoroutines@6.6.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.editorcoroutines@8cd72baa102a)
+    com.unity.mathematics@1.4.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.collections@6.6.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.collections@10fff0607388)
+    com.unity.graph-authoring@1.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.test-framework.performance@6.6.0 (location: C:\deuk66\unity\tree idle final1\tree idle1013\Library\PackageCache\com.unity.test-framework.performance@b6023decb532)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.00 seconds
+The GUID inside 'Assets/2d pics/coin icon.png.meta' cannot be extracted by the YAML Parser. Attempting to extract it via string matching instead. Please verify the file does not contain unexpected data.
+The GUID inside 'Assets/2d pics/Minecraft Grass Block Pixel Art.jpg.meta' cannot be extracted by the YAML Parser. Attempting to extract it via string matching instead. Please verify the file does not contain unexpected data.
+The GUID inside 'Assets/2d pics/paneldark2ui.png.meta' cannot be extracted by the YAML Parser. Attempting to extract it via string matching instead. Please verify the file does not contain unexpected data.
 The GUID inside 'Assets/2d pics/night.jpg.meta' cannot be extracted by the YAML Parser. Attempting to extract it via string matching instead. Please verify the file does not contain unexpected data.
+The GUID inside 'Assets/2d pics/forest.jpg.meta' cannot be extracted by the YAML Parser. Attempting to extract it via string matching instead. Please verify the file does not contain unexpected data.
+The GUID inside 'Assets/3D Models.meta' cannot be extracted by the YAML Parser. Attempting to extract it via string matching instead. Please verify the file does not contain unexpected data.
 The GUID inside 'Assets/Handpainted_Grass_and_Ground_Textures.meta' cannot be extracted by the YAML Parser. Attempting to extract it via string matching instead. Please verify the file does not contain unexpected data.
+The GUID inside 'Assets/KayKit.meta' cannot be extracted by the YAML Parser. Attempting to extract it via string matching instead. Please verify the file does not contain unexpected data.
+The GUID inside 'Assets/LowpolyBakersHouse.meta' cannot be extracted by the YAML Parser. Attempting to extract it via string matching instead. Please verify the file does not contain unexpected data.
 The GUID inside 'Assets/PolyOne/Free Stickman.meta' cannot be extracted by the YAML Parser. Attempting to extract it via string matching instead. Please verify the file does not contain unexpected data.
+The GUID inside 'Assets/Resources/KayKit/Mannequin_Medium.prefab.meta' cannot be extracted by the YAML Parser. Attempting to extract it via string matching instead. Please verify the file does not contain unexpected data.
+AcceleratorClientConnectionCallback - disconnected - :0
+[ScriptCompilation] Requested script compilation because: AssetDatabase observed changes in script compilation related files
 Starting: C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
 WorkingDir: C:/deuk66/unity/tree idle final1/tree idle1013
 warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
       Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll"
 warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
       Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll"
-ExitCode: 0 Duration: 0s678ms
-[1015/1322  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
-*** Tundra build success (0.63 seconds), 1 items updated, 1322 evaluated
-AssetDatabase: script compilation time: 1.497396s
+ExitCode: 4 Duration: 0s565ms
+Rebuilding DAG because FileSignature timestamp changed: Library/Bee/1900b0aE-inputdata.json
+[1014/1322  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra requires additional run (0.53 seconds), 2 items updated, 1013 evaluated
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Data\DotNetSdk\dotnet.exe "C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: C:/deuk66/unity/tree idle final1/tree idle1013
+ExitCode: 0 Duration: 2s231ms
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: C:/deuk66/unity/tree idle final1/tree idle1013
+ExitCode: 0 Duration: 1s709ms
+Finished compiling graph: 1326 nodes, 27688 flattened edges (23268 ToBuild, 212 ToUse), maximum node priority 1437
+[ 702/1322  0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp
+[1014/1322  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+[1318/1322  0s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+*** Tundra build success (1.68 seconds), 3 items updated, 1322 evaluated
+AssetDatabase: script compilation time: 5.264516s
 Begin MonoManager ReloadAssembly
 Symbol file LoadedFromMemory is not a mono symbol file
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 4.09 ms, found 5 plugins.
+Importing 'GUID: 00000000000000003000000000000000 - Path: ProjectSettings/TagManager.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000003000000000000000' -> (Import Result ID: '528fed93981c9fd763810034d4933003') in 0.016 seconds [static dependencies only]. Details - ImportResultOutputID=f000288eab4d423778547d37d97a06b9 DependenciesID=a1ba95fe627d821b6bd35b7355a8626d StaticDependenciesID=541e5535b9b046ee52e902f232b2b837 
+Importing 'GUID: 00000000000000004000000000000000 - Path: ProjectSettings/ProjectSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000004000000000000000' -> (Import Result ID: 'a9e843f1d47cd71943450ca01bfc5365') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=054c890a8f4b6dddbea933bc5e4b7df4 DependenciesID=c2ddc2e43b7260fb1b7ccc3d2ea0bd49 StaticDependenciesID=57655439af1ca759f77ad71fb8a2b607 
+Importing 'GUID: 00000000000000008000000000000000 - Path: ProjectSettings/DynamicsManager.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000008000000000000000' -> (Import Result ID: '201aaa53ee7cad22eb5297dbbca8a893') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f4e5ea74158efa9a7415a6abc5cfeedf DependenciesID=f18d0df008eee3720cae39cf7f548d72 StaticDependenciesID=4e74f8626568ac9392e665a5ae8e7211 
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'df18d12611a32add94b5c838357e5e67') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=e08b854df5c8a3c2204d8f192227770a StaticDependenciesID=e4f4cbfafcada6b61dea24fca4d82ccd 
+Importing 'GUID: 0000000000000000b000000000000000 - Path: ProjectSettings/EditorBuildSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000b000000000000000' -> (Import Result ID: 'b7fc6fd7e4d6c830a41f393b4727648a') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=0a89a5c5f492143e0fa186859e17ba6f DependenciesID=09a84174943eeeb9f59f088c434dfcd3 StaticDependenciesID=878926950c5dc629c1382a03557312e5 
+Importing 'GUID: 0000000000000000c000000000000000 - Path: ProjectSettings/EditorSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000c000000000000000' -> (Import Result ID: 'b7c917e18163ee170e5cb8aeb670136c') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=9bf1f3a6d7407228d033acb548d88253 DependenciesID=53b51d1d1d9b1135aaec6eb40c069674 StaticDependenciesID=5618c387d0eaeeb792cc66e640bc48f5 
+Importing 'GUID: 00000000000000004100000000000000 - Path: ProjectSettings/NavMeshAreas.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000004100000000000000' -> (Import Result ID: '30b7390b64da80594540cd8a74dfd008') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=431705ea786ba1fb0433b092fce391ed DependenciesID=6b40d9df46c654c7abf9a79d1b9dc6b6 StaticDependenciesID=84349aa4c4292cab51a2240df5aaed28 
+Importing 'GUID: 00000000000000006100000000000000 - Path: ProjectSettings/GraphicsSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000006100000000000000' -> (Import Result ID: '0cbbc086a571bf41bf7123bd4c7b9d3d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a2dcdb8bc9503711bc0f2e2d72cfd36c DependenciesID=db96c43ea1d9f8fac81e2f8497c17dc0 StaticDependenciesID=5412daa3a31cae2a6e831f2d2e4f8784 
+Importing 'GUID: 0000000000000000a100000000000000 - Path: ProjectSettings/UnityConnectSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000a100000000000000' -> (Import Result ID: 'd90831581a25246de8e7fb412f698b50') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=a2c5944bc70168a38041609ba26dc022 DependenciesID=261a8d940d7e8c77f2669ba98030609a StaticDependenciesID=b05e5a45f46fa00e0a59caa19c0064c3 
+Importing 'GUID: 0000000000000000c100000000000000 - Path: ProjectSettings/VFXManager.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000c100000000000000' -> (Import Result ID: '533aff575efb64105d40262af39604dd') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f89698b22875eebc454842245beb374c DependenciesID=4491701ace3bb97c67751ef235830416 StaticDependenciesID=919ea935155e12fcbe4e08102f7ea3f8 
+Importing 'GUID: 0000000000000000d100000000000000 - Path: ProjectSettings/VersionControlSettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 0000000000000000d100000000000000' -> (Import Result ID: '1644e5e04c1dac45437f3c3145289d93') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=fe7ea0ac71117227a6d09fba509747a9 DependenciesID=129e78a2505f9c37da8f76ab8823ee8b StaticDependenciesID=d7248c5ece9876d9048926777e814826 
+Importing 'GUID: 00000000000000001200000000000000 - Path: ProjectSettings/PhysicsCoreProjectSettings2D.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000001200000000000000' -> (Import Result ID: 'ed90b8d08eeec2e93722f5a3e1453fde') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=fdcbf67861d1bc63eeeff8a918d0a8f1 DependenciesID=272a29201447ee60cb691d9fa4474899 StaticDependenciesID=58d243e1cc0272303e7855ab6f32cd20 
+Importing 'GUID: 109e9bdd0fcc649c5bc59085c35bdc83 - Path: Assets/Scenes' with importer (DefaultImporter)
+Imported 'GUID: 109e9bdd0fcc649c5bc59085c35bdc83' -> (Import Result ID: 'b206cc99ed8838baa76fe5d9177d6038') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=57539097fc5864c3b135e1872c3676ba DependenciesID=8496e701fd8828b686461c5089ddb96e StaticDependenciesID=6aa1fcc142c523067365445048f68418 
+Importing 'GUID: a0cf7003dafef0f448f9153936268b0d - Path: Assets/3D Models' with importer (DefaultImporter)
+Imported 'GUID: a0cf7003dafef0f448f9153936268b0d' -> (Import Result ID: '6abe158dbbe71337797452d47dcafa70') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=4edef06ef06380c8571eea1a5649682d DependenciesID=a88d2c34482f7270d66f5adece016b94 StaticDependenciesID=811cef25afc32f3270ffd2c1bdb2bb96 
+Importing 'GUID: 0220aab0833d04faeb927d84ca6cc40c - Path: Assets/Settings' with importer (DefaultImporter)
+Imported 'GUID: 0220aab0833d04faeb927d84ca6cc40c' -> (Import Result ID: '51cb62fcfcb14ee9d82373f337af8fef') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=919f0c056f46f98d8551733358cc8dc6 DependenciesID=47b9c13c16fc8a92ee05d8881d337403 StaticDependenciesID=33861cf1a4900a34d7b706aafa16cecc 
+Importing 'GUID: c6df65dcbf19221478af2aa2763e3196 - Path: Assets/Handpainted_Grass_and_Ground_Textures' with importer (DefaultImporter)
+Imported 'GUID: c6df65dcbf19221478af2aa2763e3196' -> (Import Result ID: 'f2667dc16994da1fefc6448c06f3bf45') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1c3a2ece9b10d2c76e83ce2133c7a84c DependenciesID=d6114b387d9805961154500f4e7376c6 StaticDependenciesID=e1627b42477e084dd49c645d336ddb29 
+Importing 'GUID: 17c35d682310730499e91da28f0929bb - Path: Assets/KayKit' with importer (DefaultImporter)
+Imported 'GUID: 17c35d682310730499e91da28f0929bb' -> (Import Result ID: '57cb1c5a6a58e8bf6d0b36c994543eac') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a10ac0b89411ba649ffa6de5b504ef68 DependenciesID=f4924e65e0e553a8622f43af53f7eff8 StaticDependenciesID=3e5f5190d457d1df36bde43b460c8ed1 
+Importing 'GUID: d8ba861b0d6e2ac4ea55b3c2ca21b95e - Path: Assets/URPDefaultResources' with importer (DefaultImporter)
+Imported 'GUID: d8ba861b0d6e2ac4ea55b3c2ca21b95e' -> (Import Result ID: 'df6745d9852f3e274bd2c730f4b1808e') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=b923c81d2216cacdb05aaaa12df3c373 DependenciesID=cfad2e939870fae77a171ec46db0b74a StaticDependenciesID=8f43c1c00cbfb8db750bf6b9ecf15aaa 
+Importing 'GUID: 8f7c67339f00b284da781ea803026542 - Path: Assets/LowpolyBakersHouse' with importer (DefaultImporter)
+Imported 'GUID: 8f7c67339f00b284da781ea803026542' -> (Import Result ID: '0841d94c038ae6236c9c59d5ebefcb11') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=5cbe668cf96b3c374b6e968ac0f42d76 DependenciesID=1bf094fb622ff1d719139244c536e8e8 StaticDependenciesID=417ffaa5ae1715d2ef31f736320e9293 
+Importing 'GUID: 5084da9177d2b9145813b7382da84794 - Path: Assets/3D Models/Props' with importer (DefaultImporter)
+Imported 'GUID: 5084da9177d2b9145813b7382da84794' -> (Import Result ID: 'a1e88d287b0bbbcc09796346b7b0c5f6') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=55e6a596e70c10db9b6205ca8c7bf963 DependenciesID=efd0a8b3dc5e89657797a83a881ee4c4 StaticDependenciesID=bf184e0de4f1f09f2db5cb9e6408bef9 
+Importing 'GUID: d574b2fb4661c408f80aa76c0182931f - Path: Assets/Settings/Scenes' with importer (DefaultImporter)
+Imported 'GUID: d574b2fb4661c408f80aa76c0182931f' -> (Import Result ID: '518c07acdd239ca378a5723a09c895df') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=16e58a5a2eda07a93d99634d1d1c35c8 DependenciesID=96bb8c58684589f0f11a3c838b11a685 StaticDependenciesID=89b39b2e084941c4780c143ad975b613 
+Importing 'GUID: fc8e39ce01e90df49a82d05a98c90e08 - Path: Assets/PolyOne/Free Stickman' with importer (DefaultImporter)
+Imported 'GUID: fc8e39ce01e90df49a82d05a98c90e08' -> (Import Result ID: 'cb31e38ee5fb6178d2fa134c06c30d38') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=97dad145a0e311f4cc02e8b9b22d6a6a DependenciesID=5489391b716aa09068104b81e6d19863 StaticDependenciesID=314411b4d32110ca772854ba7ca91dbe 
+Importing 'GUID: 2b1895ca1c0d7bc499016eab82d9ef86 - Path: Assets/3D Models/Props/Weapons' with importer (DefaultImporter)
+Imported 'GUID: 2b1895ca1c0d7bc499016eab82d9ef86' -> (Import Result ID: '6e881064021951168069fd2cbd205fb1') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=db2d9f6e45c0a98273143d0356e2a254 DependenciesID=9ec46e71f4b1195f1dc9e315edc6155e StaticDependenciesID=8e8705259b1cb643cc16c0e913c2f282 
+Importing 'GUID: efcc40f3d0b095443b80efdae396f265 - Path: Assets/PolyOne/Free Stickman/Texture' with importer (DefaultImporter)
+Imported 'GUID: efcc40f3d0b095443b80efdae396f265' -> (Import Result ID: 'e3f8b6254cb047d4ab8e6e9193a8e51f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=3f93101941cd4e30dea93b50370a8c60 DependenciesID=28c043a2e6c27f6344b0435fff7eafc9 StaticDependenciesID=df02669ca04084a7176dd2d4e944e774 
+Importing 'GUID: 113d5d9603776374790657503b20dafc - Path: Assets/model/Feyloom/Resources/HDRP_Resources' with importer (DefaultImporter)
+Imported 'GUID: 113d5d9603776374790657503b20dafc' -> (Import Result ID: '4fd77092cea56372a9eaf903f0a1e9cf') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=18d0ee85a59fdd407ca3df1def939a8b DependenciesID=91bc1f0001684036c2d44b6d18e91b31 StaticDependenciesID=62c3ec6fcb087d508a97f490687ba1a4 
+Importing 'GUID: 2bb1fc9fbb28d544aa06b475c5cfb56f - Path: Assets/3D Models/Props/Weapons/Axe' with importer (DefaultImporter)
+Imported 'GUID: 2bb1fc9fbb28d544aa06b475c5cfb56f' -> (Import Result ID: 'fd851d29d3af1ce83a32cf8b35453854') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=024add6a7ab3980aa69e3e14a2b043f1 DependenciesID=6a8b1e3c5f6daaf21d50a5c700cb2bdd StaticDependenciesID=0e35f08fbcdbcaeaebb9f1095dde009f 
+Importing 'GUID: cdd3686ffa05b0c45955c2e708a016f1 - Path: Assets/model/Feyloom/Resources/Built-in_Resources' with importer (DefaultImporter)
+Imported 'GUID: cdd3686ffa05b0c45955c2e708a016f1' -> (Import Result ID: '3142a1f2cdf272d1f9cafa6872277cbf') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=c31c4849faeff4a530d2eecb9b7ad8dc DependenciesID=8b28f5bf6d6118aee280439f6dae5e9f StaticDependenciesID=1dc15dae02b91af4e43197d93f914a14 
+Importing 'GUID: f00504e61510463593a9ea913a4bdc08 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/Shaders' with importer (DefaultImporter)
+Imported 'GUID: f00504e61510463593a9ea913a4bdc08' -> (Import Result ID: '7398383b92ccd3ea12aa0eebd4c45b7d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e69b8687de102cdb9e557a9862b2b1cf DependenciesID=0316e1a3f9ff7bd8ee05b667f40c481d StaticDependenciesID=847fb7e08d314e341412d8637f5b31f6 
+Importing 'GUID: 91c28596dbc7c6e4abc3e4b17db6b770 - Path: Assets/3D Models/Props/Weapons/Axe/Textures' with importer (DefaultImporter)
+Imported 'GUID: 91c28596dbc7c6e4abc3e4b17db6b770' -> (Import Result ID: '8c4abab62a065e2b016e16c3985086d9') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=0f448c010b9209d21e253d88b66a3c95 DependenciesID=543c0a1e347908de31e3eba0875d55b0 StaticDependenciesID=b34d3bd1bef52b7eaa35f6de61ecc555 
+Importing 'GUID: 86b40b02406fca6448e34fed6c1d6f21 - Path: Assets/3D Models/Props/Weapons/Axe/Example' with importer (DefaultImporter)
+Imported 'GUID: 86b40b02406fca6448e34fed6c1d6f21' -> (Import Result ID: '71f4e9f74ad616c2eafd9ea7ecbae499') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=388bcb4cc25856def5e56e965043bef7 DependenciesID=3a7e9e9649e85113f9d2f931a9f8a109 StaticDependenciesID=c72a0a409af57e76394a6f1a82cca80e 
+Importing 'GUID: 96db5002f69e4aa7a8d9487659bb2306 - Path: Assets/model/Feyloom/Resources/URP_Resources/URPDefaultResources' with importer (DefaultImporter)
+Imported 'GUID: 96db5002f69e4aa7a8d9487659bb2306' -> (Import Result ID: '449ce61a53a13b9df7a744be8d49eda9') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e52f7c7cd962e2fb17c872605730a19b DependenciesID=8c6b2f5550a845d16b0c63df4d0e2c37 StaticDependenciesID=a2f8b7ac4dbc32912ce69d358f74928c 
+Importing 'GUID: 67c04bc1b6ff4922b0ff03b43eacd290 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP' with importer (DefaultImporter)
+Imported 'GUID: 67c04bc1b6ff4922b0ff03b43eacd290' -> (Import Result ID: '280f84262f8c6f8b23b489f0201641a8') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=639eb9c73188c2445eafa0d39833b937 DependenciesID=759a3b47487eee315c0ca25104d25963 StaticDependenciesID=7399ee2e2173e40141a752054cf7c35f 
+Importing 'GUID: a7739d2051e215a40a3d4f572faa270c - Path: Assets/3D Models/Props/Weapons/Axe/Mesh' with importer (DefaultImporter)
+Imported 'GUID: a7739d2051e215a40a3d4f572faa270c' -> (Import Result ID: 'adff3a1dc3fe0cc3e56e504afc41ac5c') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=787d2df962781278aa0b5740fdabd605 DependenciesID=3c5e60ab81457863f9dce54b924ec345 StaticDependenciesID=55b68726ee639176e9c3fa1e10d83127 
+Importing 'GUID: b80c28557e0d4aa49ed45bb42832b598 - Path: Assets/model/Feyloom/Resources/Built-in_Resources/Shader' with importer (DefaultImporter)
+Imported 'GUID: b80c28557e0d4aa49ed45bb42832b598' -> (Import Result ID: 'e8a8f0352324454fce50c4a5e9936786') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a6224719db77005c40db6d2ce7f9269d DependenciesID=44da1dc68e01339095bc9c7329e5865b StaticDependenciesID=b86b36475a7d297fbabfc670c4aafda6 
+Importing 'GUID: 4a5126d53c4a45b893df0ae347f54460 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources' with importer (DefaultImporter)
+Imported 'GUID: 4a5126d53c4a45b893df0ae347f54460' -> (Import Result ID: '0828e33f5c59d2db8e1c165b09a2f86a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7f5fb52cf592e8376148c05f2a28b5d2 DependenciesID=fbb2d6368657a6f13d75af3c988d5ff7 StaticDependenciesID=c5d7f850a9222f9425467a19533fd361 
+Importing 'GUID: 8d8be48a6277441fbd25ab4d6f8f034d - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in' with importer (DefaultImporter)
+Imported 'GUID: 8d8be48a6277441fbd25ab4d6f8f034d' -> (Import Result ID: '6f2e0b2bcc839d8fa8fd3154bf38fc04') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7bf27ade5acb89a3d9b91fce044c85c6 DependenciesID=e7cfeb79d282bce8a3af2285875faf17 StaticDependenciesID=997143f28a1f3751f2635bfc9f73bea3 
+Importing 'GUID: f2d1a74135047ae40a2e92e106bf117c - Path: Assets/3D Models/Props/Weapons/Axe/Example/Materials' with importer (DefaultImporter)
+Imported 'GUID: f2d1a74135047ae40a2e92e106bf117c' -> (Import Result ID: '1084e39e5d3fd3b9e07ac191be7cfb0d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8d31b32b3504f757b862536ec2aa98f5 DependenciesID=18d2edb05074f5adbb2861f09c1d619b StaticDependenciesID=e8097aaa7f727ba8248be6f82f8730f4 
+Importing 'GUID: 669b4d08a69e7414494dcb6cdc158b99 - Path: Assets/3D Models/Props/Weapons/Axe/Mesh/Materials' with importer (DefaultImporter)
+Imported 'GUID: 669b4d08a69e7414494dcb6cdc158b99' -> (Import Result ID: '675f63f2a930fe3f59cd9a1688ac5b0c') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=bb589f65b333a6c47bf632790a6d1b29 DependenciesID=3b1004ffd4c94e2da50b1186a4dc5638 StaticDependenciesID=a5eb814a4ecebd4eb2e56fbe034b28fd 
+Importing 'GUID: 08007cebdefd4d7a959c46bb0bf94417 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Material' with importer (DefaultImporter)
+Imported 'GUID: 08007cebdefd4d7a959c46bb0bf94417' -> (Import Result ID: 'cde5d285f9e28c2a56ff37d5adbb412e') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7721d6d501f575e8b79be2a5a033357c DependenciesID=226105ce263155d9518b409c4d5a8052 StaticDependenciesID=8359f032233bd00b4756e79ef5b3cdfa 
+Importing 'GUID: 18044d0b09874fbd876289d1e876e8e7 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Prefab' with importer (DefaultImporter)
+Imported 'GUID: 18044d0b09874fbd876289d1e876e8e7' -> (Import Result ID: 'abfed3419ee90103b437fa6326f9c935') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=d1ba4bb5ddc0d5b7511deefaeaf4cbc8 DependenciesID=019d61d4a36958f1f0091d431a8c53fe StaticDependenciesID=397cac5dc00dffd428becafea3c078a7 
+Importing 'GUID: 0be933345f4d4c07a4239517f28880de - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Prefab' with importer (DefaultImporter)
+Imported 'GUID: 0be933345f4d4c07a4239517f28880de' -> (Import Result ID: '62effeea1f18dc37e276aeb30a3158f6') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=1df251b19290cde5537017de02500440 DependenciesID=1d188c2fb65067faacf5d9b030d78211 StaticDependenciesID=edbec546c65bb9c9eb76d37febe1f621 
+Importing 'GUID: 0dc0de93653245ad858e0cf94fdc8320 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Material' with importer (DefaultImporter)
+Imported 'GUID: 0dc0de93653245ad858e0cf94fdc8320' -> (Import Result ID: '12f97405caaac7eeea65ab4a9e23ab6a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b4cfa51975429ad437001218971aaeb0 DependenciesID=d2645a7f67bbb02983aaf690c1940f08 StaticDependenciesID=444767aeef571250758249d7f1d8a2f3 
+Importing 'GUID: cd442cc74a5cfc045aac2d6f735bad5d - Path: Assets/3D Models/Props/Weapons/Axe/Example/Prefabs' with importer (DefaultImporter)
+Imported 'GUID: cd442cc74a5cfc045aac2d6f735bad5d' -> (Import Result ID: 'b0d6788eaab78fa6a70b32a10fc05c4d') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=8eba4244882a465c91787c5f10376bee DependenciesID=b31e3ddf2fdce75741dccc9dca426167 StaticDependenciesID=d6d836ee3234489a09c046ee479c8ed4 
+Importing 'GUID: ef31624f587a4291b8b1e992764d65cf - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/Prefab' with importer (DefaultImporter)
+Imported 'GUID: ef31624f587a4291b8b1e992764d65cf' -> (Import Result ID: 'd389700021fae9ea44c3207dd3c4c45b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=e5d94b829a03fb19f9efc8f316b9a51d DependenciesID=abc308ce3fcb46e1e18dc2b1b64e0cfc StaticDependenciesID=c99ad53b6c9972b3e25504c440ec62b5 
+Refreshing native plugins compatible for Editor in 5.05 ms, found 5 plugins.
 Native extension for WindowsStandalone target not found
-[Pipeline] Pipeline started (HTTP port 7800, protocol transport port 58528)
-Refreshing native plugins compatible for Editor in 4.29 ms, found 5 plugins.
+[Pipeline] Pipeline started (HTTP port 7800, protocol transport port 59762)
+Refreshing native plugins compatible for Editor in 7.87 ms, found 5 plugins.
 [Pipeline] Descriptor written to C:\deuk66\unity\tree idle final1\tree idle1013\Library\Pipeline\.unity-pipeline-port
 ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  1.731 seconds
-Domain Reload Profiling: 3679ms
-	BeginReloadAssembly (503ms)
-		DisableScriptedObjects (38ms)
-		CreateAndSetChildDomain (199ms)
-	RebuildCommonClasses (13ms)
-	RebuildNativeTypeToScriptingClass (22ms)
-	initialDomainReloadingComplete (151ms)
-	LoadAllAssembliesAndSetupDomain (1256ms)
-		LoadAssemblies (632ms)
-		TypeCache.Refresh (397ms)
-			TypeCache.ScanAssembly (377ms)
-		AnalyzeDomain (151ms)
-			BuildScriptInfoCaches (136ms)
-			ResolveRequiredComponents (12ms)
-	FinalizeReload (1733ms)
+- Finished resetting the current domain, in  1.774 seconds
+Domain Reload Profiling: 4282ms
+	BeginReloadAssembly (666ms)
+		DisableScriptedObjects (78ms)
+		CreateAndSetChildDomain (195ms)
+	RebuildCommonClasses (20ms)
+	RebuildNativeTypeToScriptingClass (28ms)
+	initialDomainReloadingComplete (194ms)
+	LoadAllAssembliesAndSetupDomain (1599ms)
+		LoadAssemblies (898ms)
+		TypeCache.Refresh (482ms)
+			TypeCache.ScanAssembly (448ms)
+		AnalyzeDomain (198ms)
+			BuildScriptInfoCaches (181ms)
+			ResolveRequiredComponents (14ms)
+	FinalizeReload (1775ms)
 		SetupLoadedEditorAssemblies (0ms)
 			LogAssemblyErrors (3ms)
-			BeforeProcessingInitializeOnLoad (200ms)
-			ProcessInitializeOnLoadAttributes (590ms)
-			ProcessInitializeOnLoadMethodAttributes (334ms)
+			BeforeProcessingInitializeOnLoad (191ms)
+			ProcessInitializeOnLoadAttributes (596ms)
+			ProcessInitializeOnLoadMethodAttributes (351ms)
 			AfterProcessingInitializeOnLoad (16ms)
-		AwakeInstancesAfterBackupRestoration (39ms)
+		AwakeInstancesAfterBackupRestoration (31ms)
 Starting new worker id: 0 with log in C:/deuk66/unity/tree idle final1/tree idle1013/Logs/AssetImportWorkerHW0.log
+The file 'Assets/Darth_Artisan/Free_Trees/Prefabs/Fir_Tree.prefab' seems to have merge conflicts. Please open it in a text editor and fix the merge.
+Importing 'GUID: 701615ea76f189742b1bdf1a7fd9d92a - Path: Assets/Scenes/PlayerSkillTree.unity' with importer (DefaultImporter)
+Imported 'GUID: 701615ea76f189742b1bdf1a7fd9d92a' -> (Import Result ID: 'b8fd52ef372d8289ddcbc4732400fc01') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=39fa2fdc260aa7493eaab2532c83123a DependenciesID=529d2865c56f090fa067fafbbab3e429 StaticDependenciesID=88968ddbebcac4cfb7fab1042dce471f 
+Importing 'GUID: 02d8f68279652be439f4fea3bad1fa24 - Path: Assets/Scenes/main_game.unity' with importer (DefaultImporter)
+Imported 'GUID: 02d8f68279652be439f4fea3bad1fa24' -> (Import Result ID: '0e68b810aeed7c40c0b48c7ae174e717') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=9ffe71d039c17a93474fe4d42fe49fd6 DependenciesID=ef79602fe2fb435649065248b9ff435b StaticDependenciesID=198a420f4d607b60c1ae3697373cad74 
+Importing 'GUID: c86f74681e6344a44b7fafcc8e075168 - Path: Assets/Scenes/TreeSkillTree.unity' with importer (DefaultImporter)
+Imported 'GUID: c86f74681e6344a44b7fafcc8e075168' -> (Import Result ID: 'aedc5b75174e7f705f83a0b870ffee18') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=5acdac82b36de24d80a6fd290090e127 DependenciesID=7a2a8dfe96e6c7ed9f691e34fe4c9ff3 StaticDependenciesID=77425bf86307fab1b4391d54ba2d91ec 
+Importing 'GUID: 8a6447607853bbc448ced42b3081e3e2 - Path: Assets/Scenes/menu.unity' with importer (DefaultImporter)
+Imported 'GUID: 8a6447607853bbc448ced42b3081e3e2' -> (Import Result ID: '3b60566bf310219cbaf27fff10c4bdc9') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b1233c01bc12666996f70d590c160c59 DependenciesID=4b1f9807ca5b8df102b7473e79afed66 StaticDependenciesID=b77ec0bf56d7e1f01f00d91c41c41071 
+Importing 'GUID: 2d8329f410925b840bf8d882f7e6e875 - Path: Assets/Scenes/GameScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 2d8329f410925b840bf8d882f7e6e875' -> (Import Result ID: '92fba6fefb58c28977234ae53f0d255f') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b6f522e252a4f10226fb6f0ad66a88d4 DependenciesID=49fb0f08e2ae03c478e9175f1f16848c StaticDependenciesID=d51e0d2534798c1c832998c91170ba58 
+Importing 'GUID: 2cda990e2423bbf4892e6590ba056729 - Path: Assets/Settings/Scenes/URP2DSceneTemplate.unity' with importer (DefaultImporter)
+Imported 'GUID: 2cda990e2423bbf4892e6590ba056729' -> (Import Result ID: 'af9a9dea13d03d67cf7bf9dcab4c60ad') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=58c3b4907fa5009d7760b30b73cca158 DependenciesID=c4ea39efcf12afe9b5470c6da89ac16e StaticDependenciesID=1b5ec177996f037bea850918f0c15479 
+Importing 'GUID: 03db3439239fdf64d9f5a3c363dab915 - Path: Assets/PolyOne/Free Stickman/Scene/Free Stickman - Demo.unity' with importer (DefaultImporter)
+Imported 'GUID: 03db3439239fdf64d9f5a3c363dab915' -> (Import Result ID: 'f6ef913236255aba878aca28adaa8ca7') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=7f1fa3f8e3bc970f0cf8104548348d4c DependenciesID=3764e5b8450b02bfd2d8c2246480af65 StaticDependenciesID=9280d234c0829afa925caaabfc0989cc 
+Importing 'GUID: b61b5b39d1ac476e93044724e6660596 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/HDRP.unity' with importer (DefaultImporter)
+Imported 'GUID: b61b5b39d1ac476e93044724e6660596' -> (Import Result ID: '1966a330d409039da95635c0553e5322') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=c3516ec72aedc7451ebf9d1fe1176932 DependenciesID=1d8d07ba55072cf8b932a76251003328 StaticDependenciesID=bc5f77fd0e7c835974decc016d344137 
+Importing 'GUID: 17260f1b1eaa4282b4d73dd21518b8e9 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/URP.unity' with importer (DefaultImporter)
+Imported 'GUID: 17260f1b1eaa4282b4d73dd21518b8e9' -> (Import Result ID: 'cc25e18c3db5a3b15b613366ba08f141') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=5a549102658b7f267fe301efbb161eea DependenciesID=2e64498bd813ad1405a7a4373025238b StaticDependenciesID=f2b948b0d390f715b925cdbd6f11333f 
+Importing 'GUID: d9a5c072699e4efbaa78e273a28b087b - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Built-in.unity' with importer (DefaultImporter)
+Imported 'GUID: d9a5c072699e4efbaa78e273a28b087b' -> (Import Result ID: '6f668f39de580cdbb271b8f9f3fdded9') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=bdb78edd5ee85f058f462f364df57a10 DependenciesID=ba8ff325a1ebf9a5406201e2042f5a1f StaticDependenciesID=920668829d3f409109fe00f63928428a 
+Importing 'GUID: 50e5e16351e51554b8441f170983ea81 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Metall_HEIGHT.png' with importer (TextureImporter)
+Imported 'GUID: 50e5e16351e51554b8441f170983ea81' -> (Import Result ID: 'f9b0e497d95753a1f4852d3afb15a55c') in 0.040 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=16a9e658db8b2ab30a416b86c278fdf6 DependenciesID=2ff63d3d978c33a445ab0d0b71fb41d2 StaticDependenciesID=71a6c110c6de7a9e0a76012676c53b9b 
+Serialized file "Assets/2d pics/night.jpg.meta" contains a TextureImporter object at version 1, below the supported minimum (10). Open and re-save the file to upgrade.
+Importing 'GUID: f00d36f284eb0be44b13a0555d0335e4 - Path: Assets/2d pics/night.jpg' with importer (TextureImporter)
+Imported 'GUID: f00d36f284eb0be44b13a0555d0335e4' -> (Import Result ID: 'ccd832a631caf35d9d34cbaa4b089855') in 0.051 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=21b42e54523c238ea2546ed6fb0ce0da DependenciesID=947c698712d56ea6b41164db8a6c55a5 StaticDependenciesID=511a03b22197a16e3ac3b83e0e442aa7 
+Serialized file "Assets/2d pics/paneldark2ui.png.meta" contains a TextureImporter object at version 1, below the supported minimum (10). Open and re-save the file to upgrade.
+Importing 'GUID: 91ed430ee5babdc4891a37b318a7a2fb - Path: Assets/2d pics/paneldark2ui.png' with importer (TextureImporter)
+Imported 'GUID: 91ed430ee5babdc4891a37b318a7a2fb' -> (Import Result ID: 'b31dd5e98b2ed00ff6163a24a53e08a0') in 0.725 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bd330857f75f90e09be114c7d7cf91f0 DependenciesID=2e233f436ec88713121affec8603fb29 StaticDependenciesID=f4d97096a6105a8b1513cc0150e56e9c 
+Importing 'GUID: f1c2f368644022f4ab2c2bfa8500593c - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Metall_AO.png' with importer (TextureImporter)
+Imported 'GUID: f1c2f368644022f4ab2c2bfa8500593c' -> (Import Result ID: 'da6d7ac7e4af974749a8dd1330f0b76d') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fb2bd0517ab535785e916acd9f5df65c DependenciesID=97c7a1d99f2ffc840adcc7c0d996f58c StaticDependenciesID=d7cca7abbf9ccc726c1b05fe3759b48e 
+Importing 'GUID: 028955d41e79a4e4695f4aad445137b9 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Metall_DIFFUSE.png' with importer (TextureImporter)
+Imported 'GUID: 028955d41e79a4e4695f4aad445137b9' -> (Import Result ID: '02c6dd0195abe4b73f4db3f939290a96') in 0.042 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e57906d5f9402cd19a24466264dd6494 DependenciesID=fc8c97fc3ceb547009e85853037c9b09 StaticDependenciesID=6f8644ee3f542e2dc918fe7870ebc8c8 
+Importing 'GUID: 02faffc0488beeb46929f1128313babb - Path: Assets/2d pics/Grass block.jpg' with importer (TextureImporter)
+Imported 'GUID: 02faffc0488beeb46929f1128313babb' -> (Import Result ID: 'd8adde75608bbb68fdadea7c12c5023a') in 0.149 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bdb0eb318042aa01ba70a2c395003a54 DependenciesID=fbb0f7fafd6912691b022fc80e24c4eb StaticDependenciesID=4d5631eb9da10d2554ad127eafa19d06 
+Importing 'GUID: 523c49658d084f73802c7788512d34ea - Path: Assets/model/Feyloom/Wooden_Axe/Textures/T_Wooden_Axe_Normal.tga' with importer (TextureImporter)
+Imported 'GUID: 523c49658d084f73802c7788512d34ea' -> (Import Result ID: '5efa72475a2d016d9a423ce8bbabb059') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=88d96e0a91a57e1a1aa7631eac42fc3b DependenciesID=b539142bed26a4b8abfd00bd5fe29a6d StaticDependenciesID=5bcac44650f35b102da723ceab13c561 
+Importing 'GUID: c29feac75af764a4a99172e8b0ba49c3 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Wood_NORMAL.png' with importer (TextureImporter)
+Imported 'GUID: c29feac75af764a4a99172e8b0ba49c3' -> (Import Result ID: '284dd10bff692e720db6a4ce89d41ddb') in 0.039 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=87601cee25ed0ff2c626bd4e2cf31a23 DependenciesID=8708a476973ad5deee322fbeeb7b66ae StaticDependenciesID=66ade90877116e250146745e3c33a55b 
+Importing 'GUID: f2136ccb437c1844c87143e3955a76aa - Path: Assets/2d pics/grass3.png' with importer (TextureImporter)
+Imported 'GUID: f2136ccb437c1844c87143e3955a76aa' -> (Import Result ID: '145c456a20d560dc271da7592ef945ed') in 0.477 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d3b8f799736c3a324187a1536c3958d2 DependenciesID=f48d37c70ae743b691e709d09359ee00 StaticDependenciesID=c112db666ae27c955a328d2de2b69e9b 
+Serialized file "Assets/2d pics/coin icon.png.meta" contains a TextureImporter object at version 1, below the supported minimum (10). Open and re-save the file to upgrade.
+Importing 'GUID: 23feda8d289c1244d967302bfddb0698 - Path: Assets/2d pics/coin icon.png' with importer (TextureImporter)
+Imported 'GUID: 23feda8d289c1244d967302bfddb0698' -> (Import Result ID: '1b0fca3d5dd9ca0aa59404ed2769b8f4') in 0.746 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=25444d2cbf4276598ee7efa7d3b89e39 DependenciesID=62b14187a0346bbadfde802d1edce787 StaticDependenciesID=6fa2d1d1370916b4bcd9f7242c8152da 
+Importing 'GUID: b335693ee4bf4b543ae67d62b97fafd2 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Metall_NORMAL.png' with importer (TextureImporter)
+Imported 'GUID: b335693ee4bf4b543ae67d62b97fafd2' -> (Import Result ID: '83587e0af97076c9d3e8f59912384233') in 0.034 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4ffc8224c7c7a5bedf60bc218f0a0793 DependenciesID=7dba5d3b4c92dc31bfbd6459a9237511 StaticDependenciesID=2f88413baf93f5643883edb5354ff64b 
+Serialized file "Assets/2d pics/Minecraft Grass Block Pixel Art.jpg.meta" contains a TextureImporter object at version 1, below the supported minimum (10). Open and re-save the file to upgrade.
+Importing 'GUID: e50462f367fcbee47b3a1d5161d284a4 - Path: Assets/2d pics/Minecraft Grass Block Pixel Art.jpg' with importer (TextureImporter)
+Imported 'GUID: e50462f367fcbee47b3a1d5161d284a4' -> (Import Result ID: 'b38318acc21782305c8e21756306b5b5') in 0.080 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=26bc59d14bd8e6caccefd477ce196f66 DependenciesID=90314fb49dde8486944f911319d8a38e StaticDependenciesID=4e4c69501457ec0f8d7014b928c82087 
+Importing 'GUID: f7073ed7510e8734ea3de71b1659f3a8 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Wood_DIFFUSE.png' with importer (TextureImporter)
+Imported 'GUID: f7073ed7510e8734ea3de71b1659f3a8' -> (Import Result ID: '6b00068fe1a2d723286e6f28a89fb6e7') in 0.027 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=36cbef0b8d7cb5477138a956b715a5bb DependenciesID=3004ccb00600774c1d59820b0431349f StaticDependenciesID=b2ad6f9733e09369c5a05c569f230cf8 
+Importing 'GUID: 795744829352bce47b86ef44d1d8e660 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Wood_SPECULAR.png' with importer (TextureImporter)
+Imported 'GUID: 795744829352bce47b86ef44d1d8e660' -> (Import Result ID: '0dcb6b1462703c7a320bae83545d1105') in 0.023 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f155e5d68f5653bca6c7c2603e6e8228 DependenciesID=57f0cd5c543d0961e85bc8d29dba9674 StaticDependenciesID=dc3338ccc444f7f2b6b493fc86ae4be7 
+Importing 'GUID: 9c4f3d64e5380c9418aac7b2a2ddae96 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Wood_AO.png' with importer (TextureImporter)
+Imported 'GUID: 9c4f3d64e5380c9418aac7b2a2ddae96' -> (Import Result ID: 'bcaca1622177833ddeeb4545cb780b00') in 0.029 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9d11c31659aaa502da2eb374a1c5d278 DependenciesID=5a03e1d13727e458fa53295c22ad9e55 StaticDependenciesID=ec3bcaf79884a33149a8151a379801b0 
+Importing 'GUID: 9d7651f57343adf499ef0d35e7ef67eb - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Metall_SPECULAR.png' with importer (TextureImporter)
+Imported 'GUID: 9d7651f57343adf499ef0d35e7ef67eb' -> (Import Result ID: '4168b490a1ca99352fb1301fe2e4a0c6') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=753bfd7d0618433c599524e6cea11c32 DependenciesID=861f0b27af5fa5474003442725dc0bb6 StaticDependenciesID=370309523606cb70931f23c3e7d45ee2 
+Serialized file "Assets/2d pics/forest.jpg.meta" contains a TextureImporter object at version 1, below the supported minimum (10). Open and re-save the file to upgrade.
+Importing 'GUID: 1f9bcdf4941f03d499d955675a9dbac7 - Path: Assets/2d pics/forest.jpg' with importer (TextureImporter)
+Imported 'GUID: 1f9bcdf4941f03d499d955675a9dbac7' -> (Import Result ID: '69010c36b76565029ca399d58fffeda5') in 0.050 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=82285d5ef261d20e89a74ad5ccc0d88d DependenciesID=33eb33eaa062642d8ed7c3f7e384dc41 StaticDependenciesID=5710d988b95eaaad2dbb914b89350cfe 
+Importing 'GUID: 0178fcb869bafef4690d177d31d17db8 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader' with importer (ShaderImporter)
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Imported 'GUID: 0178fcb869bafef4690d177d31d17db8' -> (Import Result ID: 'ee532a540ad784d85f5c2354754a3b7b') in 0.054 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a80aa4b4c8beac94358541e26ab9e11f DependenciesID=2d3d37304efeacd9cf5bd37b985cec21 StaticDependenciesID=0b293342b0f1f53795c29fa35534785b 
+Importing 'GUID: b5ab6cb89ffa7004ca59c01dddd06493 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF SpaceWarp.shader' with importer (ShaderImporter)
+Imported 'GUID: b5ab6cb89ffa7004ca59c01dddd06493' -> (Import Result ID: 'f7e768c26512bfd404f512f98ca6b888') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=477f4d071838ffb8b35c3cdf168763df DependenciesID=85d40e2fe4b90d93aeeb11d5036f7cd5 StaticDependenciesID=a04498cf88b90f94690d16a3c5e8fd19 
+Importing 'GUID: 2ae3f84ba70f31a448850bf95ca45125 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SpaceWarp.shader' with importer (ShaderImporter)
+Imported 'GUID: 2ae3f84ba70f31a448850bf95ca45125' -> (Import Result ID: '470363daa1d1aa3f752f7f075db37977') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3db009615ec46fad085913d654d3b7fd DependenciesID=41122701e0b7eda53c5c8ead4d774439 StaticDependenciesID=ecd021d6447fcf5593ef8f877ba6fb41 
+Importing 'GUID: ea0dfc6bc246404eb370d76c28f331ab - Path: Assets/model/Feyloom/Resources/Built-in_Resources/Shader/Base Shader Built-in.shader' with importer (ShaderImporter)
+Imported 'GUID: ea0dfc6bc246404eb370d76c28f331ab' -> (Import Result ID: '0400f31fc1cddfbbb5ad07145519646b') in 0.261 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=348f9de64a31b9f30ebd1a972f756eca DependenciesID=0a41c8400f97d632843467501b0ce008 StaticDependenciesID=fc192a76b24eef2e71714169f1f5038e 
+Importing 'GUID: 5c6f31a5a80ebc04f8bcfdeed8327fe1 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF SSD SpaceWarp.shader' with importer (ShaderImporter)
+Imported 'GUID: 5c6f31a5a80ebc04f8bcfdeed8327fe1' -> (Import Result ID: '087f938a37b13b7c714c8c6780e967c0') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=faab67f54c3246553006a9c0e29224e0 DependenciesID=bdad07616eb169e6a028371b61bb3403 StaticDependenciesID=02c59544939cddb5438aa25d942228d5 
+Importing 'GUID: 2f52e8cb070aaf94289b130df84e2882 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD SpaceWarp.shader' with importer (ShaderImporter)
+Imported 'GUID: 2f52e8cb070aaf94289b130df84e2882' -> (Import Result ID: 'e0c797a0359811b104454366c53234eb') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5aed656615b2e55fe42b0b5d49280319 DependenciesID=ae6886bfcce0c61ef31ee5ccaa657bc5 StaticDependenciesID=26c5934442593efb6102c4adc6778202 
+Importing 'GUID: d03ed43fc9d8a4f2e9fa70c1c7916eb9 - Path: Assets/Settings/Lit2DSceneTemplate.scenetemplate' with importer (NativeFormatImporter)
+Imported 'GUID: d03ed43fc9d8a4f2e9fa70c1c7916eb9' -> (Import Result ID: '391c6b9f0170c03828fd2c74c8dc780c') in 0.019 seconds [static dependencies only]. Details - ImportResultOutputID=6f3ffacc6f64b12a1c7d647e08e704fe DependenciesID=7d4b5027b7debc1d00443ffbbaba9c3e StaticDependenciesID=e44321e8079aaa821b895facf6ffc9e9 
+Importing 'GUID: 71ff4323e8b09ca46a56dd76ceae394e - Path: Assets/PolyOne/Free Stickman/Animation/Yelling.anim' with importer (NativeFormatImporter)
+Imported 'GUID: 71ff4323e8b09ca46a56dd76ceae394e' -> (Import Result ID: '0050b00ebf12e2ab0cd78f674e912f11') in 0.027 seconds [static dependencies only]. Details - ImportResultOutputID=d31f8670f2d071aec3ebe83c2b6a75f7 DependenciesID=6c81f36ae6aca75d4c62faa5f592335b StaticDependenciesID=d6b096d4264e9cc7c7268bbde5894ecc 
+Importing 'GUID: 9187e68d9a4b44ca8be47d2bd5187610 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Skybox.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 9187e68d9a4b44ca8be47d2bd5187610' -> (Import Result ID: '0a6c8b711e0643acc95bf4a2434f0851') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=70e575019da431a4d3980124e81df5f2 DependenciesID=fb830506111eb4627105003e808e609c StaticDependenciesID=8308fb3d758411419fac486de3b4de07 
+Importing 'GUID: 1217244cb00a429c8085e403242c2cfa - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/Material/M_Wooden_Axe.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1217244cb00a429c8085e403242c2cfa' -> (Import Result ID: 'c7a3b88457833b61e49dfb08327228ef') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=88fe551afae0725f128fcfa0679c9d86 DependenciesID=728e397109fff4a760931ff4e2b6d1a3 StaticDependenciesID=0d185ec0757c1165bc421fb8d6a8f518 
+Importing 'GUID: 229a850926202974c93eec06c12d3ea3 - Path: Assets/model/Idle.anim' with importer (NativeFormatImporter)
+Imported 'GUID: 229a850926202974c93eec06c12d3ea3' -> (Import Result ID: '76a5c4fed5fe2d611fd4620f60d4a9a1') in 0.022 seconds [static dependencies only]. Details - ImportResultOutputID=3e3a989d9aeae99aa8df4e1bfe0bbc81 DependenciesID=ff2e9878ec5cdde9afd4576783d34537 StaticDependenciesID=604f537d9d6d3643849bf82244e7c34c 
+Importing 'GUID: 82ef5db76d1243f2816ca65b9566f3cd - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/Lighting Settings.lighting' with importer (NativeFormatImporter)
+LightingSettings: switching bake backend from 2 to 1.
+Imported 'GUID: 82ef5db76d1243f2816ca65b9566f3cd' -> (Import Result ID: '17368e1f8c88ae0f567881cc368715b0') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=0cf60e4b54a18c6f12c4ce65cb5d353c DependenciesID=fb2e8e39c66adced7908189e55583f19 StaticDependenciesID=eb2d00ef6217eb462849830f2c775f87 
+Importing 'GUID: 635f436accdefc34eb745c56e16a326f - Path: Assets/3D Models/Props/Weapons/Axe/Mesh/Materials/Metal.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 635f436accdefc34eb745c56e16a326f' -> (Import Result ID: '85e4c08d97c1de118047288b5f481864') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=b2cc20e68cf6d8d114bbdb4b189f8ed1 DependenciesID=63de7267a02d360a4537ce1ba13a953a StaticDependenciesID=edd0bad80e202079336659c6f1c17528 
+Importing 'GUID: 832aca675d360e1458c4fd1a192337bc - Path: Assets/3D Models/Props/Weapons/Axe/Mesh/Materials/Wood.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 832aca675d360e1458c4fd1a192337bc' -> (Import Result ID: '8277ae461d672bf1cc4d24e5660f7d51') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=0a109259037334b2c24bda11a405910b DependenciesID=a3f60dae50d0c40facc8e9ed60c57b52 StaticDependenciesID=2ffb1dededbb1993ef9126fa2cde880d 
+Importing 'GUID: e32a985c29be48678f0e8b13fd2e4401 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Material/M_Wooden_Axe.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e32a985c29be48678f0e8b13fd2e4401' -> (Import Result ID: '3a3706533d74585f5e39bf2731aca0a2') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=bbe0daafe69bfe9a13d0ff627a4582d7 DependenciesID=1d91be5c8254786d267b4c69061499b3 StaticDependenciesID=d59b69d982536e79a95e0d9aaf317d4b 
+Importing 'GUID: c41694e4ecdd7ab429d7cfde31d533ce - Path: Assets/3D Models/Props/Weapons/Axe/Example/Materials/FloorMaterial.mat' with importer (NativeFormatImporter)
+Imported 'GUID: c41694e4ecdd7ab429d7cfde31d533ce' -> (Import Result ID: 'adf34268855e936bde4294079aded3ff') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=5e68cb5d726ef7d03997d9feb8a03c01 DependenciesID=121f86a1ad637519497c051c69d78cd1 StaticDependenciesID=82056e70ca282e67e522a9d6358df91e 
+Importing 'GUID: e40d7fe61ba8438ea8206c05675a5713 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Material/M_Wooden_Axe.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e40d7fe61ba8438ea8206c05675a5713' -> (Import Result ID: '71c44dce9c82d27e32bae8f117477f9b') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=1a48fb9f461e1bd7c1658de58f2ed9bb DependenciesID=fa3ee9bbd3d962f06c5d37032532336e StaticDependenciesID=c53847606b09b92b03ecd76576615186 
+Importing 'GUID: 151bf65d4ee625b4ca5d5d8ff89e2c64 - Path: Assets/PolyOne/Free Stickman/Animation/Swimming.anim' with importer (NativeFormatImporter)
+Imported 'GUID: 151bf65d4ee625b4ca5d5d8ff89e2c64' -> (Import Result ID: 'e3d6e21d45e68ced0a307cd9be7c16dd') in 0.021 seconds [static dependencies only]. Details - ImportResultOutputID=03244db0ea5270d9401ec398e73aac76 DependenciesID=10b5f2206f3266475bcb21e1b831a6c6 StaticDependenciesID=b283d9fbed1286ca321a8ba60bd835dc 
+Importing 'GUID: 35c7bfc9449698741a173316fbb1f0b1 - Path: Assets/PolyOne/Free Stickman/Animation/Jumping Up.anim' with importer (NativeFormatImporter)
+Imported 'GUID: 35c7bfc9449698741a173316fbb1f0b1' -> (Import Result ID: 'e0e4926c7b8a27aff5c44695797b41ca') in 0.010 seconds [static dependencies only]. Details - ImportResultOutputID=eb4d998c74f384533b30177e6aee9705 DependenciesID=bd36e441d89a49ce1856fc9271f34008 StaticDependenciesID=b95fa9bb3134525a72f276dba941316e 
+Importing 'GUID: a6d38a0ddbddc584981ce49713b43b93 - Path: Assets/PolyOne/Free Stickman/Animation/Idle.anim' with importer (NativeFormatImporter)
+Imported 'GUID: a6d38a0ddbddc584981ce49713b43b93' -> (Import Result ID: '4763f51bffb7fbde6c896e9ebc37a9ab') in 0.022 seconds [static dependencies only]. Details - ImportResultOutputID=b01f9083bbbb8e3934ed82e411af708b DependenciesID=2269f33f64e805d5e2fd1f3d9bf6fdd2 StaticDependenciesID=e1438cf9226e179cc8379548f938f425 
+Importing 'GUID: a6e7b6e8790699e49952a32aefe25415 - Path: Assets/model/Run.anim' with importer (NativeFormatImporter)
+Imported 'GUID: a6e7b6e8790699e49952a32aefe25415' -> (Import Result ID: '101860144ec95ff86d1379e29894fa2e') in 0.017 seconds [static dependencies only]. Details - ImportResultOutputID=cb8c460f60e30eefc84edf0852769b9a DependenciesID=91d4222f4bcd0c46e95d050ce9a6b728 StaticDependenciesID=dcd64f4e3178e7e61c912336bec16bb1 
+Importing 'GUID: 274fe0147c482fc4d9577e71db835b85 - Path: Assets/PolyOne/Free Stickman/Animation/Run Fast.anim' with importer (NativeFormatImporter)
+Imported 'GUID: 274fe0147c482fc4d9577e71db835b85' -> (Import Result ID: 'c817500b00071afd130c0dad02b7318f') in 0.008 seconds [static dependencies only]. Details - ImportResultOutputID=969f9be66d7ad6159de6ae399e0cab61 DependenciesID=5329febce772bdf0be40848d17a8a707 StaticDependenciesID=733b0a9256c637213a2296f42c1d01d7 
+Importing 'GUID: 48440327ac6241f0993081ede88557a1 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/Material/M_Stand.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 48440327ac6241f0993081ede88557a1' -> (Import Result ID: '41c37dd2d61911b0625b702efc7ae025') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=39e3a4071d2d90593555e1be6391403f DependenciesID=787c029af09221b84f968863241f7417 StaticDependenciesID=747240fcb21471093feb8f115e18463f 
+Importing 'GUID: 7840097257bb4088b3f359fafed2f460 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Material/M_Stand.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 7840097257bb4088b3f359fafed2f460' -> (Import Result ID: '189c46ba83968051ea9f956c0f774cec') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=dac9bb52a229c9ed9c1bec1d9f8b37b9 DependenciesID=ca0d99cdb1298dccc8f7c354e4b37d2f StaticDependenciesID=c05df3799663ea620ce149f7e0f987c9 
+Importing 'GUID: e89e844ec1f170945952097b22e0f656 - Path: Assets/PolyOne/Free Stickman/Materials/Plane_M.mat' with importer (NativeFormatImporter)
+Imported 'GUID: e89e844ec1f170945952097b22e0f656' -> (Import Result ID: 'cbf73b412f6951c69eb227e968f2196f') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=32db64f72f6ae91338efa1c7dd0c9048 DependenciesID=79f073766e720e4716800af21551b160 StaticDependenciesID=5c5982348790e4e3353285bfa5343372 
+Importing 'GUID: 59fcc24db00037d4992507efebc4a60c - Path: Assets/model/PolyOne/Free Stickman/Materials/Stickman_M.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 59fcc24db00037d4992507efebc4a60c' -> (Import Result ID: '3dd9e6aca382558c374c7254ed8119ad') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=58401d4e9dc162c1902d3967d0ab8ff0 DependenciesID=f0b1327c76a85847a7b42678244d31ac StaticDependenciesID=6a3f5f2b50a25a5825cb5e42ce1881ae 
+Importing 'GUID: 0aee8bc2cbd44c5dac90fbb34c47fde2 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Material/M_Stand.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 0aee8bc2cbd44c5dac90fbb34c47fde2' -> (Import Result ID: 'cfc2f86753435ca13ff557161a6a448f') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=7a4f3968646000043eedf92018327bb8 DependenciesID=132b434588f591bdbcb3cb338249bca1 StaticDependenciesID=7d9bbb7f6f44e6f52785373b0554fea7 
+Importing 'GUID: 9cf083f76e0f79741ad4d9a89fa74b11 - Path: Assets/PolyOne/Free Stickman/Animation/Run.anim' with importer (NativeFormatImporter)
+Imported 'GUID: 9cf083f76e0f79741ad4d9a89fa74b11' -> (Import Result ID: 'fe03467b0d23022d431eaaf13d6018b4') in 0.010 seconds [static dependencies only]. Details - ImportResultOutputID=21bf942aa4c29b620d5c697244a2bee8 DependenciesID=bb3325f75c4e331b151c529e6d6873e5 StaticDependenciesID=d1e25b500809033a5b14fe1070427d51 
+Importing 'GUID: ed7feb55c9c243c46874fdee86757818 - Path: Assets/PolyOne/Free Stickman/Animation/Sitting.anim' with importer (NativeFormatImporter)
+Imported 'GUID: ed7feb55c9c243c46874fdee86757818' -> (Import Result ID: '2ec9ee49d0887f1970ae6437b60a3fb8') in 0.036 seconds [static dependencies only]. Details - ImportResultOutputID=e07d2d2983640811827a8c858b4919fc DependenciesID=96ad742baf5d2d0a356649bf66a60ab3 StaticDependenciesID=679a7ba0311189f89743a54817084d7b 
+Importing 'GUID: dfddfcf9f36a5934e8619cfa6905d4a9 - Path: Assets/PolyOne/Free Stickman/Animation/Walk.anim' with importer (NativeFormatImporter)
+Imported 'GUID: dfddfcf9f36a5934e8619cfa6905d4a9' -> (Import Result ID: 'ed9d2b37a48b60203812e50c835a42d7') in 0.013 seconds [static dependencies only]. Details - ImportResultOutputID=2dbe55d20bf6386fd35df48c29f51a7e DependenciesID=3f3bf82def07fdab1cd11099074d7e4b StaticDependenciesID=5f01ca89773dd0d0da2591d654bedfac 
+Importing 'GUID: df9f6241361845dda50ee7e71971d305 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/SkyBox.mat' with importer (NativeFormatImporter)
+Imported 'GUID: df9f6241361845dda50ee7e71971d305' -> (Import Result ID: '3e9246479dfc34a3993c8e69307b9fe7') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=34c04fb3a9b6977d3ae9f889991e8d64 DependenciesID=4e380338fbf4fb2e41a32de7942e97f9 StaticDependenciesID=8b1171a40a8cdbc1eed2a6b237afe4e5 
+Importing 'GUID: 3461ffbf3c614ba9a48f9e3b572e7c88 - Path: Assets/model/Feyloom/Resources/URP_Resources/Shaders/Base Shader URP.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+Worker ready: AssetImportWorkerHW0 0
+Imported 'GUID: 3461ffbf3c614ba9a48f9e3b572e7c88' -> (Import Result ID: 'f913b71d9d01085e92276796c3ea2aba') in 0.578 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3c57a5bfeccd4e734a20f378ae5e1c34 DependenciesID=62bdfdc48643a596f1428a1d6527dd9d StaticDependenciesID=1f9f552d8fd65f6092dc92ff2963c452 
+Importing 'GUID: e6ac42fa9ef44c4ba7ea33ce1f294732 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/Shaders/Base Shader HDRP.shadergraph' with importer (ScriptedImporter : Unity.ShaderGraph.Editor:UnityEditor.ShaderGraph:ShaderGraphImporter)
+WARNING: Shader Unsupported: 'Feyloom_HDRP/Base Shader HDRP' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+WARNING: Shader Unsupported: 'Feyloom_HDRP/Base Shader HDRP' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Imported 'GUID: e6ac42fa9ef44c4ba7ea33ce1f294732' -> (Import Result ID: '90a660605b3525e0d05667fbf7be3ee5') in 0.024 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e9481b108d043ac4efd1d3bc7c52e7a4 DependenciesID=c831dcb9e525f75562a9b9b613f30dd0 StaticDependenciesID=5402f18a3d4725cdec92bb756c2323ed 
+Importing 'GUID: 4156215c5e6d2734283fdb349e5032df - Path: Assets/model/3D Models/Free Pack - Stick Man.fbx' with importer (FBXImporter)
+Imported 'GUID: 4156215c5e6d2734283fdb349e5032df' -> (Import Result ID: '005ac4a1a92760ab5f7a2a8113aa6d3f') in 0.084 seconds [static dependencies only]. Details - ImportResultOutputID=c79d81d4a6f395906d5724901f85c142 DependenciesID=6fe14e91add4673760c305b7353762a3 StaticDependenciesID=663213fa3d4b724a6d9761d2f4757aeb 
+Importing 'GUID: e24a4a23f7c346e59902cbf46204212e - Path: Assets/model/Feyloom/Wooden_Axe/Mesh/SM_Wooden_Axe.fbx' with importer (FBXImporter)
+Imported 'GUID: e24a4a23f7c346e59902cbf46204212e' -> (Import Result ID: 'b9094bd030a7c07798374ad71a510ed9') in 0.021 seconds [static dependencies only]. Details - ImportResultOutputID=5b18dbefc974700d4a42f20d1fce1421 DependenciesID=d847b7dae7a9067b266a7b8481a906c6 StaticDependenciesID=bf3686690def0f3c24cda9ac71bf358f 
+Importing 'GUID: a3c79b517b8516e48afb4b88d00b9c0f - Path: Assets/PolyOne/Free Stickman/Model/SM_Plane.fbx' with importer (FBXImporter)
+Imported 'GUID: a3c79b517b8516e48afb4b88d00b9c0f' -> (Import Result ID: 'e003c74fb68b2d6ed1066c92a01c892b') in 0.028 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d20b738666cfea38370a90b57dc360dc DependenciesID=2cbb8fddb3e9e5882e7c65af49e10e70 StaticDependenciesID=d2045679a9d0479025a07dc0cf0a8fbb 
+Importing 'GUID: c394a819bfefc504bb664291eb4dc202 - Path: Assets/model/axe_clip.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 42.240807%;
+Imported 'GUID: c394a819bfefc504bb664291eb4dc202' -> (Import Result ID: '6320f9be64d4bea94e732f5f3ef7b792') in 0.073 seconds [static dependencies only]. Details - ImportResultOutputID=da991a15e54cfb3676a2661f2e7f1adb DependenciesID=92527cd67f15cb1bbd018d4839a36413 StaticDependenciesID=7699d7ad23a40a34cc76c0e7be1f9866 
+MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/3D Models/Props/Weapons/Axe/Mesh/Axe.FBX)
+Importing 'GUID: f31859dbadd854a4d9bc42fec08f4443 - Path: Assets/3D Models/Props/Weapons/Axe/Mesh/Axe.FBX' with importer (FBXImporter)
+MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/3D Models/Props/Weapons/Axe/Mesh/Axe.FBX)
+MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/3D Models/Props/Weapons/Axe/Mesh/Axe.FBX)
+MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/3D Models/Props/Weapons/Axe/Mesh/Axe.FBX)
+Imported 'GUID: f31859dbadd854a4d9bc42fec08f4443' -> (Import Result ID: 'fa207a959f922696854c736cc1bae7ad') in 0.022 seconds [static dependencies only]. Details - ImportResultOutputID=9d8fb0346557562557bf8ac8804a9239 DependenciesID=b85231cc905aeb5b9e02c98fd872fd47 StaticDependenciesID=99357dcea6d664f87648b3a7f3334b72 
+Importing 'GUID: 4b4802b362894416814689b81d0e9be0 - Path: Assets/model/Feyloom/Wooden_Axe/Mesh/Stand.fbx' with importer (FBXImporter)
+Imported 'GUID: 4b4802b362894416814689b81d0e9be0' -> (Import Result ID: '86ee330af9969b80da454e64ee9c200d') in 0.018 seconds [static dependencies only]. Details - ImportResultOutputID=633985a4176911a2690f2af809c57ed3 DependenciesID=91b728904f6d4e1d8a9efd386b45b11f StaticDependenciesID=af0576fc5690f5f26dc1f66733cdc670 
+Importing 'GUID: 48502b47636842d42aa652d235c13a04 - Path: Assets/model/stickanimation.controller' with importer (NativeFormatImporter)
+Imported 'GUID: 48502b47636842d42aa652d235c13a04' -> (Import Result ID: '9f968a74ca68c1abdb8dc93ef027ade4') in 0.009 seconds [static dependencies only]. Details - ImportResultOutputID=a059ae2345592b534a4c45a13ad45879 DependenciesID=fd3cf84f4d7e41a50f8cec332c0fba63 StaticDependenciesID=67de471ec19ac597e82dd06d7b31dd2e 
+Importing 'GUID: 7dcc7ed1dbec3c1478847df79f8a8a86 - Path: Assets/PolyOne/Free Stickman/Animation/Controler/Stickman_Controler.controller' with importer (NativeFormatImporter)
+Imported 'GUID: 7dcc7ed1dbec3c1478847df79f8a8a86' -> (Import Result ID: 'c5a0c7ad4fa371a96d4b507317082379') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=ea06a5c8767a5691865d324607b679c9 DependenciesID=054ae5a53dd6449ae10f88930c8ccc7e StaticDependenciesID=7e61e8984df289faa320a8551ea8a175 
+Importing 'GUID: 91c75439b3af4f7fbb6ebd185ca7e89e - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/HDRenderPipelineGlobalSettings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 91c75439b3af4f7fbb6ebd185ca7e89e' -> (Import Result ID: '4e04baacfa0e2c41d6d5cbebd8f0aff9') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=a7781bb425c16b04597f445a6e782f55 DependenciesID=c9a8386951e42f931cafe412e556ccaf StaticDependenciesID=db7b72a360a9c6acc35e124a531d5564 
+Importing 'GUID: 424799608f7334c24bf367e4bbfa7f9a - Path: Assets/Settings/Renderer2D.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 424799608f7334c24bf367e4bbfa7f9a' -> (Import Result ID: '2c37c91f5e923eb72b1d35edfc4b1898') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=44e4c40a9c8a01a6802c7c4961f99e44 DependenciesID=9d0163e9b4c282a5b20710cd596d2fb3 StaticDependenciesID=530cb651cf1598d8903f713010cbac2e 
+Importing 'GUID: 838d96eceb6e4836a2f4e65d33227766 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/HDRenderPipelineAsset.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 838d96eceb6e4836a2f4e65d33227766' -> (Import Result ID: '5832b270e3d53efb8c02931a4bb9c8c0') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=ac9078fbbcfbf2c1dc098392751565fb DependenciesID=b91fed84d52401a5bad402b9bfb17a01 StaticDependenciesID=3a271e8a300e277cf4b0ec1174e34b7b 
+Importing 'GUID: 93b439a37f63240aca3dd4e01d978a9f - Path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 93b439a37f63240aca3dd4e01d978a9f' -> (Import Result ID: '0b059e0a62967a3dd77f2aae90d4fbc9') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=4a90f3401e2dad1fd5315e86caade7f5 DependenciesID=057efd3bcb039dc87c999d38c0d081e5 StaticDependenciesID=45ec2ff9487f833e03ea617a53514550 
+Importing 'GUID: 0508759cb2d64cb4b64230c298c07357 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/FoliageDiffusionProfile.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 0508759cb2d64cb4b64230c298c07357' -> (Import Result ID: '7f274bbba75af357291b9488163b836b') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=bb32484ccd51621a9fa9b5d43d9e9662 DependenciesID=d08357ed031d8ca2d5c879b5d65caead StaticDependenciesID=598742ca7bb5d125c42170d0305a6d75 
+Importing 'GUID: a553fee14b6e478e9513972548c83cda - Path: Assets/model/Feyloom/Resources/URP_Resources/URPDefaultResources/UniversalRenderPipelineAsset.asset' with importer (NativeFormatImporter)
+Imported 'GUID: a553fee14b6e478e9513972548c83cda' -> (Import Result ID: 'ced194c17c846f02c217c3c6bae6140c') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=2f6002cbddec83784d0606366fa25ecc DependenciesID=7aa6f4131a7ccf6317cd03b93cf8d6f1 StaticDependenciesID=40996a759d93a14a80cb40b2fc44dbb5 
+Importing 'GUID: 6782eb4762367ed4badae0f1e7f8f81d - Path: Assets/URPDefaultResources/DefaultRenderPipeline.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 6782eb4762367ed4badae0f1e7f8f81d' -> (Import Result ID: '21267fa4bfc1e0b005b619f09dedc63a') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=2020c598ea537e21ec13b0684d43dc98 DependenciesID=374e35394fd6980fc646d0c46d132659 StaticDependenciesID=e9ca774b2f0407d0778cec2fbf3c7127 
+Importing 'GUID: 681886c5eb7344803b6206f758bf0b1c - Path: Assets/Settings/UniversalRP.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 681886c5eb7344803b6206f758bf0b1c' -> (Import Result ID: 'ab030297f4af79021ef77dae645f5ad1') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=078100d1013181441b4793ab47d9686a DependenciesID=e5e1e9aa904c7fe9967563c0601fffe2 StaticDependenciesID=4c7f8d946034eadee6b413d7d0116ea4 
+Importing 'GUID: aad08e878a094d1d83adaf8775822bfe - Path: Assets/model/Feyloom/Resources/URP_Resources/URPDefaultResources/UniversalRenderPipelineAsset_Renderer.asset' with importer (NativeFormatImporter)
+Imported 'GUID: aad08e878a094d1d83adaf8775822bfe' -> (Import Result ID: 'b14bab595d6eca10ba73605d4a51983a') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=25ac8884615e9c88f2b5f40dbb3f612d DependenciesID=44c7df0c56ac893e1c48afa48d6c9c16 StaticDependenciesID=b8bd2a799a7f1ea37aed62754356d85b 
+Importing 'GUID: da073a3722494c1aa8d930940194085a - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/Sky and Fog Settings Profile.asset' with importer (NativeFormatImporter)
+Imported 'GUID: da073a3722494c1aa8d930940194085a' -> (Import Result ID: '4041d8983da3d30a4a8326d6e6c68bad') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=428e7ba048869ee19664fe8f84683191 DependenciesID=09f24c484e44652bc8a1dbaf740fca53 StaticDependenciesID=76f9849b516ba9e50e1f6d7150ca9a61 
+Importing 'GUID: 1b92c0a3d23d4ccf807e80c9d0b04618 - Path: Assets/model/Feyloom/Resources/URP_Resources/URPDefaultResources/UniversalRenderPipelineGlobalSettings.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 1b92c0a3d23d4ccf807e80c9d0b04618' -> (Import Result ID: 'eccb596d1b7860d7ce4649478669a580') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=f4c058c81792f88633fdc853eeafd679 DependenciesID=7862b8c358674936211e9c80ba2017da StaticDependenciesID=8cf98f83dbf2bba8c936480e0b58dc78 
+Importing 'GUID: 1bc37c5c74b2441e9becf2c4a6cb7e36 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/DefaultSettingsVolumeProfile.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 1bc37c5c74b2441e9becf2c4a6cb7e36' -> (Import Result ID: 'fd7f4a1f5e97fda3e7fec8616c85e08c') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=1a05b983cffe70743615bac0781fb610 DependenciesID=67bf7e9a177378b451308190585e0d15 StaticDependenciesID=12e8e70171758329d5ec103df18e7407 
+Importing 'GUID: bc541254f81d46888311ecf5fb8cc976 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/DefaultLookDevProfile.asset' with importer (NativeFormatImporter)
+Imported 'GUID: bc541254f81d46888311ecf5fb8cc976' -> (Import Result ID: 'c3f83f67fda4ab8f326869b80c9b053e') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=6dc063212188432c6e84b00aa7951d73 DependenciesID=800c817e23a7fd39c907b5e1f06c24b5 StaticDependenciesID=1023b320e8241bb7c835eb250b2c9c6e 
+Importing 'GUID: aed5202a0efcea941a7823fbf1856762 - Path: Assets/URPDefaultResources/Default_Forward_Renderer.asset' with importer (NativeFormatImporter)
+Imported 'GUID: aed5202a0efcea941a7823fbf1856762' -> (Import Result ID: 'f377dc358e256b4c425ff57ebb12207c') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=6a271e0dc142deaac385101698ddfecf DependenciesID=86f73cbb373bc305031140740d358ff2 StaticDependenciesID=82616c29c6d649187c3aa80ec9f9e06a 
+Importing 'GUID: 3f9215ea0144899419cfbc0957140d3f - Path: Assets/Settings/DefaultVolumeProfile.asset' with importer (NativeFormatImporter)
+Imported 'GUID: 3f9215ea0144899419cfbc0957140d3f' -> (Import Result ID: '74b9622cf78a80cd49dea6ccb2c3b2ed') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=5bfaf9117e47d02731078ad2c9f060d0 DependenciesID=59d244dca0d5769eab3fa53e7099b990 StaticDependenciesID=c27fa812d30e29abb802aa0542737258 
+Importing 'GUID: c18dcdaab990a904cab2d87119975415 - Path: Assets/3D Models/Props/Weapons/Axe/README.md' with importer (TextScriptImporter)
+Imported 'GUID: c18dcdaab990a904cab2d87119975415' -> (Import Result ID: 'a03764ded18470dfe70dc6fe5c615d23') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=e4670093851a3c38adf5c8eae971c66e DependenciesID=bb612d5a361c94c88e7c432d9533d3a3 StaticDependenciesID=1b36ee80b605436e9bc8546ddf3020d6 
+Importing 'GUID: 2bcd2660ca9b64942af0de543d8d7100 - Path: Assets/Settings/InputSystem_Actions.inputactions' with importer (ScriptedImporter : Unity.InputSystem:UnityEngine.InputSystem.Editor:InputActionImporter)
+Imported 'GUID: 2bcd2660ca9b64942af0de543d8d7100' -> (Import Result ID: '965936a1a0efcd0fd2e4e63a51c245a8') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=28e9302d928728d1b189fbb37c5105c0 DependenciesID=25d0b86d76c8e1436c0bcdc9b2b99c58 StaticDependenciesID=5d8db933e5911a6dd6adac43bbf83c0d 
+Importing 'GUID: 50848a30e75a5ba4993f648541a39f88 - Path: Assets/3D Models/Props/Weapons/Axe/Example/Prefabs/ShowRoom.prefab' with importer (PrefabImporter)
+Imported 'GUID: 50848a30e75a5ba4993f648541a39f88' -> (Import Result ID: '40ce221bb7904ad2010f86c45af01b95') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=61fcee7cc52c6d921bf6443289150cdf DependenciesID=7d3e1d081f4707edcb0ea21baf9a26a6 StaticDependenciesID=9a5adbccebd038f8a507b547200ed8aa 
+Importing 'GUID: e0a029d5848f44208ba9443848f72a04 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/Prefab/SM_Wooden_Axe.prefab' with importer (PrefabImporter)
+Imported 'GUID: e0a029d5848f44208ba9443848f72a04' -> (Import Result ID: '8ebfb7dc28d61f15d74121e0e95edc82') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2f9f3c27e7d158d665fcbdbe5d889ab0 DependenciesID=16ce58ac329d27ea00456c285571df22 StaticDependenciesID=41b7e1e3a12cf2470367ecade5ec2bb7 
+Importing 'GUID: 91885ca43b084e4f81fc4be3f654a07a - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Prefab/SM_Wooden_Axe.prefab' with importer (PrefabImporter)
+Imported 'GUID: 91885ca43b084e4f81fc4be3f654a07a' -> (Import Result ID: '48e3e55f58e745087f18e3f0c7064aeb') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a237b20f9744198346d79b66d401b953 DependenciesID=647dc58d558910bc8d68d45bfd38655f StaticDependenciesID=59340dee2339891cbcffe41914ee2f29 
+Importing 'GUID: d245a2a41598460b9e1043b3e9fc273c - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/Prefab/Stand.prefab' with importer (PrefabImporter)
+Imported 'GUID: d245a2a41598460b9e1043b3e9fc273c' -> (Import Result ID: 'b59025fed536349784c0ceb207ab0359') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cb96b89e0241812411e298ee0307a4a5 DependenciesID=25bc021d0257d9534dae53e404b36dcf StaticDependenciesID=15c6e738f0a0f60135fc0a79e1a81850 
+Importing 'GUID: 63b93065507145b194441b76f4bca58d - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Prefab/SM_Wooden_Axe.prefab' with importer (PrefabImporter)
+Imported 'GUID: 63b93065507145b194441b76f4bca58d' -> (Import Result ID: '014c498c007a7e91495bee2892bb6263') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=80f832ab44653c669b7b60890d567f0b DependenciesID=9641109cc655a67aa3ed608f8be0571b StaticDependenciesID=204ae0378b322b45cc8e6fbd651ec15f 
+Importing 'GUID: 36e8f8b875104644a2969341b0ba631b - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Prefab/Stand.prefab' with importer (PrefabImporter)
+Imported 'GUID: 36e8f8b875104644a2969341b0ba631b' -> (Import Result ID: 'fb5db306992592ec748b6df49dceaf2d') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=22523424102547fd04ba82e7a81faab1 DependenciesID=3472a3ec94800f12a9ed1b75926d7ab6 StaticDependenciesID=a036876c634e943ffb95e30d3af516ab 
+Importing 'GUID: 19682540d8a014522a319b1cf788aee2 - Path: Assets/Darth_Artisan/Free_Trees/Prefabs/Fir_Tree.prefab' with importer (PrefabImporter)
+Imported 'GUID: 19682540d8a014522a319b1cf788aee2' -> (Import Result ID: '644da4c720f8ed6c01b05104ac120e96') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=d447ed5e1a9cbf68308e7345047113eb DependenciesID=d0858c0b432f56df129ebb6ea1d260aa StaticDependenciesID=b1732e24ab510f1fe933ad713325d97b 
+Importing 'GUID: fa8851cbaabf1f840916c351560de0b4 - Path: Assets/PolyOne/Free Stickman/Prefabs/SM_Plane.prefab' with importer (PrefabImporter)
+Imported 'GUID: fa8851cbaabf1f840916c351560de0b4' -> (Import Result ID: '0de87841843df39848d9f67a5218f6d1') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=181ba8e9c166e892942faa511517f4ec DependenciesID=40f549c8b8b2f02713a0860f3836b316 StaticDependenciesID=73af58c0ba775d8fab34f6192599c195 
+Importing 'GUID: bb85a9e6eda3b3b48aa7d59715e0967e - Path: Assets/Resources/KayKit/Mannequin_Medium.prefab' with importer (PrefabImporter)
+Imported 'GUID: bb85a9e6eda3b3b48aa7d59715e0967e' -> (Import Result ID: 'fe235028841f013159d240c384ca2bbe') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=13093676ed9a507b57145292e70ab38a DependenciesID=b609fe9f8ccb63af25884efa3ca65d6f StaticDependenciesID=f552bf3a1bb3cbdb17d0e42106266cee 
+Importing 'GUID: fd6e8cda0b67ece4cb7de8333599a795 - Path: Assets/model/axing_stick 2 1.prefab' with importer (PrefabImporter)
+Imported 'GUID: fd6e8cda0b67ece4cb7de8333599a795' -> (Import Result ID: '88763ed683fad4ef0f78d8494285b8c6') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=8360a66763c5ae6dedc36dd28aa9fd5c DependenciesID=f374b392235aefd2b7550ff1914eea2b StaticDependenciesID=8437f65398279d1e16ba5bceac8007b3 
+Importing 'GUID: 1e5b957111ec4570b9086c68b531c5d8 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Prefab/Stand.prefab' with importer (PrefabImporter)
+Imported 'GUID: 1e5b957111ec4570b9086c68b531c5d8' -> (Import Result ID: '16d6bb1647ba84445d9f533101e407ea') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=752a268f5fb1575d38a81bcd7fac744f DependenciesID=56aa870a91c2f3ca45434eaa7d9d8d8a StaticDependenciesID=875beca20d513f62d91d016fdb6370e5 
+Importing 'GUID: 8fba94173e2a97041a18861de4fdcc9c - Path: Assets/PolyOne/Free Stickman/Prefabs/Free Pack - Stick Man.prefab' with importer (PrefabImporter)
+Imported 'GUID: 8fba94173e2a97041a18861de4fdcc9c' -> (Import Result ID: '135a0351bad71a74a698440dd6b1e83e') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=f78af80af8c595790c6b8e3db27db8b5 DependenciesID=e53f38cbc92d521b45efea9d1b2b5d56 StaticDependenciesID=74b5c1791a6decb295dd102ff2617fb4 
+WARNING: Shader Unsupported: 'Feyloom_HDRP/Base Shader HDRP' - All subshaders removed
+WARNING: Shader Did you use #pragma only_renderers and omit this platform?
+WARNING: Shader If subshaders removal was intentional, you may have forgotten turning Fallback off?
+Shader 'TextMeshPro/Distance Field - SpaceWarp': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Shader 'TextMeshPro/Distance Field SSD - SpaceWarp': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Shader error in 'TextMeshPro/Mobile/Distance Field - 2 Pass': Couldn't open include file 'TMPro_Properties.cginc'. at Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader(96)
+Shader error in 'TextMeshPro/Mobile/Distance Field - 2 Pass': Couldn't open include file 'TMPro_Properties.cginc'. at Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader(280)
+Shader error in 'TextMeshPro/Mobile/Distance Field - SpaceWarp': Couldn't open include file 'TMPro_Properties.cginc'. at Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SpaceWarp.shader(96)
+Shader error in 'TextMeshPro/Mobile/Distance Field - SpaceWarp': Couldn't open include file 'TMPro_Properties.cginc'. at Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SpaceWarp.shader(266)
+Shader warning in 'TextMeshPro/Mobile/Distance Field - SpaceWarp': #pragma enable_d3d11_debug_symbols has been deprecated, instead please use #pragma enable_debug_symbols at line 86
+Shader warning in 'TextMeshPro/Mobile/Distance Field - SpaceWarp': #pragma enable_d3d11_debug_symbols has been deprecated, instead please use #pragma enable_debug_symbols at line 256
+Shader error in 'TextMeshPro/Distance Field - SpaceWarp': Couldn't open include file 'TMPro_Properties.cginc'. at Assets/TextMesh Pro/Shaders/TMP_SDF SpaceWarp.shader(128)
+Shader error in 'TextMeshPro/Distance Field - SpaceWarp': Couldn't open include file 'TMPro_Properties.cginc'. at Assets/TextMesh Pro/Shaders/TMP_SDF SpaceWarp.shader(342)
+Shader error in 'TextMeshPro/Mobile/Distance Field SSD - SpaceWarp': Couldn't open include file 'TMPro_Properties.cginc'. at Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD SpaceWarp.shader(100)
+Shader error in 'TextMeshPro/Mobile/Distance Field SSD - SpaceWarp': Couldn't open include file 'TMPro_Properties.cginc'. at Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile SSD SpaceWarp.shader(285)
+Shader error in 'TextMeshPro/Distance Field SSD - SpaceWarp': Couldn't open include file 'TMPro_Properties.cginc'. at Assets/TextMesh Pro/Shaders/TMP_SDF SSD SpaceWarp.shader(129)
+Shader error in 'TextMeshPro/Distance Field SSD - SpaceWarp': Couldn't open include file 'TMPro_Properties.cginc'. at Assets/TextMesh Pro/Shaders/TMP_SDF SSD SpaceWarp.shader(332)
+MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/3D Models/Props/Weapons/Axe/Mesh/Axe.FBX)
+Shader 'TextMeshPro/Distance Field - SpaceWarp': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Shader 'TextMeshPro/Distance Field SSD - SpaceWarp': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Refreshing native plugins compatible for Editor in 5.59 ms, found 5 plugins.
 
-Asset Pipeline Refresh (id=cebd5219d46ad8341a043ccb2d94e05d): Total: 6.472 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+Asset Pipeline Refresh (id=bd8751f9c1a3ac541af9f705f3dc6783): Total: 20.383 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
-		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=2641 ms
-		Asset DB Callback time: managed=75 ms, native=51 ms
-		Scripting: domain reloads=1, domain reload time=2076 ms, compile time=1501 ms, other=125 ms
+		Imports: total=141 (actual=141, local cache=0, cache server=0)
+		Asset DB Process Time: managed=177 ms, native=7966 ms
+		Asset DB Callback time: managed=753 ms, native=3425 ms
+		Scripting: domain reloads=1, domain reload time=2681 ms, compile time=5268 ms, other=110 ms
 		Project Asset Count: scripts=1896, non-scripts=3932
-		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Asset File Changes: new=85, changed=145, moved=0, deleted=47
 		Scan Filter Count: 0
-	InvokePackagesCallback: 55.298ms
-	ApplyChangesToAssetFolders: 1.421ms
-	Scan: 207.263ms
-	Collect global state as custom dependencies: 27.314ms
-	CategorizeScriptCompilationAssets: 89.500ms
-	ProcessAssetsWithTransientArtifactChanges: 132.998ms
-	CategorizeAssets: 115.657ms
-	CompileScripts: 1500.814ms
-	ImportOutOfDateAssets: 1765.451ms (1748.230ms without children)
-		UnloadImportedAssets: 0.776ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.497ms
-		ImportSchedulerStart: 14.897ms
-	PostProcessAllAssets: 75.614ms
-		MonoPostProcessAllAssets: 75.472ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 28.531ms
-			SyncVS.PostprocessSyncProject 16.831ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 3.524ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.781ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.456ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 1.452ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 1.011ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.567ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.499ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.355ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.352ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.313ms
-	UnloadStreamsBegin: 3.932ms
-	PersistCurrentRevisions: 0.396ms
-	GenerateScriptTypeHashes: 3.180ms
-	GenerateScriptTypeSerializationHashes: 5.921ms
-	Untracked: 2458.335ms
+	InvokePackagesCallback: 3053.344ms
+	ApplyChangesToAssetFolders: 1.579ms
+	Scan: 1200.930ms
+	Collect global state as custom dependencies: 28.819ms
+	OnSourceAssetsModified: 2.537ms
+	CategorizeScriptCompilationAssets: 85.812ms
+	ProcessAssetsWithTransientArtifactChanges: 136.181ms
+	CategorizeAssets: 175.097ms
+	CompileScripts: 5267.553ms
+	ImportOutOfDateAssets: 6189.889ms (1798.853ms without children)
+		ImportManagerImport: 4362.620ms (36.851ms without children)
+			UpdateCategorizedAssets: 1.888ms
+		ReloadNativeAssets: 9.552ms
+		UnloadImportedAssets: 1.468ms
+		ReloadImportedAssets: 5.156ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 2.997ms
+		ImportSchedulerStart: 14.386ms
+	PostProcessAllAssets: 1232.029ms
+		ShaderAssetModifiedCallback 184.707ms
+		VersionControlSettings.HiddenFilePostprocess 6.426ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 1.463ms
+		ComputeShaderImportPostprocess 1.203ms
+		XRBuildSystem.XRAssetImported 1.105ms
+		VCAutoAddAssetPostprocess 1.056ms
+		RaytracingShaderImportPostprocess 1.029ms
+		PostProcessCallbackCreateDeferredMaterials 0.488ms
+		AssemblyValidation.PostprocessAllAssets 0.294ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 0.287ms
+		SpeedTreeImporter.PostprocessAllAssets 0.260ms
+		BlockShaderImporter.PostprocessAllAssets 0.169ms
+		MonoPostProcessAllAssets: 751.753ms
+			SyncVS.PostprocessSyncProject 410.782ms
+			AssetPostprocessor.OnPostprocessAllAssets 217.144ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 24.370ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 12.347ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 11.101ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 8.801ms
+			AssetChangedListener.OnPostprocessAllAssets 8.355ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 7.488ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 3.059ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 2.912ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.579ms
+			MaterialPostprocessor.OnPostprocessAllAssets 2.529ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.094ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.584ms
+			PostProcessor.OnPostprocessAllAssets 1.299ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 1.267ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.169ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.677ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.651ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.563ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.547ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.447ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.403ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.397ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.341ms
+			AssetEvents.OnPostprocessAllAssets 0.330ms
+			AssetProcessor.OnPostprocessAllAssets 0.327ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.309ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.296ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.239ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.232ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.217ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.195ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.191ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.189ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.183ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.175ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.148ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.142ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.132ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.106ms
+	PostAssetChangesProfiler: 8.115ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.258ms
+	UnloadStreamsBegin: 2.525ms
+	PersistCurrentRevisions: 1.348ms
+	UnloadStreamsEnd: 0.112ms
+	GenerateScriptTypeHashes: 2.702ms
+	GenerateScriptTypeSerializationHashes: 5.076ms
+	Untracked: 3035.000ms
 
 Application.AssetDatabase Initial Refresh End
-Shader 'TextMeshPro/Distance Field SSD - SpaceWarp': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
-Shader 'TextMeshPro/Distance Field - SpaceWarp': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Shader 'TextMeshPro/Distance Field - SpaceWarp': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
-Shader 'TextMeshPro/Distance Field SSD - SpaceWarp': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
-Scanning for USB devices : 7.248ms
+Scanning for USB devices : 6.036ms
 Initializing Unity extensions:
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
 [MODES] Loading mode Default (0) for mode-current-id-tree idle
-Unloading 39 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 77 Unused Serialized files (Serialized files now loaded: 0)
 Loaded scene 'Assets/Scenes/menu.unity'
-	Deserialize:            33.606 ms
-	Integration:            19.376 ms
-	Integration of assets:  0.087 ms
-	Thread Wait Time:       0.010 ms
-	Total Operation Time:   53.079 ms
-Unloading 7903 unused Assets / (9.5 MB). Loaded Objects now: 8906.
-Memory consumption went from 0.51 GB to 510.2 MB.
-Total: 17.810300 ms (FindLiveObjects: 0.866200 ms CreateObjectMapping: 0.568800 ms MarkObjects: 10.453500 ms  DeleteObjects: 5.586900 ms)
+	Deserialize:            47.392 ms
+	Integration:            13.764 ms
+	Integration of assets:  0.061 ms
+	Thread Wait Time:       5.929 ms
+	Total Operation Time:   67.147 ms
+Unloading 7982 unused Assets / (8.9 MB). Loaded Objects now: 8910.
+Memory consumption went from 0.54 GB to 0.53 GB.
+Total: 18.151500 ms (FindLiveObjects: 0.781300 ms CreateObjectMapping: 0.476900 ms MarkObjects: 13.042400 ms  DeleteObjects: 3.556000 ms)
 
 [LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
-Worker ready: AssetImportWorkerHW0 0
 [LAYOUT] About to save layout C:\deuk66\unity\tree idle final1\tree idle1013\UserSettings\Layouts\default-6000.dwlt
 [LAYOUT] About to save layout C:/Users/benny/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
 [MODES] ModeService[default].InitializeCurrentMode
@@ -377,19 +843,21 @@ Worker ready: AssetImportWorkerHW0 0
 <RI> Initializing input.
 Using Windows.Gaming.Input
 D3D11 device created for Microsoft Media Foundation video decoding.
-[Project] Loading completed in 13.846 seconds
-	Project init time: 				11.929 seconds
+[Project] Loading completed in 28.415 seconds
+	Project init time: 				26.781 seconds
 		Template init time: 		0.000 seconds
-		Package Manager init time: 		0.354 seconds
-		Asset Database init time: 		0.868 seconds
+		Package Manager init time: 		0.293 seconds
+		Asset Database init time: 		0.961 seconds
 		Global illumination init time: 	0.003 seconds
-		Assemblies load time: 			1.887 seconds
-		Unity extensions init time: 	0.064 seconds
-		Asset Database refresh time: 	6.472 seconds
-	Scene opening time: 			1.595 seconds
-##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797673061904,"processId":20504,"projectLoad":13.8459692,"projectInit":11.9291384,"templateInit":0.0,"packageManagerInit":0.3537639,"assetDatabaseInit":0.8675682,"globalIlluminationInit":0.0028653,"assembliesLoad":1.8870702,"unityExtensionsInit":0.0642447,"assetDatabaseRefresh":6.4722451,"sceneOpening":1.5945406}
-##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797673061904,"processId":20504,"editorVersion":"6000.6.3f1 (45d8eee7de74)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
-Asset Pipeline Refresh (id=e4cc0b8cb3617f847a228aee58a98c7f): Total: 0.154 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+		Assemblies load time: 			1.885 seconds
+		Unity extensions init time: 	0.031 seconds
+		Asset Database refresh time: 	20.384 seconds
+	Scene opening time: 			1.385 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797673746730,"processId":15664,"projectLoad":28.414844499999997,"projectInit":26.7811848,"templateInit":0.0,"packageManagerInit":0.2929174,"assetDatabaseInit":0.9612754,"globalIlluminationInit":0.0030592,"assembliesLoad":1.884897,"unityExtensionsInit":0.0306415,"assetDatabaseRefresh":20.3835596,"sceneOpening":1.3852388}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797673746730,"processId":15664,"editorVersion":"6000.6.3f1 (45d8eee7de74)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+Asset Pipeline Refresh (id=8d6218220a07dc34c812867185eb4718): Total: 0.110 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
 Start Indexing on Editor startup
 [Indexing] Starting Initial Indexing for Assets
 Reloading assemblies due to reload request.
@@ -399,142 +867,145 @@ Begin MonoManager ReloadAssembly
 Symbol file LoadedFromMemory is not a mono symbol file
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 3.56 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 3.57 ms, found 5 plugins.
 Native extension for WindowsStandalone target not found
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
-[Pipeline] Pipeline started (HTTP port 7800, protocol transport port 58533)
-Refreshing native plugins compatible for Editor in 4.75 ms, found 5 plugins.
+[Pipeline] Pipeline started (HTTP port 7800, protocol transport port 58463)
+Refreshing native plugins compatible for Editor in 4.19 ms, found 5 plugins.
 ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  2.824 seconds
-Domain Reload Profiling: 4888ms
-	BeginReloadAssembly (1552ms)
-		DisableScriptedObjects (187ms)
-		CreateAndSetChildDomain (308ms)
+- Finished resetting the current domain, in  2.822 seconds
+Domain Reload Profiling: 5085ms
+	BeginReloadAssembly (1740ms)
+		DisableScriptedObjects (161ms)
+		CreateAndSetChildDomain (311ms)
 	RebuildCommonClasses (13ms)
-	RebuildNativeTypeToScriptingClass (24ms)
-	initialDomainReloadingComplete (138ms)
-	LoadAllAssembliesAndSetupDomain (336ms)
-		LoadAssemblies (232ms)
+	RebuildNativeTypeToScriptingClass (22ms)
+	initialDomainReloadingComplete (139ms)
+	LoadAllAssembliesAndSetupDomain (347ms)
+		LoadAssemblies (234ms)
 		TypeCache.Refresh (9ms)
-		AnalyzeDomain (18ms)
+		AnalyzeDomain (17ms)
 			ResolveRequiredComponents (13ms)
-	FinalizeReload (2826ms)
+	FinalizeReload (2824ms)
 		SetupLoadedEditorAssemblies (0ms)
 			LogAssemblyErrors (3ms)
-			BeforeProcessingInitializeOnLoad (326ms)
-			ProcessInitializeOnLoadAttributes (693ms)
-			ProcessInitializeOnLoadMethodAttributes (251ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (314ms)
+			ProcessInitializeOnLoadAttributes (726ms)
+			ProcessInitializeOnLoadMethodAttributes (247ms)
 			AfterProcessingInitializeOnLoad (13ms)
-		AwakeInstancesAfterBackupRestoration (923ms)
+		AwakeInstancesAfterBackupRestoration (898ms)
 No restricted APIs configured; Validation skipped.
-Checking 24 assemblies for restricted APIs found 0 usage(s) in 5 ms
-Refreshing native plugins compatible for Editor in 3.88 ms, found 5 plugins.
+Checking 24 assemblies for restricted APIs found 0 usage(s) in 4 ms
+Refreshing native plugins compatible for Editor in 4.80 ms, found 5 plugins.
 
-Asset Pipeline Refresh (id=10420d64b320f05408535401931ce299): Total: 8.252 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+Asset Pipeline Refresh (id=1178a24529178bf4ea9bcf87bd2b7a74): Total: 8.357 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
 	(Values over 0.05ms)
 	Summary:
 		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=3335 ms
-		Asset DB Callback time: managed=2112 ms, native=626 ms
-		Scripting: domain reloads=1, domain reload time=2173 ms, compile time=3 ms, other=0 ms
+		Asset DB Process Time: managed=0 ms, native=3331 ms
+		Asset DB Callback time: managed=2036 ms, native=592 ms
+		Scripting: domain reloads=1, domain reload time=2393 ms, compile time=3 ms, other=0 ms
 		Project Asset Count: scripts=1896, non-scripts=3932
 		Asset File Changes: new=0, changed=0, moved=0, deleted=0
 		Scan Filter Count: 0
-	InvokePackagesCallback: 3.305ms
-	ApplyChangesToAssetFolders: 0.371ms
-	Collect global state as custom dependencies: 4.524ms
-	ProcessAssetsWithTransientArtifactChanges: 311.141ms
-	CategorizeAssets: 103.931ms
-	CompileScripts: 3.083ms
-	ImportOutOfDateAssets: 2844.135ms (2838.889ms without children)
-		CollectScriptTypesHashes: 2.242ms
-		ReloadNativeAssets: 1.218ms
-		UnloadImportedAssets: 1.972ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.609ms
-		ImportSchedulerStart: 0.417ms
-	PostProcessAllAssets: 2728.845ms
-		AssemblyValidation.PostprocessAllAssets 68.171ms
-		PostProcessCallbackCreateDeferredMaterials 27.813ms
-		PostprocessAssetsUpdateCachedIcon 26.679ms
-		SpriteAtlasDatabase.OnAssetPostprocessCallback 25.832ms
-		ShaderAssetModifiedCallback 16.669ms
-		ComputeShaderImportPostprocess 15.977ms
-		RaytracingShaderImportPostprocess 15.976ms
-		SpeedTreeImporter.PostprocessAllAssets 13.568ms
-		BlockShaderImporter.PostprocessAllAssets 6.865ms
-		LocalizationDatabase.AssetDatabasePostprocessCallback 5.295ms
-		XRBuildSystem.XRAssetImported 1.036ms
-		MonoPostProcessAllAssets: 2109.646ms
-			SyncVS.PostprocessSyncProject 1142.389ms
-			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 307.312ms
-			AssetPostprocessor.OnPostprocessAllAssets 143.333ms
-			PostProcessor.OnPostprocessAllAssets 59.930ms
-			AssetChangedListener.OnPostprocessAllAssets 59.240ms
-			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 58.367ms
-			MaterialPostprocessor.OnPostprocessAllAssets 57.156ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 56.680ms
-			TextAssetPostProcessor.OnPostprocessAllAssets 34.580ms
-			SpriteSlicePostprocessor.OnPostprocessAllAssets 31.111ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 21.587ms
-			BuilderAssetPostprocessor.OnPostprocessAllAssets 9.718ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 8.867ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 7.825ms
-			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 3.888ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.477ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.391ms
-			StyleCatalogPostProcessor.OnPostprocessAllAssets 1.345ms
-			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.272ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 1.233ms
-			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.909ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.838ms
-			SpeedTreePostProcessor.OnPostprocessAllAssets 0.787ms
-			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.781ms
-			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.775ms
-			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.771ms
-			ThemePostprocessor.OnPostprocessAllAssets 0.726ms
-			AudioMixerPostprocessor.OnPostprocessAllAssets 0.666ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.539ms
-			AssetEvents.OnPostprocessAllAssets 0.474ms
-			AssetProcessor.OnPostprocessAllAssets 0.418ms
-			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.268ms
-			AudioContainerPostProcessor.OnPostprocessAllAssets 0.259ms
-			SamplePostprocessor.OnPostprocessAllAssets 0.223ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.217ms
-			PSDImportPostProcessor.OnPostprocessAllAssets 0.203ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.199ms
-			ConfigAssetsTracker.OnPostprocessAllAssets 0.199ms
-			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.197ms
-			AssetReloadNotifier.OnPostprocessAllAssets 0.164ms
-			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.121ms
-	PostAssetChangesProfiler: 10.218ms
-	GatherAllCurrentPrimaryImportResultRevisions: 0.288ms
-	UnloadStreamsBegin: 1.818ms
-	PersistCurrentRevisions: 0.194ms
-	GenerateScriptTypeHashes: 5.323ms
-	GenerateScriptTypeSerializationHashes: 9.381ms
-	Untracked: 2220.908ms
+	InvokePackagesCallback: 3.289ms
+	ApplyChangesToAssetFolders: 0.398ms
+	Collect global state as custom dependencies: 4.633ms
+	ProcessAssetsWithTransientArtifactChanges: 310.196ms
+	CategorizeAssets: 101.117ms
+	CompileScripts: 2.924ms
+	ImportOutOfDateAssets: 2842.179ms (2836.999ms without children)
+		CollectScriptTypesHashes: 2.490ms
+		ReloadNativeAssets: 1.180ms
+		UnloadImportedAssets: 1.836ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.673ms
+		ImportSchedulerStart: 0.460ms
+	PostProcessAllAssets: 2617.958ms
+		AssemblyValidation.PostprocessAllAssets 62.856ms
+		PostprocessAssetsUpdateCachedIcon 25.329ms
+		PostProcessCallbackCreateDeferredMaterials 25.057ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 24.396ms
+		RaytracingShaderImportPostprocess 15.282ms
+		ComputeShaderImportPostprocess 15.143ms
+		ShaderAssetModifiedCallback 15.006ms
+		SpeedTreeImporter.PostprocessAllAssets 12.419ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 5.307ms
+		BlockShaderImporter.PostprocessAllAssets 4.620ms
+		XRBuildSystem.XRAssetImported 1.111ms
+		MonoPostProcessAllAssets: 2033.333ms
+			SyncVS.PostprocessSyncProject 1164.553ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 308.033ms
+			MaterialPostprocessor.OnPostprocessAllAssets 59.497ms
+			PostProcessor.OnPostprocessAllAssets 59.409ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 58.079ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 57.915ms
+			AssetPostprocessor.OnPostprocessAllAssets 57.511ms
+			AssetChangedListener.OnPostprocessAllAssets 49.870ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 34.558ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 30.759ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 20.346ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 8.502ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 8.278ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 8.045ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 2.707ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.381ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.529ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 1.211ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 1.160ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.051ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.778ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.770ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.768ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.731ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.682ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.678ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.434ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.425ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.344ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.344ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.334ms
+			AssetEvents.OnPostprocessAllAssets 0.292ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.197ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.178ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.170ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.161ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.156ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.142ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.115ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.103ms
+			AssetProcessor.OnPostprocessAllAssets 0.073ms
+	PostAssetChangesProfiler: 10.224ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.305ms
+	UnloadStreamsBegin: 1.964ms
+	PersistCurrentRevisions: 0.181ms
+	GenerateScriptTypeHashes: 5.221ms
+	GenerateScriptTypeSerializationHashes: 9.166ms
+	Untracked: 2441.591ms
 
-Created GICache directory at C:/Users/benny/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.027s, timestamps: [14.080 - 14.107]
+Created GICache directory at C:/Users/benny/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.040s, timestamps: [28.606 - 28.646]
 [Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=1f558a8f418f5ac4982b98185e910c11): Total: 0.016 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully updated the access token
 [Licensing::Module] Successfully updated access token: "OzKTY3lK"... (expires: 2026-12-19T09:59:11Z)
 [Licensing::Client] Successfully resolved entitlement details
-Asset Pipeline Refresh (id=4f852fa698b5c7945a5f34b036a56c16): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=6213016bdc4d4ef4c9c51db8c6aaf130): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 Project ID request failed, Reason: The requested URL returned error: 403 (403).
 Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/70805794-39f1-499c-ae38-082b10f4a528", HTTP error code 403
-.SpriteAtlasPacking completed in 0.007069 sec
+.[Licensing::Client] Successfully resolved entitlement details
+SpriteAtlasPacking completed in 0.007018 sec
 Entering Playmode with Reload Domain disabled.
 If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
 Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            1.562 ms
-	Integration:            920.054 ms
-	Integration of assets:  0.003 ms
-	Thread Wait Time:       0.009 ms
-	Total Operation Time:   921.629 ms
+	Deserialize:            1.393 ms
+	Integration:            850.586 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.012 ms
+	Total Operation Time:   851.992 ms
 Main menu logo panel texture is not assigned.
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
 UnityEngine.StackTraceUtility:ExtractStackTrace ()
@@ -547,21 +1018,297 @@ MenuManager:Start () (at Assets/MenuManager.cs:57)
 
 (Filename: Assets/MenuManager.cs Line: 107)
 
-[Licensing::Client] Successfully resolved entitlement details
-TrimDiskCacheJob: Current cache size 0mb
-Asset Pipeline Refresh (id=a5a6dff7a8de12346b57c16a1bc71e92): Total: 0.018 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-Asset Pipeline Refresh (id=c66b93bf3305d8c4c946d5bb4515c44f): Total: 0.006 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
-Unloading 15 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 19 Unused Serialized files (Serialized files now loaded: 0)
 Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            0.984 ms
-	Integration:            22.697 ms
-	Integration of assets:  0.002 ms
-	Thread Wait Time:       0.008 ms
-	Total Operation Time:   23.691 ms
-Unloading 7169 unused Assets / (20.1 MB). Loaded Objects now: 9921.
+	Deserialize:            1.059 ms
+	Integration:            30.097 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.014 ms
+	Total Operation Time:   31.172 ms
+Unloading 7169 unused Assets / (19.1 MB). Loaded Objects now: 9917.
 Memory consumption went from 0.73 GB to 0.71 GB.
-Total: 41.891700 ms (FindLiveObjects: 2.145500 ms CreateObjectMapping: 1.042000 ms MarkObjects: 31.779500 ms  DeleteObjects: 6.596700 ms)
+Total: 40.702900 ms (FindLiveObjects: 2.175100 ms CreateObjectMapping: 1.082500 ms MarkObjects: 31.148800 ms  DeleteObjects: 6.018200 ms)
+
+Starting new worker id: 1 with log in C:/deuk66/unity/tree idle final1/tree idle1013/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: 93571bcda0041b84799c6f477053d9f6 - Path: Assets/model - Importer: PreviewImporter -> (ImportResultId: '01d1b6bb8504a9507174042752ea9312') in 0.0345566 seconds
+[Worker0] Imported GUID: c394a819bfefc504bb664291eb4dc202 - Path: Assets/model/axe_clip.fbx - Importer: PreviewImporter -> (ImportResultId: '83b65ca10a8a4b98852b7132493633bd') in 0.077872 seconds
+[Worker0] Imported GUID: fd6e8cda0b67ece4cb7de8333599a795 - Path: Assets/model/axing_stick 2 1.prefab - Importer: PreviewImporter -> (ImportResultId: '670eb7e6a58fd6322d26b94a43c8303d') in 1.215052 seconds
+Worker ready: AssetImportWorkerHW1 1
+TrimDiskCacheJob: Current cache size 0mb
+SpriteAtlasPacking completed in 0.007133 sec
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.989 ms
+	Integration:            212.896 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.017 ms
+	Total Operation Time:   213.904 ms
+Main menu logo panel texture is not assigned.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogError (object,UnityEngine.Object)
+MenuManager:CreateMenuUI () (at Assets/MenuManager.cs:107)
+MenuManager:Start () (at Assets/MenuManager.cs:57)
+
+(Filename: Assets/MenuManager.cs Line: 107)
+
+Unloading 35 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            0.752 ms
+	Integration:            34.734 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.009 ms
+	Total Operation Time:   35.496 ms
+Unloading 11 unused Assets / (15.6 MB). Loaded Objects now: 10104.
+Memory consumption went from 0.73 GB to 0.71 GB.
+Total: 36.303700 ms (FindLiveObjects: 1.962300 ms CreateObjectMapping: 0.684500 ms MarkObjects: 33.149400 ms  DeleteObjects: 0.146200 ms)
 
 [Licensing::Client] Successfully resolved entitlement details
-Asset Pipeline Refresh (id=4b6d24afa3e2217458e29e614257a7da): Total: 0.012 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
-Asset Pipeline Refresh (id=fd7c40f601f752f49aa6362808d1a0f2): Total: 0.008 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Worker0] Imported GUID: 48502b47636842d42aa652d235c13a04 - Path: Assets/model/stickanimation.controller - Importer: PreviewImporter -> (ImportResultId: '27389ba9467869d59c9b73cf9b041977') in 0.0568033 seconds
+Asset Pipeline Refresh (id=4e6f448aaea76f94b9d259b3bcc83659): Total: 0.021 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Starting new worker id: 2 with log in C:/deuk66/unity/tree idle final1/tree idle1013/Logs/AssetImportWorkerHW2.log
+[Worker0] Imported GUID: d574b2fb4661c408f80aa76c0182931f - Path: Assets/Settings/Scenes - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '75a34f90c7bfbd4490a2922ed36b0b45') in 0.0805536 seconds
+Starting new worker id: 3 with log in C:/deuk66/unity/tree idle final1/tree idle1013/Logs/AssetImportWorkerHW3.log
+[Worker1] Imported GUID: efcc40f3d0b095443b80efdae396f265 - Path: Assets/PolyOne/Free Stickman/Texture - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f6bafed016b7eee6102902d5541dbc60') in 0.0978266 seconds
+[Worker1] Imported GUID: 2d8329f410925b840bf8d882f7e6e875 - Path: Assets/Scenes/GameScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2979c04847fe760de2501c1fe26007c6') in 0.0696346 seconds
+[Worker1] Imported GUID: 272e08e62aeef1641b89fa4c0843bdae - Path: Assets/GameSaveData.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9544b004b267562e04c9ffbb2d07fcdb') in 0.0676923 seconds
+[Worker0] Imported GUID: 523c49658d084f73802c7788512d34ea - Path: Assets/model/Feyloom/Wooden_Axe/Textures/T_Wooden_Axe_Normal.tga - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0250818569fb132b5dfae6c6b55c99c0') in 0.1580026 seconds
+[Worker0] Imported GUID: 151bf65d4ee625b4ca5d5d8ff89e2c64 - Path: Assets/PolyOne/Free Stickman/Animation/Swimming.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '20be482a2f1abdafb79d4fb8ead04a2d') in 0.0796703 seconds
+[Worker0] Imported GUID: c394a819bfefc504bb664291eb4dc202 - Path: Assets/model/axe_clip.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd9238aa79ba8b0f850b9835d865c154d') in 0.0787718 seconds
+[Worker1] Imported GUID: 8fba94173e2a97041a18861de4fdcc9c - Path: Assets/PolyOne/Free Stickman/Prefabs/Free Pack - Stick Man.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7b25081d50f9e4beea55834989aa3f33') in 0.1922713 seconds
+[Worker1] Imported GUID: 7a4bb36a8396d5f45854daf43100a5d2 - Path: Assets/TreeManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2ac1f32b4838d2c45064239f6811787f') in 0.0308499 seconds
+[Worker0] Imported GUID: 2bcd2660ca9b64942af0de543d8d7100 - Path: Assets/Settings/InputSystem_Actions.inputactions - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6c9fbd204c08d91464a57d1152a69718') in 0.0785611 seconds
+[Worker1] Imported GUID: 109e9bdd0fcc649c5bc59085c35bdc83 - Path: Assets/Scenes - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b7dcb08dd5cc6c80c6553858cd678188') in 0.0293082 seconds
+[Worker0] Imported GUID: b6ad5fc48f82dcd4785eb0059dec22bb - Path: Assets/Resources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0d4a7ec7568c107f5bdf955589d5e995') in 0.0329426 seconds
+[Worker1] Imported GUID: fa8851cbaabf1f840916c351560de0b4 - Path: Assets/PolyOne/Free Stickman/Prefabs/SM_Plane.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '22c4977a9dd1fb89c54e756ffe39c15a') in 0.0754997 seconds
+[Worker0] Imported GUID: 3461ffbf3c614ba9a48f9e3b572e7c88 - Path: Assets/model/Feyloom/Resources/URP_Resources/Shaders/Base Shader URP.shadergraph - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '65ebfeac649895a7e1bde0317adff02a') in 0.0683419 seconds
+[Worker1] Imported GUID: 9ca111e82d73f644889737d09e7d9a93 - Path: Assets/GameManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'fe5cf6b07652da193587ce6ae4a158f2') in 0.0339579 seconds
+[Worker0] Imported GUID: fb769ead0bb47e54db179a90f4ede300 - Path: Assets/PlayerHouseManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '88f34b03812cf7e956f23eac5d18593e') in 0.0418931 seconds
+[Worker1] Imported GUID: dfddfcf9f36a5934e8619cfa6905d4a9 - Path: Assets/PolyOne/Free Stickman/Animation/Walk.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f97dec0f4185fe420c63a00bad9e266f') in 0.0900352 seconds
+[Worker1] Imported GUID: 37b1d0dc22b90174c8fd79ea8848eebb - Path: Assets/PlayerManger.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '93d15af77e9a94cadbf593a1612650b1') in 0.0420879 seconds
+[Worker0] Imported GUID: e24a4a23f7c346e59902cbf46204212e - Path: Assets/model/Feyloom/Wooden_Axe/Mesh/SM_Wooden_Axe.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'caad78bb1c152f5e0aef09f327d2c2c2') in 0.1035094 seconds
+[Worker0] Imported GUID: 4156215c5e6d2734283fdb349e5032df - Path: Assets/model/3D Models/Free Pack - Stick Man.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6a37b429782efc7e244e8f8064098450') in 0.0517951 seconds
+[Worker1] Imported GUID: 1217244cb00a429c8085e403242c2cfa - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/Material/M_Wooden_Axe.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2a9b1dae91f370e50c1e0dd6a7102a4d') in 0.0757901 seconds
+[Worker1] Imported GUID: a3c79b517b8516e48afb4b88d00b9c0f - Path: Assets/PolyOne/Free Stickman/Model/SM_Plane.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'af9109d2c2a8776e848105838b677824') in 0.1270834 seconds
+[Worker0] Imported GUID: e89e844ec1f170945952097b22e0f656 - Path: Assets/PolyOne/Free Stickman/Materials/Plane_M.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '083cee70447866cf3c08a5743c50bbc6') in 0.1507008 seconds
+[Worker0] Imported GUID: 424799608f7334c24bf367e4bbfa7f9a - Path: Assets/Settings/Renderer2D.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '31001c0d6c794e0d7f4f4406edaeceb1') in 0.0817265 seconds
+[Worker1] Imported GUID: 48502b47636842d42aa652d235c13a04 - Path: Assets/model/stickanimation.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2a9ec7cdaea7ed5a92bf7498d51f57c3') in 0.0893813 seconds
+[Worker0] Imported GUID: 0220aab0833d04faeb927d84ca6cc40c - Path: Assets/Settings - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5af5204ffef83afb15de9b70c580ddcc') in 0.0430784 seconds
+[Worker1] Imported GUID: 8a6447607853bbc448ced42b3081e3e2 - Path: Assets/Scenes/menu.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'cf083758a11644b0313610b5593bc811') in 0.0463111 seconds
+[Worker0] Imported GUID: 71ff4323e8b09ca46a56dd76ceae394e - Path: Assets/PolyOne/Free Stickman/Animation/Yelling.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'db6a0aad297370e797f46eb6044df437') in 0.0903755 seconds
+[Worker1] Imported GUID: ed7feb55c9c243c46874fdee86757818 - Path: Assets/PolyOne/Free Stickman/Animation/Sitting.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1a14103177e92d81c5a85c30bde4313e') in 0.1101914 seconds
+[Worker1] Imported GUID: 681886c5eb7344803b6206f758bf0b1c - Path: Assets/Settings/UniversalRP.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '63d04c8c8e5106994a5c2ca77dc464ad') in 0.1566793 seconds
+[Worker0] Imported GUID: 93b439a37f63240aca3dd4e01d978a9f - Path: Assets/Settings/UniversalRenderPipelineGlobalSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '61e8425c84e0744d6ce842c66a4ca059') in 0.2309594 seconds
+[Worker0] Imported GUID: 9fbe2d07d3d9f9446bc2e51884dd92c2 - Path: Assets/SellManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5b157081d02d74150d66f4a2326d54e0') in 0.0323975 seconds
+[Worker1] Imported GUID: fd6e8cda0b67ece4cb7de8333599a795 - Path: Assets/model/axing_stick 2 1.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e35fe736c3d1b64e48f425cbf4d96911') in 0.0794874 seconds
+[Worker0] Imported GUID: 54b3040f8b1a16549851be91401a8a6e - Path: Assets/StorageManager.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '93247ee6ce404a8d45189265c5aacfab') in 0.0339196 seconds
+[Worker1] Imported GUID: 9cf083f76e0f79741ad4d9a89fa74b11 - Path: Assets/PolyOne/Free Stickman/Animation/Run.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '15c570076fde4319b046c71e7734e9d0') in 0.0473612 seconds
+[Worker1] Imported GUID: a6e7b6e8790699e49952a32aefe25415 - Path: Assets/model/Run.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f970ec13901206d2dab3565990962482') in 0.0628693 seconds
+[Worker0] Imported GUID: d03ed43fc9d8a4f2e9fa70c1c7916eb9 - Path: Assets/Settings/Lit2DSceneTemplate.scenetemplate - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a5e0a0de63a74d7448046760be6cd631') in 0.0785526 seconds
+[Worker0] Imported GUID: 03db3439239fdf64d9f5a3c363dab915 - Path: Assets/PolyOne/Free Stickman/Scene/Free Stickman - Demo.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0e80afd95eb774d8bd1663f28a236d9b') in 0.0342337 seconds
+[Worker1] Imported GUID: 274fe0147c482fc4d9577e71db835b85 - Path: Assets/PolyOne/Free Stickman/Animation/Run Fast.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0cc8cccd4d7481871598d4788d881386') in 0.0412722 seconds
+[Worker1] Imported GUID: 2cda990e2423bbf4892e6590ba056729 - Path: Assets/Settings/Scenes/URP2DSceneTemplate.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '64e68cad6359b26ab75cb114525e5c1f') in 0.0341174 seconds
+[Worker1] Imported GUID: 35c7bfc9449698741a173316fbb1f0b1 - Path: Assets/PolyOne/Free Stickman/Animation/Jumping Up.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '232facab61880f9857181edcd8888106') in 0.0434417 seconds
+[Worker1] Imported GUID: a6d38a0ddbddc584981ce49713b43b93 - Path: Assets/PolyOne/Free Stickman/Animation/Idle.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '039b4cacb480f5facc16628eb1c4c1d3') in 0.0632448 seconds
+[Worker0] Imported GUID: 7dcc7ed1dbec3c1478847df79f8a8a86 - Path: Assets/PolyOne/Free Stickman/Animation/Controler/Stickman_Controler.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '322d1c138480022ad376042b1ab3986e') in 0.1698668 seconds
+[Worker1] Imported GUID: 3f9215ea0144899419cfbc0957140d3f - Path: Assets/Settings/DefaultVolumeProfile.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8127867ef8b7c04eb1e48dc895eaf8c6') in 0.0324617 seconds
+[Worker0] Imported GUID: 59fcc24db00037d4992507efebc4a60c - Path: Assets/model/PolyOne/Free Stickman/Materials/Stickman_M.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b02eed9b37758e14a77e2d39fdd54288') in 0.0363792 seconds
+[Worker1] Imported GUID: 229a850926202974c93eec06c12d3ea3 - Path: Assets/model/Idle.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a19e8a28e7f685b8f896768a45184e65') in 0.0582243 seconds
+Worker ready: AssetImportWorkerHW2 2
+Worker ready: AssetImportWorkerHW3 3
+Asset Pipeline Refresh (id=a909daf13c028c043ae8a7801b9f4813): Total: 0.018 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=dafcb42f6a5267346b7770168631d805): Total: 0.010 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "PXeR_M0S"... (expires: 2026-12-19T11:58:18Z)
+Project ID request failed, Reason: The requested URL returned error: 403 (403).
+Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/70805794-39f1-499c-ae38-082b10f4a528", HTTP error code 403
+.[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=5c600bac3c2e6dc4f9f886257ff107f1): Total: 0.010 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=27f3530c542b1084985ecf37d822e890): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+AcceleratorClientConnectionCallback - disconnected - :0
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'ad6ca2034549a8dd6f88c2e2fb528c97') in 0.015 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=1aedbe56ae62f321fe459982db2fa012 StaticDependenciesID=e9a43e809c5953780a851aff477bfce8 
+Importing 'GUID: 1217244cb00a429c8085e403242c2cfa - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/Material/M_Wooden_Axe.mat' with importer (NativeFormatImporter)
+Imported 'GUID: 1217244cb00a429c8085e403242c2cfa' -> (Import Result ID: '59dc05e5d9827211a276bb0143074278') in 0.003 seconds [static dependencies only]. Details - ImportResultOutputID=88fe551afae0725f128fcfa0679c9d86 DependenciesID=732c8b15aed8c7bf50c2eb9b57b6335d StaticDependenciesID=49086a85a8601707ad1280d7ae118e11 
+Refreshing native plugins compatible for Editor in 4.21 ms, found 5 plugins.
+Asset Pipeline Refresh (id=78e826c9e7b711a48adba64ce7481c1f): Total: 0.204 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 8a6447607853bbc448ced42b3081e3e2 - Path: Assets/Scenes/menu.unity' with importer (DefaultImporter)
+Imported 'GUID: 8a6447607853bbc448ced42b3081e3e2' -> (Import Result ID: '9c929592ff15babfa1ecdf771f1c908d') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=b1233c01bc12666996f70d590c160c59 DependenciesID=98caa8041da8bdeae838f91f23968b89 StaticDependenciesID=bb7ec052180d7bb4e01e9a41819abf3b 
+Refreshing native plugins compatible for Editor in 3.47 ms, found 5 plugins.
+Asset Pipeline Refresh (id=3e13396d33397474a9665d3d5a7ffbe5): Total: 0.064 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker3] Imported GUID: 8a6447607853bbc448ced42b3081e3e2 - Path: Assets/Scenes/menu.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8a8f60ead3152c64dbf7e6c3ab6fffc2') in 0.1168584 seconds
+[Worker2] Imported GUID: 1217244cb00a429c8085e403242c2cfa - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/Material/M_Wooden_Axe.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a5720dbcf8de0067119e1fd5d97ef6b9') in 0.2024991 seconds
+Asset Pipeline Refresh (id=16b699e760b36044bb6a9a6c51ba4a6a): Total: 0.027 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=0f1a0fd83f42d1940a4198e1e185edf2): Total: 0.009 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=852fc6dd96045f6419948070d24995c8): Total: 0.010 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Shader 'TextMeshPro/Distance Field - SpaceWarp': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Shader 'TextMeshPro/Distance Field SSD - SpaceWarp': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+[Licensing::Client] Successfully resolved entitlement details
+Scanning for USB devices : 8.481ms
+Scanning for USB devices : 6.692ms
+Scanning for USB devices : 6.187ms
+Scanning for USB devices : 6.628ms
+Scanning for USB devices : 6.842ms
+Scanning for USB devices : 4.864ms
+Scanning for USB devices : 5.164ms
+Scanning for USB devices : 28.855ms
+Asset Pipeline Refresh (id=e397c68e0ae50234c94daf66e5b522e5): Total: 0.201 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=714633adb6732c84f845a9557ac4d291): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=117a8f9c3ca12324391b9b99ea61c88c): Total: 0.015 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Worker2] Imported GUID: fd6e8cda0b67ece4cb7de8333599a795 - Path: Assets/model/axing_stick 2 1.prefab - Importer: PreviewImporter -> (ImportResultId: '75817e0a36c04d767bc2ef8b4800f948') in 0.6847955 seconds
+Asset Pipeline Refresh (id=8a9ce1ca5d7131b4a8dd72d093d8bd65): Total: 0.015 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=6e19d94b74ea76149a79b29fee4f76a5): Total: 0.008 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=6e0faf7af0e3d1f4999f87106968d9c8): Total: 0.008 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=30a4f2643bdb61a46baaeeb9bc584531): Total: 0.010 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=7f790349cc2d0b049ba72f30b14328ab): Total: 0.010 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=246cfa9291684164da9076350cdf87e4): Total: 0.010 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Scanning for USB devices : 6.290ms
+Scanning for USB devices : 5.433ms
+Scanning for USB devices : 7.100ms
+Scanning for USB devices : 6.906ms
+Scanning for USB devices : 5.835ms
+Scanning for USB devices : 6.857ms
+Problem detected while loading the contents of the Prefab file: 'Assets/Resources/StickModel/axing_stick 2.prefab'.
+Check the following logs for more details.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.PrefabUtility:LoadPrefabContentsIntoPreviewScene_Internal (string,UnityEngine.SceneManagement.Scene)
+UnityEditor.PrefabUtility:LoadPrefabContents (string)
+Unity.Pipeline.Editor.Commands.Prefabs.PrefabCommands:SaveContents (Unity.Pipeline.Commands.CommandContext,Unity.Pipeline.Models.ObjectRef,string,string,string,bool) (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Editor/Commands/Prefabs/PrefabCommands.cs:259)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+Unity.Pipeline.Commands.DefaultCommandQueue:InvokeDirect (Unity.Pipeline.Commands.CommandExecutionContext,Unity.Pipeline.Commands.CommandInfo,object[]) (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/CommandExecution/CommandQueue/DefaultCommandQueue.cs:712)
+Unity.Pipeline.Commands.DefaultCommandQueue/<>c__DisplayClass29_0:<Invoke>b__2 () (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/CommandExecution/CommandQueue/DefaultCommandQueue.cs:609)
+Unity.Pipeline.Threading.Dispatcher/WorkItem`1<object>:ExecuteCore () (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/Common/Dispatcher.cs:342)
+Unity.Pipeline.Threading.Dispatcher/WorkItem:Execute () (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/Common/Dispatcher.cs:285)
+Unity.Pipeline.Threading.Dispatcher:ProcessWorkQueue (int) (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/Common/Dispatcher.cs:251)
+Unity.Pipeline.Threading.Dispatcher:ProcessWorkQueue () (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/Common/Dispatcher.cs:266)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[./Library/PackageCache/com.unity.pipeline@5d81101b7228/Editor/Commands/Prefabs/PrefabCommands.cs line 259]
+
+Nested Prefab problem. Missing Nested Prefab Asset: 'Axe_v1 (Missing Prefab with guid: 58ff9614239dedc40bfb5eecc596d16f)'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.PrefabUtility:LoadPrefabContentsIntoPreviewScene_Internal (string,UnityEngine.SceneManagement.Scene)
+UnityEditor.PrefabUtility:LoadPrefabContents (string)
+Unity.Pipeline.Editor.Commands.Prefabs.PrefabCommands:SaveContents (Unity.Pipeline.Commands.CommandContext,Unity.Pipeline.Models.ObjectRef,string,string,string,bool) (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Editor/Commands/Prefabs/PrefabCommands.cs:259)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+Unity.Pipeline.Commands.DefaultCommandQueue:InvokeDirect (Unity.Pipeline.Commands.CommandExecutionContext,Unity.Pipeline.Commands.CommandInfo,object[]) (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/CommandExecution/CommandQueue/DefaultCommandQueue.cs:712)
+Unity.Pipeline.Commands.DefaultCommandQueue/<>c__DisplayClass29_0:<Invoke>b__2 () (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/CommandExecution/CommandQueue/DefaultCommandQueue.cs:609)
+Unity.Pipeline.Threading.Dispatcher/WorkItem`1<object>:ExecuteCore () (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/Common/Dispatcher.cs:342)
+Unity.Pipeline.Threading.Dispatcher/WorkItem:Execute () (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/Common/Dispatcher.cs:285)
+Unity.Pipeline.Threading.Dispatcher:ProcessWorkQueue (int) (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/Common/Dispatcher.cs:251)
+Unity.Pipeline.Threading.Dispatcher:ProcessWorkQueue () (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/Common/Dispatcher.cs:266)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[./Library/PackageCache/com.unity.pipeline@5d81101b7228/Editor/Commands/Prefabs/PrefabCommands.cs line 259]
+
+Loaded scene 'Library/Unused/ad8a4ffe47c639f419485c51ee2bf27e'
+	Deserialize:            8.044 ms
+	Integration:            14.277 ms
+	Integration of assets:  0.002 ms
+	Thread Wait Time:       0.020 ms
+	Total Operation Time:   22.343 ms
+Importing 'GUID: 95dea9ca3ab10a94a83b9442913d3600 - Path: Assets/Resources/StickModel/axing_stick 2.prefab' with importer (PrefabImporter)
+Problem detected while importing the Prefab file: 'Assets/Resources/StickModel/axing_stick 2.prefab'.
+The file might be corrupt or have a missing Variant parent or nested Prefabs. See details below.
+Errors:
+	Nested Prefab problem. Missing Nested Prefab Asset: 'Axe_v1 (Missing Prefab with guid: 58ff9614239dedc40bfb5eecc596d16f)'
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEditor.PrefabUtility:SaveAsPrefabAsset_Internal (UnityEngine.GameObject,string,bool&)
+UnityEditor.PrefabUtility:SaveAsPrefabAsset (UnityEngine.GameObject,string,bool&)
+Unity.Pipeline.Editor.Commands.Prefabs.PrefabCommands:SaveContents (Unity.Pipeline.Commands.CommandContext,Unity.Pipeline.Models.ObjectRef,string,string,string,bool) (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Editor/Commands/Prefabs/PrefabCommands.cs:284)
+System.Reflection.RuntimeMethodInfo:Invoke (object,System.Reflection.BindingFlags,System.Reflection.Binder,object[],System.Globalization.CultureInfo)
+System.Reflection.MethodBase:Invoke (object,object[])
+Unity.Pipeline.Commands.DefaultCommandQueue:InvokeDirect (Unity.Pipeline.Commands.CommandExecutionContext,Unity.Pipeline.Commands.CommandInfo,object[]) (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/CommandExecution/CommandQueue/DefaultCommandQueue.cs:712)
+Unity.Pipeline.Commands.DefaultCommandQueue/<>c__DisplayClass29_0:<Invoke>b__2 () (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/CommandExecution/CommandQueue/DefaultCommandQueue.cs:609)
+Unity.Pipeline.Threading.Dispatcher/WorkItem`1<object>:ExecuteCore () (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/Common/Dispatcher.cs:342)
+Unity.Pipeline.Threading.Dispatcher/WorkItem:Execute () (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/Common/Dispatcher.cs:285)
+Unity.Pipeline.Threading.Dispatcher:ProcessWorkQueue (int) (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/Common/Dispatcher.cs:251)
+Unity.Pipeline.Threading.Dispatcher:ProcessWorkQueue () (at ./Library/PackageCache/com.unity.pipeline@5d81101b7228/Runtime/Common/Dispatcher.cs:266)
+UnityEditor.EditorApplication:Internal_CallUpdateFunctions ()
+
+[./Library/PackageCache/com.unity.pipeline@5d81101b7228/Editor/Commands/Prefabs/PrefabCommands.cs line 284]
+
+Imported 'GUID: 95dea9ca3ab10a94a83b9442913d3600' -> (Import Result ID: 'aa4bc084f854e91605ae5abcc860a936') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f06397a0f05abf106dd5af3e256603d4 DependenciesID=efaabb7fc0a08f3cca319adf422f438c StaticDependenciesID=fd97a519aeaa16bb11685baaa9489f11 
+Refreshing native plugins compatible for Editor in 119.50 ms, found 5 plugins.
+Asset Pipeline Refresh (id=5857e0cdfbb4a4b499567ee04b9d68ca): Total: 0.233 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker2] Imported GUID: 95dea9ca3ab10a94a83b9442913d3600 - Path: Assets/Resources/StickModel/axing_stick 2.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5afc04379538211d24812e0c825e2a5d') in 0.0942425 seconds
+Asset Pipeline Refresh (id=83279923ea315e443bd85886870bc177): Total: 0.019 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 229a850926202974c93eec06c12d3ea3 - Path: Assets/model/Idle.anim' with importer (NativeFormatImporter)
+Imported 'GUID: 229a850926202974c93eec06c12d3ea3' -> (Import Result ID: '2ce38155808cdab50666b5ae5599a8e7') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=3e3a989d9aeae99aa8df4e1bfe0bbc81 DependenciesID=16d52f0ebf4472665b0ea013631689bc StaticDependenciesID=74dd90ea81214f29188063411a97444a 
+Importing 'GUID: a6e7b6e8790699e49952a32aefe25415 - Path: Assets/model/Run.anim' with importer (NativeFormatImporter)
+Imported 'GUID: a6e7b6e8790699e49952a32aefe25415' -> (Import Result ID: '04551305ced817f8aca00516e5768e4f') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=cb8c460f60e30eefc84edf0852769b9a DependenciesID=c51d5b2c7b7d7a51aac024bc466905ec StaticDependenciesID=bedaf9f003295435b79dfc134b00c1bd 
+Importing 'GUID: c394a819bfefc504bb664291eb4dc202 - Path: Assets/model/axe_clip.fbx' with importer (FBXImporter)
+Keyframe reduction: Ratio: 42.240807%;
+Imported 'GUID: c394a819bfefc504bb664291eb4dc202' -> (Import Result ID: '26d84d74cf215da82cb0a194ca0e4de2') in 0.145 seconds [static dependencies only]. Details - ImportResultOutputID=89f11c9917ace1bee697ccc7c826fb3c DependenciesID=f0672425b3bc6f874413981211c4ec9d StaticDependenciesID=4b7f7267583d6de8d56a05f84819f717 
+Importing 'GUID: 48502b47636842d42aa652d235c13a04 - Path: Assets/model/stickanimation.controller' with importer (NativeFormatImporter)
+Imported 'GUID: 48502b47636842d42aa652d235c13a04' -> (Import Result ID: '94f315cb8ab81df0f894a85d8fee1f88') in 0.002 seconds [static dependencies only]. Details - ImportResultOutputID=a059ae2345592b534a4c45a13ad45879 DependenciesID=8dbff2d2fbf5c17a29e4c11556c40a39 StaticDependenciesID=3db9e9f51c1e7be55a64040aa3e62b70 
+Refreshing native plugins compatible for Editor in 4.59 ms, found 5 plugins.
+Asset Pipeline Refresh (id=7168ef9747f443049ab18722df629f27): Total: 0.288 seconds - Initiated by RefreshV2(NoUpdateAssetOptions)
+[Worker2] Imported GUID: fd6e8cda0b67ece4cb7de8333599a795 - Path: Assets/model/axing_stick 2 1.prefab - Importer: PreviewImporter -> (ImportResultId: '5917492254e90af9ba5edd8650d75b43') in 0.093337 seconds
+[Worker2] Imported GUID: c394a819bfefc504bb664291eb4dc202 - Path: Assets/model/axe_clip.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'fbc20d4d1396fb845f9ea4041193a0c9') in 0.0747401 seconds
+[Worker3] Imported GUID: 48502b47636842d42aa652d235c13a04 - Path: Assets/model/stickanimation.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4237fe7d49cf0cc14b41b7cba31ef4c0') in 0.0775528 seconds
+[Worker2] Imported GUID: a6e7b6e8790699e49952a32aefe25415 - Path: Assets/model/Run.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f7e3f7ede4263db0271fab773e5641ac') in 0.0544907 seconds
+[Worker3] Imported GUID: 229a850926202974c93eec06c12d3ea3 - Path: Assets/model/Idle.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '763e73f363338e336e25a53e7a8de24e') in 0.0951349 seconds
+Asset Pipeline Refresh (id=16ce846f03c1f9047960ac67140a993d): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=39a59a1d92eaed945a4d7ab3491268c1): Total: 0.010 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=e7551ed16faf73b4b89a27a3e42c8aae): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=556433013f62439418292036d26e0c36): Total: 0.008 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 8a6447607853bbc448ced42b3081e3e2 - Path: Assets/Scenes/menu.unity' with importer (DefaultImporter)
+Imported 'GUID: 8a6447607853bbc448ced42b3081e3e2' -> (Import Result ID: '9e550c0e92b6a3d9c8d5d2f660207865') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=b1233c01bc12666996f70d590c160c59 DependenciesID=cbd465f60328a6cf121d5d15fc51d290 StaticDependenciesID=b10b3c95d7ea75030bb4fbe092ef7381 
+Refreshing native plugins compatible for Editor in 3.74 ms, found 5 plugins.
+Asset Pipeline Refresh (id=15d7e92a2d5c416408fa69a07bc04904): Total: 0.063 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker3] Imported GUID: 8a6447607853bbc448ced42b3081e3e2 - Path: Assets/Scenes/menu.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6f3b04fb1a100ff03690e3a6d926ed83') in 0.0242075 seconds
+Asset Pipeline Refresh (id=ff9ea87ededb42e4e90106922aa73f29): Total: 0.017 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Worker2] Imported GUID: 95dea9ca3ab10a94a83b9442913d3600 - Path: Assets/Resources/StickModel/axing_stick 2.prefab - Importer: PreviewImporter -> (ImportResultId: 'f830d448fbbacfcea98aced39ca7e77a') in 0.0699958 seconds
+SpriteAtlasPacking completed in 0.024464 sec
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            3.655 ms
+	Integration:            712.956 ms
+	Integration of assets:  0.007 ms
+	Thread Wait Time:       0.014 ms
+	Total Operation Time:   716.631 ms
+Main menu logo panel texture is not assigned.
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogError (object,UnityEngine.Object)
+MenuManager:CreateMenuUI () (at Assets/MenuManager.cs:107)
+MenuManager:Start () (at Assets/MenuManager.cs:57)
+
+(Filename: Assets/MenuManager.cs Line: 107)
+
+Unloading 20 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.071 ms
+	Integration:            53.926 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.009 ms
+	Total Operation Time:   55.007 ms
+Unloading 415 unused Assets / (5.9 MB). Loaded Objects now: 10113.
+Memory consumption went from 0.83 GB to 0.83 GB.
+Total: 158.429200 ms (FindLiveObjects: 1.354600 ms CreateObjectMapping: 0.261300 ms MarkObjects: 151.931300 ms  DeleteObjects: 4.556500 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=607c55beb2c79f24b83552da62c09a8b): Total: 0.062 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=95b66361829d0d64e89f057e9c5f6d1e): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=938d9d527c542e548a40357bd7c1b992): Total: 0.007 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'ad6ca2034549a8dd6f88c2e2fb528c97') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=1aedbe56ae62f321fe459982db2fa012 StaticDependenciesID=e9a43e809c5953780a851aff477bfce8 
+Refreshing native plugins compatible for Editor in 3.44 ms, found 5 plugins.
+Asset Pipeline Refresh (id=83a225f2114f4b94d96ff387d924939e): Total: 0.076 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
