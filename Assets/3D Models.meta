@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/3D Models.meta
 guid: 6d67e69523181434fb8601881f1952c5
+========
+guid: 8e4ed957d251f6040a222718c94f4cef
+>>>>>>>> main:Assets/LowpolyBakersHouse.meta
 folderAsset: yes
 DefaultImporter:
   externalObjects: {}

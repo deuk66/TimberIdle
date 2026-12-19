@@ -1,10 +1,19 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/2d pics/Minecraft Grass Block Pixel Art.jpg.meta
 guid: 220051d9fd4a6764cae0d9372ddca25f
 TextureImporter:
   internalIDToNameTable:
   - first:
       213: -5928833588700312235
     second: Minecraft Grass Block Pixel Art_0
+========
+guid: 8d726772f1104a8448f1e896564c3852
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1343518637512107228
+    second: forest_0
+>>>>>>>> main:Assets/2d pics/forest.jpg.meta
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -102,13 +111,22 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
+<<<<<<<< HEAD:Assets/2d pics/Minecraft Grass Block Pixel Art.jpg.meta
       name: Minecraft Grass Block Pixel Art_0
+========
+      name: forest_0
+>>>>>>>> main:Assets/2d pics/forest.jpg.meta
       rect:
         serializedVersion: 2
         x: 0
         y: 0
+<<<<<<<< HEAD:Assets/2d pics/Minecraft Grass Block Pixel Art.jpg.meta
         width: 736
         height: 736
+========
+        width: 735
+        height: 490
+>>>>>>>> main:Assets/2d pics/forest.jpg.meta
       alignment: 0
       pivot: {x: 0, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
@@ -117,8 +135,13 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
+<<<<<<<< HEAD:Assets/2d pics/Minecraft Grass Block Pixel Art.jpg.meta
       spriteID: 55d0d1d634d88bda0800000000000000
       internalID: -5928833588700312235
+========
+      spriteID: 42b59fddaecda5de0800000000000000
+      internalID: -1343518637512107228
+>>>>>>>> main:Assets/2d pics/forest.jpg.meta
       vertices: []
       indices: 
       edges: []
@@ -137,7 +160,11 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
+<<<<<<<< HEAD:Assets/2d pics/Minecraft Grass Block Pixel Art.jpg.meta
       Minecraft Grass Block Pixel Art_0: -5928833588700312235
+========
+      forest_0: -1343518637512107228
+>>>>>>>> main:Assets/2d pics/forest.jpg.meta
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

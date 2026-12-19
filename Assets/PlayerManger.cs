@@ -1,13 +1,15 @@
 using System.Collections.Generic;
+using UnityEngine.Animations;
 using UnityEngine;
 using UnityEngine.InputSystem;
+using UnityEngine.Playables;
 
 public class PlayerManger : MonoBehaviour
 {
+    private const int ReservedPathLookAhead = 3;
+
     [Header("Movement")]
     [SerializeField] private float moveSpeed = 4f;
-    [SerializeField] private float jumpHeight = 0.55f;
-    [SerializeField] private float chopHopCycle = 0.35f;
     [SerializeField] private int carryCapacity = 10;
 
     [Header("Appearance")]
@@ -21,8 +23,10 @@ public class PlayerManger : MonoBehaviour
     private TreeManager treeManager;
     private PlayerHouseManager playerHouseManager;
     private StorageManager storageManager;
+    private Vector3 worldOffset;
     private readonly Queue<Vector3> tilePath = new Queue<Vector3>();
     private readonly List<Vector2Int> treeTargets = new List<Vector2Int>();
+    private readonly HashSet<Vector2Int> unreachableTreeTargets = new HashSet<Vector2Int>();
     private Vector3 jumpStart;
     private Vector3 jumpDestination;
     private float jumpElapsed;
@@ -30,16 +34,83 @@ public class PlayerManger : MonoBehaviour
     private bool isJumping;
     private bool isChopping;
     private float chopTimeRemaining;
-    private float chopElapsed;
-    private float chopHopHeight;
-    private Vector3 chopBasePosition;
     private bool isReturningToStorage;
     private int carriedWood;
+    private float carryCapacityMultiplier = 1f;
+    private float moveSpeedMultiplier = 1f;
+    private PlayableGraph characterAnimationGraph;
+    private AnimationMixerPlayable characterAnimationMixer;
+    private float idleAnimationWeight = 1f;
+    private float walkingAnimationWeight;
+    private float choppingAnimationWeight;
+    private bool hasExplicitSpawnPosition;
+    private bool isModelHiddenInHouse;
+    private bool hasReservedTree;
+    private float nextUnreachableTreeRetryTime;
+    private string currentActivity;
 
     public bool IsMoving => isJumping || tilePath.Count > 0;
     public bool CanStartChopping => !IsMoving && !isChopping;
+    public bool IsChopping => isChopping;
     public bool IsReturningToStorage => isReturningToStorage;
     public int CarriedWood => carriedWood;
+    public bool HasReservedTree => hasReservedTree;
+    public TreeManager WorldTreeManager => treeManager;
+    public PlayerHouseManager WorldHouseManager => playerHouseManager;
+    public int WorldNumber => playerHouseManager != null ? playerHouseManager.WorldNumber : 1;
+    public string CurrentActivity => currentActivity;
+    private int EffectiveCarryCapacity => Mathf.Max(1, Mathf.CeilToInt(carryCapacity * carryCapacityMultiplier));
+
+    public void InitializeWorld(GameManager worldGameManager, TreeManager worldTreeManager, PlayerHouseManager worldHouseManager, StorageManager worldStorageManager, Vector3 offset, Vector2Int spawnTile)
+    {
+        SetWorldManagers(worldGameManager, worldTreeManager, worldHouseManager, worldStorageManager, offset);
+        tilePath.Clear();
+        isJumping = false;
+        isChopping = false;
+        isReturningToStorage = false;
+        carriedWood = 0;
+        hasReservedTree = false;
+        unreachableTreeTargets.Clear();
+        nextUnreachableTreeRetryTime = 0f;
+        carryCapacityMultiplier = 1f;
+        moveSpeedMultiplier = 1f;
+        hasExplicitSpawnPosition = true;
+        transform.position = gameManager.GetTileCenter(spawnTile.x, spawnTile.y, worldOffset);
+    }
+
+    public void SetWorldManagers(GameManager worldGameManager, TreeManager worldTreeManager, PlayerHouseManager worldHouseManager, StorageManager worldStorageManager, Vector3 offset)
+    {
+        bool treeManagerChanged = treeManager != worldTreeManager;
+        if (treeManager != worldTreeManager)
+        {
+            if (treeManager != null)
+            {
+                treeManager.UnregisterPlayer(this);
+            }
+            treeManager = worldTreeManager;
+        }
+
+        if (storageManager != worldStorageManager)
+        {
+            if (storageManager != null)
+            {
+                storageManager.UnregisterPlayer(this);
+            }
+            storageManager = worldStorageManager;
+            if (storageManager != null)
+            {
+                storageManager.RegisterPlayer(this);
+            }
+        }
+
+        gameManager = worldGameManager;
+        playerHouseManager = worldHouseManager;
+        worldOffset = offset;
+        if (treeManagerChanged && treeManager != null)
+        {
+            treeManager.RegisterPlayer(this);
+        }
+    }
 
     public bool IsTileReserved(Vector2Int tile)
     {
@@ -58,12 +129,20 @@ public class PlayerManger : MonoBehaviour
             return true;
         }
 
+        int reservedPathTiles = isJumping ? 1 : 0;
         foreach (Vector3 queuedTile in tilePath)
         {
+            if (reservedPathTiles >= ReservedPathLookAhead)
+            {
+                break;
+            }
+
             if (PositionIsOnTile(queuedTile, tile))
             {
                 return true;
             }
+
+            reservedPathTiles++;
         }
 
         return false;
@@ -71,61 +150,140 @@ public class PlayerManger : MonoBehaviour
 
     private void Start()
     {
-        gameManager = FindAnyObjectByType<GameManager>();
-        treeManager = FindAnyObjectByType<TreeManager>();
-        playerHouseManager = FindAnyObjectByType<PlayerHouseManager>();
-        storageManager = FindAnyObjectByType<StorageManager>();
-        CreatePlayerModel();
-
-        if (gameManager != null && playerHouseManager != null)
+        gameManager = gameManager != null ? gameManager : FindAnyObjectByType<GameManager>();
+        treeManager = treeManager != null ? treeManager : FindAnyObjectByType<TreeManager>();
+        playerHouseManager = playerHouseManager != null ? playerHouseManager : FindAnyObjectByType<PlayerHouseManager>();
+        storageManager = storageManager != null ? storageManager : FindAnyObjectByType<StorageManager>();
+        if (treeManager != null)
         {
-            Vector2Int spawnTile = playerHouseManager.HouseTile;
-            transform.position = gameManager.GetTileCenter(spawnTile.x, spawnTile.y);
+            treeManager.RegisterPlayer(this);
+        }
+        if (storageManager != null)
+        {
+            storageManager.RegisterPlayer(this);
         }
 
+        CreatePlayerModel();
+
+        if (!hasExplicitSpawnPosition && gameManager != null && playerHouseManager != null)
+        {
+            Vector2Int spawnTile = playerHouseManager.HouseTile;
+            transform.position = gameManager.GetTileCenter(spawnTile.x, spawnTile.y, worldOffset);
+        }
+        UpdateHouseVisibility();
+        SetActivity(treeManager == null ? "等待樹木管理器" : "等待樹木");
+    }
+
+    private void OnDestroy()
+    {
+        if (treeManager != null)
+        {
+            treeManager.UnregisterPlayer(this);
+        }
+        if (storageManager != null)
+        {
+            storageManager.UnregisterPlayer(this);
+        }
+        if (characterAnimationGraph.IsValid())
+        {
+            characterAnimationGraph.Destroy();
+        }
+    }
+
+    public void SetSpawnPosition(Vector3 position)
+    {
+        transform.position = position;
+        hasExplicitSpawnPosition = true;
+        tilePath.Clear();
+        isJumping = false;
+        isChopping = false;
+        isReturningToStorage = false;
+        carriedWood = 0;
+        hasReservedTree = false;
+        unreachableTreeTargets.Clear();
+        nextUnreachableTreeRetryTime = 0f;
+    }
+
+    public void MultiplyCarryCapacity(float multiplier)
+    {
+        if (multiplier > 0f)
+        {
+            carryCapacityMultiplier *= multiplier;
+        }
+    }
+
+    public void MultiplyMoveSpeed(float multiplier)
+    {
+        if (multiplier > 0f)
+        {
+            moveSpeedMultiplier *= multiplier;
+        }
     }
 
     private void Update()
     {
+        if (GameSaveData.IsInitialTutorialPending)
+        {
+            return;
+        }
+
         HandleShopModeInput();
         if (isChopping)
         {
-            UpdateChopHop();
+            UpdateChopping();
+            UpdateHouseVisibility();
+            UpdateCharacterAnimation();
             return;
         }
 
         UpdateJumpMovement();
         UpdateAutomaticDestination();
+        UpdateHouseVisibility();
+        UpdateCharacterAnimation();
     }
 
-    public bool TryStartChopping(float duration, float hopHeight)
+    private void UpdateHouseVisibility()
+    {
+        bool isInsideHouse = gameManager != null && playerHouseManager != null &&
+            gameManager.TryGetTileCoordinates(transform.position, worldOffset, out Vector2Int currentTile) &&
+            playerHouseManager.IsHouseTile(currentTile);
+        if (isInsideHouse == isModelHiddenInHouse)
+        {
+            return;
+        }
+
+        isModelHiddenInHouse = isInsideHouse;
+        foreach (Renderer playerRenderer in GetComponentsInChildren<Renderer>(true))
+        {
+            playerRenderer.enabled = !isInsideHouse;
+        }
+    }
+
+    public bool TryStartChopping(float duration, Vector3 targetPosition)
     {
         if (!CanStartChopping)
         {
             return false;
         }
 
+        Vector3 chopDirection = targetPosition - transform.position;
+        chopDirection.y = 0f;
+        if (chopDirection.sqrMagnitude > 0f)
+        {
+            transform.rotation = Quaternion.LookRotation(chopDirection);
+        }
+
         isChopping = true;
         chopTimeRemaining = duration;
-        chopElapsed = 0f;
-        chopHopHeight = hopHeight;
-        chopBasePosition = transform.position;
         return true;
     }
 
-    private void UpdateChopHop()
+    private void UpdateChopping()
     {
         chopTimeRemaining -= Time.deltaTime;
-        chopElapsed += Time.deltaTime;
-
-        float cycleProgress = (chopElapsed % chopHopCycle) / chopHopCycle;
-        Vector3 position = chopBasePosition;
-        position.y += Mathf.Sin(cycleProgress * Mathf.PI) * chopHopHeight;
-        transform.position = position;
 
         if (chopTimeRemaining <= 0f)
         {
-            transform.position = chopBasePosition;
             isChopping = false;
         }
     }
@@ -144,90 +302,162 @@ public class PlayerManger : MonoBehaviour
 
         isReturningToStorage = !isReturningToStorage;
         tilePath.Clear();
+        if (isReturningToStorage)
+        {
+            ReleaseTreeReservation();
+        }
     }
 
     private void UpdateAutomaticDestination()
     {
-        if (IsMoving || gameManager == null || !gameManager.TryGetTileCoordinates(transform.position, out Vector2Int currentTile))
+        if (IsMoving)
         {
             return;
         }
 
-        if (carriedWood > 0 && carriedWood >= Mathf.Max(1, carryCapacity - 3))
+        if (gameManager == null)
+        {
+            SetActivity("等待地圖管理器");
+            return;
+        }
+
+        if (!gameManager.TryGetTileCoordinates(transform.position, worldOffset, out Vector2Int currentTile))
+        {
+            SetActivity("目前位置不在地圖格上");
+            return;
+        }
+
+        if (carriedWood > 0 && carriedWood >= Mathf.Max(1, EffectiveCarryCapacity - 3))
         {
             isReturningToStorage = true;
+            ReleaseTreeReservation();
         }
 
         if (isReturningToStorage)
         {
-            if (storageManager != null)
+            ReleaseTreeReservation();
+            if (storageManager == null)
             {
-                Vector2Int storageTile = storageManager.StorageTile;
-                QueuePathToTile(gameManager.GetTileCenter(storageTile.x, storageTile.y));
+                SetActivity("找不到所屬倉庫");
+                return;
             }
 
+            Vector2Int storageTile = storageManager.StorageTile;
+            SetActivity($"前往倉庫 ({storageTile.x}, {storageTile.y})，背包 {carriedWood}/{EffectiveCarryCapacity}");
+            if (!QueuePathToTile(gameManager.GetTileCenter(storageTile.x, storageTile.y, worldOffset)))
+            {
+                SetActivity("找不到前往倉庫的路徑");
+            }
             return;
         }
 
         if (treeManager == null)
         {
+            SetActivity("等待所屬樹木管理器");
             return;
         }
 
-        treeManager.GetTreeTiles(treeTargets);
+        if (unreachableTreeTargets.Count > 0 && Time.time >= nextUnreachableTreeRetryTime)
+        {
+            unreachableTreeTargets.Clear();
+        }
+
+        treeManager.GetTreeTiles(treeTargets, this);
+        if (treeTargets.Count == 0)
+        {
+            ReleaseTreeReservation();
+            SetActivity("等待樹木生長");
+            return;
+        }
+
         List<Vector2Int> shortestPath = null;
+        Vector2Int targetTreeTile = default;
+        List<Vector2Int> unreachableTargets = new List<Vector2Int>();
         foreach (Vector2Int treeTile in treeTargets)
         {
+            if (unreachableTreeTargets.Contains(treeTile))
+            {
+                continue;
+            }
+
             List<Vector2Int> path = FindPathToClickedTile(currentTile, treeTile);
-            if (path != null && (shortestPath == null || path.Count < shortestPath.Count))
+            if (path == null)
+            {
+                unreachableTargets.Add(treeTile);
+                continue;
+            }
+
+            if (shortestPath == null || path.Count < shortestPath.Count)
             {
                 shortestPath = path;
+                targetTreeTile = treeTile;
             }
+        }
+
+        foreach (Vector2Int unreachableTarget in unreachableTargets)
+        {
+            unreachableTreeTargets.Add(unreachableTarget);
+        }
+        if (unreachableTargets.Count > 0)
+        {
+            nextUnreachableTreeRetryTime = Time.time + 0.75f;
         }
 
         if (shortestPath == null)
         {
+            ReleaseTreeReservation();
+            SetActivity($"沒有可達樹木（已檢查 {treeTargets.Count} 棵）");
             return;
         }
 
+        if (!treeManager.TryReserveTree(targetTreeTile, this))
+        {
+            SetActivity($"等待樹木 ({targetTreeTile.x}, {targetTreeTile.y}) 解除預約");
+            return;
+        }
+
+        hasReservedTree = true;
+        SetActivity($"前往樹木 ({targetTreeTile.x}, {targetTreeTile.y})");
         for (int index = 1; index < shortestPath.Count; index++)
         {
             Vector2Int tile = shortestPath[index];
-            tilePath.Enqueue(gameManager.GetTileCenter(tile.x, tile.y));
+            tilePath.Enqueue(gameManager.GetTileCenter(tile.x, tile.y, worldOffset));
         }
     }
 
     private bool PositionIsOnTile(Vector3 position, Vector2Int tile)
     {
-        return gameManager.TryGetTileCoordinates(position, out Vector2Int positionTile) && positionTile == tile;
+        return gameManager.TryGetTileCoordinates(position, worldOffset, out Vector2Int positionTile) && positionTile == tile;
     }
 
-    private void QueuePathToTile(Vector3 destination)
+    private bool QueuePathToTile(Vector3 destination)
     {
         tilePath.Clear();
 
         Vector3 currentPosition = isJumping ? jumpDestination : transform.position;
-        if (!gameManager.TryGetTileCoordinates(currentPosition, out Vector2Int start))
+        if (!gameManager.TryGetTileCoordinates(currentPosition, worldOffset, out Vector2Int start))
         {
-            return;
+            return false;
         }
 
-        if (!gameManager.TryGetTileCoordinates(destination, out Vector2Int clickedTile))
+        if (!gameManager.TryGetTileCoordinates(destination, worldOffset, out Vector2Int clickedTile))
         {
-            return;
+            return false;
         }
 
         List<Vector2Int> path = FindPathToClickedTile(start, clickedTile);
         if (path == null)
         {
-            return;
+            return false;
         }
 
         for (int index = 1; index < path.Count; index++)
         {
             Vector2Int tile = path[index];
-            tilePath.Enqueue(gameManager.GetTileCenter(tile.x, tile.y));
+            tilePath.Enqueue(gameManager.GetTileCenter(tile.x, tile.y, worldOffset));
         }
+
+        return true;
     }
 
     private List<Vector2Int> FindPathToClickedTile(Vector2Int start, Vector2Int clickedTile)
@@ -311,6 +541,7 @@ public class PlayerManger : MonoBehaviour
     private bool IsBlocked(Vector2Int tile)
     {
         return (treeManager != null && treeManager.IsTileBlocked(tile)) ||
+               (treeManager != null && treeManager.IsTileReservedByOtherPlayer(tile, this)) ||
                (playerHouseManager != null && playerHouseManager.IsHouseTile(tile)) ||
                (storageManager != null && storageManager.IsStorageTile(tile));
     }
@@ -322,12 +553,14 @@ public class PlayerManger : MonoBehaviour
             return 0;
         }
 
-        int added = Mathf.Min(amount, Mathf.Max(0, carryCapacity - carriedWood));
+        int added = Mathf.Min(amount, Mathf.Max(0, EffectiveCarryCapacity - carriedWood));
         carriedWood += added;
-        if (carriedWood >= Mathf.Max(1, carryCapacity - 3))
+        SetActivity($"取得木頭 {added}，背包 {carriedWood}/{EffectiveCarryCapacity}");
+        if (carriedWood >= Mathf.Max(1, EffectiveCarryCapacity - 3))
         {
             isReturningToStorage = true;
             tilePath.Clear();
+            ReleaseTreeReservation();
         }
 
         return added;
@@ -340,11 +573,62 @@ public class PlayerManger : MonoBehaviour
         return amount;
     }
 
-    public void CompleteStorageDelivery()
+    public void CompleteStorageDelivery(int deliveredAmount, Vector2Int moveAsideTile)
     {
         carriedWood = 0;
         isReturningToStorage = false;
         tilePath.Clear();
+        if (gameManager != null && QueuePathToTile(gameManager.GetTileCenter(moveAsideTile.x, moveAsideTile.y, worldOffset)))
+        {
+            SetActivity($"完成入庫 {deliveredAmount}，前往避讓位置 ({moveAsideTile.x}, {moveAsideTile.y})");
+            return;
+        }
+
+        SetActivity($"完成入庫 {deliveredAmount}，重新尋找樹木");
+    }
+
+    public void ClearReservedTree()
+    {
+        hasReservedTree = false;
+    }
+
+    public void ResetUnreachableTreeTargets()
+    {
+        unreachableTreeTargets.Clear();
+        nextUnreachableTreeRetryTime = 0f;
+    }
+
+    public void CancelTreeTarget()
+    {
+        ReleaseTreeReservation();
+        tilePath.Clear();
+    }
+
+    public void SetActivity(string activity)
+    {
+        if (currentActivity == activity)
+        {
+            return;
+        }
+
+        currentActivity = activity;
+        int worldNumber = playerHouseManager != null ? playerHouseManager.WorldNumber : 1;
+        Debug.Log($"[玩家狀態] {name}｜世界 {worldNumber}｜{activity}", this);
+    }
+
+    private void ReleaseTreeReservation()
+    {
+        if (!hasReservedTree)
+        {
+            return;
+        }
+
+        if (treeManager != null)
+        {
+            treeManager.ReleaseTreeReservation(this);
+        }
+
+        hasReservedTree = false;
     }
 
     private void UpdateJumpMovement()
@@ -359,7 +643,7 @@ public class PlayerManger : MonoBehaviour
             jumpStart = transform.position;
             jumpDestination = tilePath.Dequeue();
             jumpElapsed = 0f;
-            jumpDuration = gameManager.TileSize / Mathf.Max(moveSpeed, 0.01f);
+            jumpDuration = gameManager.TileSize / Mathf.Max(moveSpeed * moveSpeedMultiplier, 0.01f);
             isJumping = true;
 
             Vector3 direction = jumpDestination - jumpStart;
@@ -373,7 +657,6 @@ public class PlayerManger : MonoBehaviour
         jumpElapsed += Time.deltaTime;
         float progress = Mathf.Clamp01(jumpElapsed / jumpDuration);
         Vector3 position = Vector3.Lerp(jumpStart, jumpDestination, progress);
-        position.y += Mathf.Sin(progress * Mathf.PI) * jumpHeight;
         transform.position = position;
 
         if (progress >= 1f)
@@ -385,6 +668,41 @@ public class PlayerManger : MonoBehaviour
 
     private void CreatePlayerModel()
     {
+        Transform character = transform.Find("KayKitCharacter");
+        if (character == null)
+        {
+            GameObject characterPrefab = Resources.Load<GameObject>("KayKit/Mannequin_Medium");
+            if (characterPrefab != null)
+            {
+                GameObject characterObject = Instantiate(characterPrefab, transform, false);
+                characterObject.name = "KayKitCharacter";
+                character = characterObject.transform;
+                ScaleCharacterToPlayer(characterObject);
+                ConvertCharacterMaterials(characterObject.GetComponentsInChildren<Renderer>(true));
+            }
+        }
+
+        if (character != null)
+        {
+            Transform oldCone = transform.Find("ConeBody");
+            if (oldCone != null)
+            {
+                Destroy(oldCone.gameObject);
+            }
+            Transform oldHead = transform.Find("RoundHead");
+            if (oldHead != null)
+            {
+                Destroy(oldHead.gameObject);
+            }
+            SetupCharacterAnimation(character.gameObject);
+            return;
+        }
+
+        if (transform.Find("ConeBody") != null)
+        {
+            return;
+        }
+
         Shader shader = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
 
         GameObject body = new GameObject("ConeBody");
@@ -399,6 +717,152 @@ public class PlayerManger : MonoBehaviour
         head.transform.localScale = Vector3.one * (headRadius * 2f);
         Destroy(head.GetComponent<Collider>());
         head.GetComponent<Renderer>().sharedMaterial = CreateMaterial(shader, headColor);
+    }
+
+    private void ScaleCharacterToPlayer(GameObject character)
+    {
+        Renderer[] renderers = character.GetComponentsInChildren<Renderer>(true);
+        if (!TryGetCharacterBounds(renderers, out Bounds bounds) || bounds.size.y <= 0f)
+        {
+            return;
+        }
+
+        float targetHeight = Mathf.Max(0.1f, bodyHeight + headRadius * 2f);
+        character.transform.localScale = Vector3.one * (targetHeight / bounds.size.y);
+        if (TryGetCharacterBounds(renderers, out bounds))
+        {
+            Vector3 position = character.transform.position;
+            position.y += transform.position.y - bounds.min.y;
+            character.transform.position = position;
+        }
+    }
+
+    private static bool TryGetCharacterBounds(Renderer[] renderers, out Bounds bounds)
+    {
+        bounds = default;
+        bool hasBounds = false;
+        foreach (Renderer characterRenderer in renderers)
+        {
+            if (characterRenderer == null)
+            {
+                continue;
+            }
+
+            if (hasBounds)
+            {
+                bounds.Encapsulate(characterRenderer.bounds);
+            }
+            else
+            {
+                bounds = characterRenderer.bounds;
+                hasBounds = true;
+            }
+        }
+        return hasBounds;
+    }
+
+    private static void ConvertCharacterMaterials(Renderer[] renderers)
+    {
+        Shader urpShader = Shader.Find("Universal Render Pipeline/Lit");
+        if (urpShader == null)
+        {
+            return;
+        }
+
+        foreach (Renderer characterRenderer in renderers)
+        {
+            Material[] materials = characterRenderer.sharedMaterials;
+            bool changed = false;
+            for (int index = 0; index < materials.Length; index++)
+            {
+                Material source = materials[index];
+                if (source == null || source.shader == urpShader)
+                {
+                    continue;
+                }
+
+                Material converted = new Material(urpShader);
+                if (source.HasProperty("_MainTex"))
+                {
+                    converted.SetTexture("_BaseMap", source.GetTexture("_MainTex"));
+                }
+                if (source.HasProperty("_Color"))
+                {
+                    converted.SetColor("_BaseColor", source.GetColor("_Color"));
+                }
+                materials[index] = converted;
+                changed = true;
+            }
+
+            if (changed)
+            {
+                characterRenderer.sharedMaterials = materials;
+            }
+        }
+    }
+
+    private void SetupCharacterAnimation(GameObject character)
+    {
+        if (characterAnimationGraph.IsValid())
+        {
+            characterAnimationGraph.Destroy();
+        }
+
+        Animator animator = character.GetComponent<Animator>();
+        if (animator == null)
+        {
+            animator = character.AddComponent<Animator>();
+        }
+
+        Avatar mediumAvatar = Resources.Load<Avatar>("KayKit/Rig_Medium_Avatar");
+        AnimationClip idleClip = Resources.Load<AnimationClip>("KayKit/Animations/Idle_A");
+        AnimationClip walkingClip = Resources.Load<AnimationClip>("KayKit/Animations/Walking_A");
+        AnimationClip choppingClip = Resources.Load<AnimationClip>("KayKit/Animations/Chopping");
+        if (mediumAvatar == null || idleClip == null || walkingClip == null || choppingClip == null)
+        {
+            Debug.LogWarning("KayKit Medium avatar or animation clips could not be loaded.", this);
+            return;
+        }
+
+        animator.avatar = mediumAvatar;
+        animator.applyRootMotion = false;
+
+        characterAnimationGraph = PlayableGraph.Create($"PlayerAnimation_{name}");
+        characterAnimationGraph.SetTimeUpdateMode(DirectorUpdateMode.GameTime);
+        characterAnimationMixer = AnimationMixerPlayable.Create(characterAnimationGraph, 3);
+        characterAnimationMixer.ConnectInput(0, AnimationClipPlayable.Create(characterAnimationGraph, idleClip), 0);
+        characterAnimationMixer.ConnectInput(1, AnimationClipPlayable.Create(characterAnimationGraph, walkingClip), 0);
+        characterAnimationMixer.ConnectInput(2, AnimationClipPlayable.Create(characterAnimationGraph, choppingClip), 0);
+        characterAnimationMixer.SetInputWeight(0, 1f);
+        characterAnimationMixer.SetInputWeight(1, 0f);
+        characterAnimationMixer.SetInputWeight(2, 0f);
+
+        AnimationPlayableOutput output = AnimationPlayableOutput.Create(characterAnimationGraph, "Character", animator);
+        output.SetSourcePlayable(characterAnimationMixer);
+        characterAnimationGraph.Play();
+        idleAnimationWeight = 1f;
+        walkingAnimationWeight = 0f;
+        choppingAnimationWeight = 0f;
+    }
+
+    private void UpdateCharacterAnimation()
+    {
+        if (!characterAnimationGraph.IsValid())
+        {
+            return;
+        }
+
+        float idleTarget = isChopping || IsMoving ? 0f : 1f;
+        float walkingTarget = !isChopping && IsMoving ? 1f : 0f;
+        float choppingTarget = isChopping ? 1f : 0f;
+        float blendSpeed = Time.deltaTime * 8f;
+        idleAnimationWeight = Mathf.MoveTowards(idleAnimationWeight, idleTarget, blendSpeed);
+        walkingAnimationWeight = Mathf.MoveTowards(walkingAnimationWeight, walkingTarget, blendSpeed);
+        choppingAnimationWeight = Mathf.MoveTowards(choppingAnimationWeight, choppingTarget, blendSpeed);
+
+        characterAnimationMixer.SetInputWeight(0, idleAnimationWeight);
+        characterAnimationMixer.SetInputWeight(1, walkingAnimationWeight);
+        characterAnimationMixer.SetInputWeight(2, choppingAnimationWeight);
     }
 
     private static Material CreateMaterial(Shader shader, Color color)

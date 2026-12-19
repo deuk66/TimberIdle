@@ -131,6 +131,8 @@ GameObject:
   - component: {fileID: 1169918662}
   - component: {fileID: 1169918661}
   - component: {fileID: 1169918664}
+  - component: {fileID: 1169918665}
+  - component: {fileID: 1169918666}
   m_Layer: 0
   m_Name: Main Camera
   m_TagString: MainCamera
@@ -224,6 +226,188 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: a6f5cd809a1a4dc6b2843f6c8071bb47, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  logoTexture: {fileID: 2800000, guid: 48f495db85051b744966282c567744c9, type: 3}
+  logoPanelTexture: {fileID: 2800000, guid: 3799df0f1a2426a44bef3dbaeccea4ae, type: 3}
+  startButtonTexture: {fileID: 2800000, guid: 79b844355879957408adf5b8f1dfcd00, type: 3}
+  settingsButtonTexture: {fileID: 2800000, guid: 5648fc97bfe8c2f4581ee830a25c3e29, type: 3}
+  exitButtonTexture: {fileID: 2800000, guid: 079a1c3268c349146b3a62674e6afc2d, type: 3}
+  logoLayout:
+    anchor: {x: 0.5, y: 0.5}
+    position: {x: -345, y: 0}
+    size: {x: 800, y: 500}
+    content: 
+    fontSize: 24
+  mainPanelLayout:
+    anchor: {x: 0.75, y: 0.5}
+    position: {x: 0, y: 0}
+    size: {x: 580, y: 760}
+    content: 
+    fontSize: 24
+  startButtonLayout:
+    anchor: {x: 0.5, y: 0.82}
+    position: {x: 0, y: 0}
+    size: {x: 500, y: 222}
+    content: "\u958B\u59CB\u904A\u6232"
+    fontSize: 25
+  settingsButtonLayout:
+    anchor: {x: 0.5, y: 0.5}
+    position: {x: 0, y: 0}
+    size: {x: 500, y: 222}
+    content: "\u8A2D\u5B9A"
+    fontSize: 25
+  exitButtonLayout:
+    anchor: {x: 0.5, y: 0.18}
+    position: {x: 0, y: 0}
+    size: {x: 500, y: 222}
+    content: "\u7D50\u675F\u904A\u6232"
+    fontSize: 25
+  settingsPanelLayout:
+    anchor: {x: 0.5, y: 0.5}
+    position: {x: 0, y: 0}
+    size: {x: 1000, y: 1000}
+    content: 
+    fontSize: 24
+  settingsTitleLayout:
+    anchor: {x: 0.5, y: 0.82}
+    position: {x: 0, y: 60}
+    size: {x: 620, y: 70}
+    content: "\u8A2D\u5B9A"
+    fontSize: 44
+  settingsBackButtonLayout:
+    anchor: {x: 0.5, y: 0.5}
+    position: {x: 0, y: -440}
+    size: {x: 500, y: 58}
+    content: "\u8FD4\u56DE"
+    fontSize: 25
+  saveSlotsPanelLayout:
+    anchor: {x: 0.5, y: 0.5}
+    position: {x: 0, y: 0}
+    size: {x: 1520, y: 820}
+    content: 
+    fontSize: 24
+  saveSlotsTitleLayout:
+    anchor: {x: 0.5, y: 0.92}
+    position: {x: 0, y: 0}
+    size: {x: 700, y: 64}
+    content: "\u9078\u64C7\u5B58\u6A94"
+    fontSize: 46
+  saveSlotCardLayouts:
+  - anchor: {x: 0.17, y: 0.53}
+    position: {x: 0, y: 0}
+    size: {x: 390, y: 500}
+    content: 
+    fontSize: 24
+  - anchor: {x: 0.5, y: 0.53}
+    position: {x: 0, y: 0}
+    size: {x: 390, y: 500}
+    content: 
+    fontSize: 24
+  - anchor: {x: 0.83, y: 0.53}
+    position: {x: 0, y: 0}
+    size: {x: 390, y: 500}
+    content: 
+    fontSize: 24
+  saveSlotNameLayout:
+    anchor: {x: 0.5, y: 0.87}
+    position: {x: 0, y: 0}
+    size: {x: 340, y: 54}
+    content: 
+    fontSize: 40
+  saveSlotDetailsLayout:
+    anchor: {x: 0.5, y: 0.66}
+    position: {x: 0, y: 12}
+    size: {x: 340, y: 110}
+    content: 
+    fontSize: 36
+  saveSlotSelectButtonLayout:
+    anchor: {x: 0.5, y: 0.4}
+    position: {x: 0, y: 0}
+    size: {x: 330, y: 104}
+    content: "\u958B\u59CB\u904A\u6232"
+    fontSize: 36
+  saveSlotDeleteButtonLayout:
+    anchor: {x: 0.5, y: 0.13}
+    position: {x: 0, y: 0}
+    size: {x: 190, y: 56}
+    content: "\u522A\u9664\u5B58\u6A94"
+    fontSize: 22
+  saveSlotsBackButtonLayout:
+    anchor: {x: 0.5, y: 0.06}
+    position: {x: 0, y: 0}
+    size: {x: 230, y: 56}
+    content: "\u8FD4\u56DE\u4E3B\u9078\u55AE"
+    fontSize: 22
+--- !u!114 &1169918665
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1169918660}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ac26ed76ae83e004c9471c23752a1c0e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  backgroundMusicClips:
+  - {fileID: 8300000, guid: fb17466d04060e04c80016f10e46dda0, type: 3}
+  musicVolume: 0.5
+  masterVolume: 1
+  menuButtonClip: {fileID: 8300000, guid: 90a85b7163db29343acab9f649c2a342, type: 3}
+  menuButtonVolumeScale: 1.5
+  upgradeButtonClip: {fileID: 8300000, guid: 7df836b2c8cd61643bc03dca6c22466c, type: 3}
+  upgradeButtonVolumeScale: 1.5
+  transitionClip: {fileID: 8300000, guid: 82dc15ccbbf6cd84bacb6183a0b3d223, type: 3}
+  exchangeClips: []
+  errorClip: {fileID: 0}
+  leafClips: []
+  treeChoppedClip: {fileID: 0}
+  restockClip: {fileID: 0}
+  soundVolume: 1
+--- !u!114 &1169918666
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1169918660}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: a79441f348de89743a2939f4d699eac1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_RenderShadows: 1
+  m_RequiresDepthTextureOption: 2
+  m_RequiresOpaqueTextureOption: 2
+  m_CameraType: 0
+  m_Cameras: []
+  m_RendererIndex: -1
+  m_VolumeLayerMask:
+    serializedVersion: 2
+    m_Bits: 1
+  m_VolumeTrigger: {fileID: 0}
+  m_VolumeFrameworkUpdateModeOption: 2
+  m_RenderPostProcessing: 0
+  m_Antialiasing: 0
+  m_AntialiasingQuality: 2
+  m_StopNaN: 0
+  m_Dithering: 0
+  m_ClearDepth: 1
+  m_AllowXRRendering: 1
+  m_AllowHDROutput: 1
+  m_UseScreenCoordOverride: 0
+  m_ScreenSizeOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_ScreenCoordScaleBias: {x: 0, y: 0, z: 0, w: 0}
+  m_RequiresDepthTexture: 0
+  m_RequiresColorTexture: 0
+  m_TaaSettings:
+    m_Quality: 3
+    m_FrameInfluence: 0.1
+    m_JitterScale: 1
+    m_MipBias: 0
+    m_VarianceClampScale: 0.9
+    m_ContrastAdaptiveSharpening: 0
+  m_Version: 2
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0

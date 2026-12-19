@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<<< HEAD:Assets/PolyOne/Free Stickman.meta
 guid: fc8e39ce01e90df49a82d05a98c90e08
+========
+guid: b6ad5fc48f82dcd4785eb0059dec22bb
+>>>>>>>> main:Assets/resources.meta
 folderAsset: yes
 DefaultImporter:
   externalObjects: {}

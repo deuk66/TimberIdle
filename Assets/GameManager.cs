@@ -17,14 +17,135 @@ public class UIElementSettings
     public int fontSize = 24;
 }
 
+internal static class GamePanelController
+{
+    private static GameObject currentPanel;
+    private static System.Action onClose;
+
+    public static void Show(GameObject panel, System.Action closeAction = null)
+    {
+        if (currentPanel == panel && panel.activeSelf)
+        {
+            return;
+        }
+
+        if (currentPanel != null)
+        {
+            Hide(currentPanel);
+        }
+        currentPanel = panel;
+        onClose = closeAction;
+        panel.SetActive(true);
+    }
+
+    public static void Hide(GameObject panel)
+    {
+        if (panel == null)
+        {
+            return;
+        }
+
+        System.Action closeAction = null;
+        if (currentPanel == panel)
+        {
+            currentPanel = null;
+            closeAction = onClose;
+            onClose = null;
+        }
+        panel.SetActive(false);
+        if (closeAction != null)
+        {
+            closeAction();
+        }
+    }
+}
+
+internal static class GamePanelStyle
+{
+    private static Sprite panelSprite;
+    private static Sprite darkPanelSprite;
+    private static Sprite rectangularPanelSprite;
+    private static Sprite rectangularDarkPanelSprite;
+
+    public static bool Apply(Image image, bool dark = false, bool rectangular = false, Texture2D textureOverride = null)
+    {
+        Sprite sprite = textureOverride != null
+            ? null
+            : rectangular
+                ? (dark ? rectangularDarkPanelSprite : rectangularPanelSprite)
+                : (dark ? darkPanelSprite : panelSprite);
+        if (sprite == null)
+        {
+            string resourceName = dark ? "paneldarkui" : "panelui";
+            Texture2D texture = textureOverride != null ? textureOverride : Resources.Load<Texture2D>(resourceName);
+            if (texture == null)
+            {
+                Debug.LogError($"Could not load Assets/Resources/{resourceName}.png.", image);
+                return false;
+            }
+
+            Rect rect = rectangular
+                ? new Rect(texture.width * 0.15f, texture.height * 0.1f, texture.width * 0.7f, texture.height * 0.8f)
+                : dark
+                ? new Rect(texture.width * 71f / 3600f, texture.height * 38f / 1600f,
+                    texture.width * 3458f / 3600f, texture.height * 1523f / 1600f)
+                : new Rect(texture.width * 78f / 3600f, texture.height * 63f / 1600f,
+                    texture.width * 3444f / 3600f, texture.height * 1473f / 1600f);
+            Vector4 border = rectangular
+                ? Vector4.zero
+                : new Vector4(rect.width * 0.11f, rect.height * 0.2f, rect.width * 0.11f, rect.height * 0.2f);
+            sprite = Sprite.Create(texture, rect, new Vector2(0.5f, 0.5f), 100f, 0, SpriteMeshType.FullRect, border);
+            if (textureOverride == null)
+            {
+                if (rectangular && dark)
+                {
+                    rectangularDarkPanelSprite = sprite;
+                }
+                else if (rectangular)
+                {
+                    rectangularPanelSprite = sprite;
+                }
+                else if (dark)
+                {
+                    darkPanelSprite = sprite;
+                }
+                else
+                {
+                    panelSprite = sprite;
+                }
+            }
+        }
+
+        image.sprite = sprite;
+        image.type = rectangular ? Image.Type.Simple : Image.Type.Sliced;
+        image.pixelsPerUnitMultiplier = 4f;
+        image.color = Color.white;
+        return true;
+    }
+
+    public static void ApplyTextContrast(Transform panel)
+    {
+        foreach (Text text in panel.GetComponentsInChildren<Text>(true))
+        {
+            if (text.GetComponentInParent<Button>() == null)
+            {
+                text.color = new Color(0.18f, 0.10f, 0.04f);
+            }
+        }
+    }
+}
+
 public class GameManager : MonoBehaviour
 {
     [Header("Floor")]
     [SerializeField] private int floorWidth = 30;
     [SerializeField] private int floorDepth = 15;
-    [SerializeField] private float tileSize = 1f;
-    [SerializeField] private float tileGap = 0.01f;
+    [SerializeField] private float tileSize = 1f;// Size of each floor tile
+    [SerializeField] private float tileGap = 0.0f;// Gap between floor tiles
     [SerializeField] private float tileThickness = 0.7f;
+    [SerializeField] private Texture2D grassTopTexture;
+    [SerializeField] private Texture2D dirtSideTexture;
+    [SerializeField] private Texture2D[] dirtSideTextureVariants = new Texture2D[0];
     [SerializeField] private float cameraOrthographicSize = 4.4f;
     [SerializeField] private float cameraMoveSpeed = 10f;
 
@@ -43,11 +164,19 @@ public class GameManager : MonoBehaviour
     private Transform floorRoot;
     private Material[] tileMaterialsA;
     private Material[] tileMaterialsB;
+    private Material[] dirtSideVariantMaterials;
     private Material baseMaterial;
     private Mesh tileMesh;
     private Camera gameCamera;
+    private Light worldLight;
     private Vector3 cameraTarget;
     private Vector3 cameraOffset;
+    private GameManager2 mapTwoManager;
+    private float currentWorldCenterX;
+    private Coroutine cameraPanRoutine;
+    private bool mapTwoUnlocked;
+    private bool isViewingMapTwo;
+    private bool isCameraPanning;
 
     public float TileSize => tileSize;
     public int FloorWidth => floorWidth;
@@ -71,15 +200,44 @@ public class GameManager : MonoBehaviour
 
     private void Start()
     {
+        BindFirstWorldPlayer();
         CreateMaterials();
         CreateFloor();
+        mapTwoManager = GetComponent<GameManager2>();
+        if (mapTwoManager != null)
+        {
+            mapTwoManager.CreateMapCopy(floorRoot);
+        }
         SetupCamera();
         SetupLighting();
     }
 
+    private void BindFirstWorldPlayer()
+    {
+        PlayerManger player = GameObject.Find("Player_World1_1")?.GetComponent<PlayerManger>();
+        TreeManager treeManager = GameObject.Find("TreeManager")?.GetComponent<TreeManager>();
+        PlayerHouseManager houseManager = GameObject.Find("PlayerHouse")?.GetComponent<PlayerHouseManager>();
+        StorageManager storageManager = GameObject.Find("Storage")?.GetComponent<StorageManager>();
+        if (treeManager != null && houseManager != null && storageManager != null)
+        {
+            houseManager.InitializeWorld(this, treeManager, storageManager, Vector3.zero, 1);
+            storageManager.InitializeWorld(this, treeManager, Vector3.zero, 1);
+        }
+
+        if (player != null && treeManager != null && houseManager != null && storageManager != null)
+        {
+            player.SetWorldManagers(this, treeManager, houseManager, storageManager, Vector3.zero);
+        }
+    }
+
     private void Update()
     {
-        if (gameCamera == null)
+        if (GameSaveData.IsInitialTutorialPending || gameCamera == null)
+        {
+            return;
+        }
+
+        if (isCameraPanning)
         {
             return;
         }
@@ -119,10 +277,61 @@ public class GameManager : MonoBehaviour
         cameraTarget += movement * cameraMoveSpeed * Time.deltaTime;
         float horizontalLimit = Mathf.Max(0f, floorWidth * tileSize * 0.5f - 2f);
         float verticalLimit = Mathf.Max(0f, floorDepth * tileSize * 0.5f - 2f);
-        cameraTarget.x = Mathf.Clamp(cameraTarget.x, -horizontalLimit, horizontalLimit);
+        cameraTarget.x = Mathf.Clamp(cameraTarget.x, currentWorldCenterX - horizontalLimit, currentWorldCenterX + horizontalLimit);
         cameraTarget.z = Mathf.Clamp(cameraTarget.z, -verticalLimit, verticalLimit);
         gameCamera.transform.position = cameraTarget + cameraOffset;
         gameCamera.transform.LookAt(cameraTarget);
+    }
+
+    public void SetMapTwoUnlocked(bool unlocked)
+    {
+        mapTwoUnlocked = unlocked;
+    }
+
+    public void PanCameraToMap(bool mapTwo)
+    {
+        PanCameraToWorld(mapTwo && mapTwoManager != null ? mapTwoManager.MapTwoCenterX : 0f);
+    }
+
+    public void PanCameraToWorld(float worldCenterX)
+    {
+        if (gameCamera == null)
+        {
+            return;
+        }
+
+        currentWorldCenterX = worldCenterX;
+        if (cameraPanRoutine != null)
+        {
+            StopCoroutine(cameraPanRoutine);
+        }
+
+        cameraPanRoutine = StartCoroutine(PanCameraRoutine(worldCenterX));
+    }
+
+    private IEnumerator PanCameraRoutine(float targetX)
+    {
+        isCameraPanning = true;
+        Vector3 startTarget = cameraTarget;
+        Vector3 endTarget = new Vector3(targetX, cameraTarget.y, cameraTarget.z);
+        const float panDuration = 0.8f;
+        float elapsed = 0f;
+
+        while (elapsed < panDuration)
+        {
+            elapsed += Time.unscaledDeltaTime;
+            float progress = Mathf.SmoothStep(0f, 1f, Mathf.Clamp01(elapsed / panDuration));
+            cameraTarget = Vector3.Lerp(startTarget, endTarget, progress);
+            gameCamera.transform.position = cameraTarget + cameraOffset;
+            gameCamera.transform.LookAt(cameraTarget);
+            yield return null;
+        }
+
+        cameraTarget = endTarget;
+        gameCamera.transform.position = cameraTarget + cameraOffset;
+        gameCamera.transform.LookAt(cameraTarget);
+        cameraPanRoutine = null;
+        isCameraPanning = false;
     }
 
     public bool TryGetTileCenter(Vector3 worldPoint, out Vector3 tileCenter)
@@ -139,11 +348,17 @@ public class GameManager : MonoBehaviour
 
     public bool TryGetTileCoordinates(Vector3 worldPoint, out Vector2Int tileCoordinates)
     {
+        return TryGetTileCoordinates(worldPoint, Vector3.zero, out tileCoordinates);
+    }
+
+    public bool TryGetTileCoordinates(Vector3 worldPoint, Vector3 worldOffset, out Vector2Int tileCoordinates)
+    {
         tileCoordinates = default;
         float worldWidth = floorWidth * tileSize;
         float worldDepth = floorDepth * tileSize;
-        float localX = worldPoint.x + worldWidth * 0.5f;
-        float localZ = worldPoint.z + worldDepth * 0.5f;
+        Vector3 localPoint = worldPoint - worldOffset;
+        float localX = localPoint.x + worldWidth * 0.5f;
+        float localZ = localPoint.z + worldDepth * 0.5f;
 
         if (localX < 0f || localZ < 0f || localX >= worldWidth || localZ >= worldDepth)
         {
@@ -162,10 +377,15 @@ public class GameManager : MonoBehaviour
 
     public Vector3 GetTileCenter(int tileX, int tileZ)
     {
+        return GetTileCenter(tileX, tileZ, Vector3.zero);
+    }
+
+    public Vector3 GetTileCenter(int tileX, int tileZ, Vector3 worldOffset)
+    {
         return new Vector3(
-            (tileX + 0.5f) * tileSize - floorWidth * tileSize * 0.5f,
+            (tileX + 0.5f) * tileSize - floorWidth * tileSize * 0.5f + worldOffset.x,
             0f,
-            (tileZ + 0.5f) * tileSize - floorDepth * tileSize * 0.5f);
+            (tileZ + 0.5f) * tileSize - floorDepth * tileSize * 0.5f + worldOffset.z);
     }
 
     private void CreateMaterials()
@@ -173,13 +393,43 @@ public class GameManager : MonoBehaviour
         Shader shader = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
         tileMaterialsA = CreateTileMaterials(shader, tileColorA);
         tileMaterialsB = CreateTileMaterials(shader, tileColorB);
+        dirtSideVariantMaterials = CreateVariantMaterials(shader, dirtSideTextureVariants);
         baseMaterial = CreateMaterial(shader, baseColor);
         tileMesh = CreateTileMesh();
     }
 
+    private static Material[] CreateVariantMaterials(Shader shader, Texture2D[] textures)
+    {
+        List<Material> materials = new List<Material>();
+        if (textures != null)
+        {
+            foreach (Texture2D texture in textures)
+            {
+                if (texture == null)
+                {
+                    continue;
+                }
+
+                Material material = CreateMaterial(shader, Color.white);
+                material.mainTexture = texture;
+                materials.Add(material);
+            }
+        }
+
+        return materials.ToArray();
+    }
+
     private Material[] CreateTileMaterials(Shader shader, Color color)
     {
-        Texture2D[] textures = { frontTexture, backTexture, leftTexture, rightTexture, topTexture, null };
+        Texture2D[] textures =
+        {
+            dirtSideTexture != null ? dirtSideTexture : backTexture,
+            dirtSideTexture != null ? dirtSideTexture : frontTexture,
+            dirtSideTexture != null ? dirtSideTexture : leftTexture,
+            dirtSideTexture != null ? dirtSideTexture : rightTexture,
+            grassTopTexture != null ? grassTopTexture : topTexture,
+            null
+        };
         Material[] materials = new Material[textures.Length];
         for (int face = 0; face < textures.Length; face++)
         {
@@ -219,6 +469,7 @@ public class GameManager : MonoBehaviour
                 CreateTile(x, z, width, depth);
             }
         }
+
     }
 
     private void CreateBase(float width, float depth)
@@ -228,7 +479,9 @@ public class GameManager : MonoBehaviour
         baseObject.transform.SetParent(floorRoot);
         baseObject.transform.position = new Vector3(0f, -tileThickness - 0.16f, 0f);
         baseObject.transform.localScale = new Vector3(width + 0.36f, 0.32f, depth + 0.36f);
-        baseObject.GetComponent<Renderer>().sharedMaterial = baseMaterial;
+        Renderer baseRenderer = baseObject.GetComponent<Renderer>();
+        baseRenderer.sharedMaterial = baseMaterial;
+        baseRenderer.enabled = false;
     }
 
     private void CreateTile(int x, int z, float width, float depth)
@@ -241,7 +494,18 @@ public class GameManager : MonoBehaviour
             (z + 0.5f) * tileSize - depth * 0.5f);
         tileObject.transform.localScale = new Vector3(tileSize - tileGap, tileThickness, tileSize - tileGap);
         tileObject.GetComponent<MeshFilter>().sharedMesh = tileMesh;
-        tileObject.GetComponent<MeshRenderer>().sharedMaterials = (x + z) % 2 == 0 ? tileMaterialsA : tileMaterialsB;
+        Material[] tileMaterials = (Material[])(((x + z) % 2 == 0 ? tileMaterialsA : tileMaterialsB).Clone());
+        Material dirtMaterial = PickRandomVariant(dirtSideVariantMaterials, tileMaterials[0]);
+        tileMaterials[0] = dirtMaterial;
+        tileMaterials[1] = dirtMaterial;
+        tileMaterials[2] = dirtMaterial;
+        tileMaterials[3] = dirtMaterial;
+        tileObject.GetComponent<MeshRenderer>().sharedMaterials = tileMaterials;
+    }
+
+    private static Material PickRandomVariant(Material[] variants, Material fallback)
+    {
+        return variants.Length == 0 ? fallback : variants[Random.Range(0, variants.Length)];
     }
 
     private static Mesh CreateTileMesh()
@@ -290,6 +554,11 @@ public class GameManager : MonoBehaviour
             return;
         }
 
+        if (gameCamera.GetComponent<PhysicsRaycaster>() == null)
+        {
+            gameCamera.gameObject.AddComponent<PhysicsRaycaster>();
+        }
+
         gameCamera.orthographic = true;
         gameCamera.orthographicSize = cameraOrthographicSize;
         cameraTarget = new Vector3(0f, -0.7f, 0f);
@@ -298,20 +567,142 @@ public class GameManager : MonoBehaviour
         gameCamera.transform.LookAt(cameraTarget);
         gameCamera.backgroundColor = new Color(0.055f, 0.07f, 0.08f);
         gameCamera.clearFlags = CameraClearFlags.SolidColor;
+        SetupSkyBackground();
+    }
+
+    private void SetupSkyBackground()
+    {
+        Texture2D skyTexture = Resources.Load<Texture2D>("sky3");
+        if (skyTexture == null)
+        {
+            Debug.LogWarning("Could not load Assets/Resources/sky3.jpg.");
+            return;
+        }
+
+        Sprite skySprite = Sprite.Create(
+            skyTexture,
+            new Rect(0f, 0f, skyTexture.width, skyTexture.height),
+            new Vector2(0.5f, 0.5f),
+            100f);
+        GameObject background = new GameObject("SkyBackground");
+        background.transform.SetParent(gameCamera.transform, false);
+        background.transform.localPosition = new Vector3(0f, 0f, 100f);
+
+        SpriteRenderer spriteRenderer = background.AddComponent<SpriteRenderer>();
+        spriteRenderer.sortingOrder = -10000;
+        SetSkyBackground(spriteRenderer, skySprite);
+
+        Texture2D nightTexture = Resources.Load<Texture2D>("night");
+        if (nightTexture == null)
+        {
+            Debug.LogWarning("Could not load Assets/Resources/night.jpg.");
+            return;
+        }
+
+        Sprite nightSprite = Sprite.Create(
+            nightTexture,
+            new Rect(0f, 0f, nightTexture.width, nightTexture.height),
+            new Vector2(0.5f, 0.5f),
+            100f);
+        GameObject nightBackground = new GameObject("NightBackground");
+        nightBackground.transform.SetParent(gameCamera.transform, false);
+        nightBackground.transform.localPosition = background.transform.localPosition;
+        SpriteRenderer nightRenderer = nightBackground.AddComponent<SpriteRenderer>();
+        nightRenderer.sortingOrder = -9999;
+        nightRenderer.color = new Color(1f, 1f, 1f, 0f);
+        SetSkyBackground(nightRenderer, nightSprite);
+
+        StartCoroutine(CycleSkyBackground(spriteRenderer, nightRenderer));
+    }
+
+    private IEnumerator CycleSkyBackground(SpriteRenderer dayRenderer, SpriteRenderer nightRenderer)
+    {
+        const float intervalDuration = 90f;
+        const float transitionDuration = 12f;
+        WaitForSeconds firstInterval = new WaitForSeconds(intervalDuration);
+        WaitForSeconds remainingInterval = new WaitForSeconds(intervalDuration - transitionDuration);
+        bool isNight = false;
+        yield return firstInterval;
+
+        while (dayRenderer != null && nightRenderer != null && gameCamera != null)
+        {
+            float startNightAmount = isNight ? 1f : 0f;
+            isNight = !isNight;
+            float targetNightAmount = isNight ? 1f : 0f;
+            float elapsed = 0f;
+
+            while (elapsed < transitionDuration)
+            {
+                if (dayRenderer == null || nightRenderer == null || gameCamera == null)
+                {
+                    yield break;
+                }
+
+                elapsed = Mathf.Min(elapsed + Time.deltaTime, transitionDuration);
+                float progress = Mathf.SmoothStep(0f, 1f, elapsed / transitionDuration);
+                float nightAmount = Mathf.Lerp(startNightAmount, targetNightAmount, progress);
+                nightRenderer.color = new Color(1f, 1f, 1f, nightAmount);
+                SetWorldLighting(nightAmount);
+                yield return null;
+            }
+
+            yield return remainingInterval;
+        }
+    }
+
+    private void SetWorldLighting(float nightAmount)
+    {
+        if (worldLight == null)
+        {
+            return;
+        }
+
+        Color dayLight = new Color(1f, 0.88f, 0.7f);
+        Color afternoonLight = new Color(1f, 0.7f, 0.48f);
+        Color nightLight = new Color(0.68f, 0.76f, 1f);
+        Color dayAmbient = new Color(0.24f, 0.27f, 0.3f);
+        Color afternoonAmbient = new Color(0.26f, 0.23f, 0.22f);
+        Color nightAmbient = new Color(0.20f, 0.23f, 0.31f);
+
+        if (nightAmount <= 0.5f)
+        {
+            float progress = nightAmount * 2f;
+            worldLight.color = Color.Lerp(dayLight, afternoonLight, progress);
+            worldLight.intensity = Mathf.Lerp(1.15f, 0.95f, progress);
+            RenderSettings.ambientLight = Color.Lerp(dayAmbient, afternoonAmbient, progress);
+        }
+        else
+        {
+            float progress = (nightAmount - 0.5f) * 2f;
+            worldLight.color = Color.Lerp(afternoonLight, nightLight, progress);
+            worldLight.intensity = Mathf.Lerp(0.95f, 0.7f, progress);
+            RenderSettings.ambientLight = Color.Lerp(afternoonAmbient, nightAmbient, progress);
+        }
+    }
+
+    private void SetSkyBackground(SpriteRenderer spriteRenderer, Sprite sprite)
+    {
+        spriteRenderer.sprite = sprite;
+        float viewHeight = gameCamera.orthographicSize * 2f;
+        float viewWidth = viewHeight * gameCamera.aspect;
+        Vector2 spriteSize = sprite.bounds.size;
+        float scale = Mathf.Max(viewWidth / spriteSize.x, viewHeight / spriteSize.y);
+        spriteRenderer.transform.localScale = Vector3.one * scale;
     }
 
     private void SetupLighting()
     {
+        RenderSettings.ambientMode = UnityEngine.Rendering.AmbientMode.Flat;
         RenderSettings.ambientLight = new Color(0.24f, 0.27f, 0.3f);
 
         GameObject lightObject = new GameObject("MiningSun");
         lightObject.transform.SetParent(transform);
         lightObject.transform.rotation = Quaternion.Euler(48f, -35f, 0f);
-        Light light = lightObject.AddComponent<Light>();
-        light.type = LightType.Directional;
-        light.intensity = 1.15f;
-        light.color = new Color(1f, 0.88f, 0.7f);
-        light.shadows = LightShadows.Soft;
+        worldLight = lightObject.AddComponent<Light>();
+        worldLight.type = LightType.Directional;
+        worldLight.intensity = 1.15f;
+        worldLight.color = new Color(1f, 0.88f, 0.7f);
+        worldLight.shadows = LightShadows.Soft;
     }
 }
 
@@ -536,6 +927,10 @@ public class SceneTransitionRunner : MonoBehaviour
     private IEnumerator LoadSceneRoutine(string sceneName)
     {
         isTransitioning = true;
+        if (sceneName == "GameScene")
+        {
+            GameAudio.PlayTransition();
+        }
         yield return AnimateWipe(true);
 
         AsyncOperation loadOperation = SceneManager.LoadSceneAsync(sceneName, LoadSceneMode.Single);

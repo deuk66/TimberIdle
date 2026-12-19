@@ -67,5 +67,5 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "expert question.slnx"
+    "dotnet.defaultSolution": "tree idle1013.slnx"
 }

@@ -7,28 +7,32 @@ public class TreeManager : MonoBehaviour
     [Header("Spawning")]
     [SerializeField] private float spawnInterval = 3f;
     [SerializeField] private int spawnRegionSize = 15;
+    [SerializeField] private int maxTreeCount = 20;
 
     [Header("Tree")]
-    [SerializeField] private float trunkHeight = 1.5f;
-    [SerializeField] private float trunkRadius = 0.18f;
-    [SerializeField] private float leavesHeight = 1.5f;
-    [SerializeField] private float leavesRadius = 0.75f;
-    [SerializeField] private Color trunkColor = new Color(0.35f, 0.19f, 0.09f);
-    [SerializeField] private Color leavesColor = new Color(0.16f, 0.48f, 0.2f);
+    [SerializeField] private GameObject oakTreePrefab;
+    [SerializeField] private float oakTreeScale = 0.4f;
+    [SerializeField] private Vector3 treeColliderPadding = new Vector3(0.12f, 0f, 0.12f);
+    [SerializeField] private bool showWoodCounter = true;
+
+    [Header("Debug Occupied Tiles")]
+    [SerializeField] private bool showOccupiedTileMarkers = true;
+    [SerializeField, Min(0.05f)] private float occupiedTileMarkerSize = 0.14f;
+    [SerializeField] private Color occupiedTileMarkerColor = new Color(1f, 0.42f, 0.08f, 1f);
 
     [Header("Wood Counter UI")]
-    [SerializeField] private UIElementSettings woodPanelLayout = new UIElementSettings { anchor = new Vector2(0f, 1f), position = new Vector2(28f, -28f), size = new Vector2(230f, 78f) };
-    [SerializeField] private UIElementSettings woodIconLayout = new UIElementSettings { anchor = new Vector2(0f, 1f), position = new Vector2(18f, -16f), size = new Vector2(46f, 22f) };
+    [SerializeField] private UIElementSettings woodPanelLayout = new UIElementSettings { anchor = new Vector2(0f, 1f), position = new Vector2(28f, -28f), size = new Vector2(270f, 92f) };
+    [SerializeField] private UIElementSettings woodIconLayout = new UIElementSettings { anchor = new Vector2(0f, 1f), position = new Vector2(12f, -12f), size = new Vector2(64f, 64f) };
     [SerializeField] private UIElementSettings woodGrainLayout = new UIElementSettings { anchor = new Vector2(0f, 1f), position = new Vector2(33f, -16f), size = new Vector2(4f, 18f) };
-    [SerializeField] private UIElementSettings woodCountLayout = new UIElementSettings { anchor = new Vector2(0f, 1f), position = new Vector2(78f, -13f), size = new Vector2(130f, 52f), content = "0", fontSize = 38 };
+    [SerializeField] private UIElementSettings woodCountLayout = new UIElementSettings { anchor = new Vector2(0f, 1f), position = new Vector2(88f, -13f), size = new Vector2(160f, 60f), content = "0", fontSize = 38 };
     [SerializeField] private string woodCountFormat = "{0}";
 
     [Header("Chopping")]
     [SerializeField] private float chopDuration = 1.5f;
     [SerializeField] private float chopDistance = 1.15f;
-    [SerializeField] private float playerHopHeight = 0.16f;
     [SerializeField] private float shakeDistance = 0.12f;
     [SerializeField] private float shakeFrequency = 18f;
+    [SerializeField, Min(0.05f)] private float leafSoundInterval = 0.35f;
 
     private sealed class TreeInstance
     {
@@ -36,45 +40,92 @@ public class TreeManager : MonoBehaviour
         public Vector2Int GridPosition;
         public Vector3 RestPosition;
         public Vector3 ShakeAxis;
+        public PlayerManger TargetPlayer;
+        public Vector3 LastTargetPlayerPosition;
+        public PlayerManger ChoppingPlayer;
+        public float ReservationIdleTime;
+        public float NextLeafSoundTime;
         public float ChopElapsed;
     }
-
     private readonly List<TreeInstance> trees = new List<TreeInstance>();
+    private readonly List<PlayerManger> players = new List<PlayerManger>();
+    private readonly Dictionary<Vector2Int, GameObject> occupiedTileMarkers = new Dictionary<Vector2Int, GameObject>();
+    private readonly HashSet<Vector2Int> occupiedTiles = new HashSet<Vector2Int>();
+    private readonly List<Vector2Int> staleOccupiedMarkers = new List<Vector2Int>();
     private GameManager gameManager;
-    private PlayerManger player;
     private PlayerHouseManager playerHouseManager;
     private StorageManager storageManager;
-    private Material trunkMaterial;
-    private Material leavesMaterial;
+    private Vector3 worldOffset;
+    private int worldNumber = 1;
+    private readonly Dictionary<Material, Material> oakMaterials = new Dictionary<Material, Material>();
+    private Material oakRuntimeMaterialTemplate;
     private float spawnTimer;
-    private TreeInstance activeTree;
-    private int woodCount;
+    private float woodDropMultiplier = 1f;
     private Text woodCountText;
+    private Material occupiedTileMarkerMaterial;
 
-    public int WoodCount => woodCount;
+    public int WoodCount => GameSaveData.Wood;
+    public int WorldNumber => worldNumber;
+
+    public void InitializeWorld(GameManager worldGameManager, PlayerHouseManager worldHouseManager, StorageManager worldStorageManager, Vector3 offset, GameObject treePrefab, bool displayWoodCounter, bool displayOccupiedTileMarkers = true)
+    {
+        gameManager = worldGameManager;
+        playerHouseManager = worldHouseManager;
+        storageManager = worldStorageManager;
+        worldOffset = offset;
+        worldNumber = worldHouseManager != null ? worldHouseManager.WorldNumber : 1;
+        if (treePrefab != null)
+        {
+            oakTreePrefab = treePrefab;
+        }
+        showWoodCounter = displayWoodCounter;
+        showOccupiedTileMarkers = displayOccupiedTileMarkers;
+    }
 
     private void Start()
     {
-        gameManager = FindAnyObjectByType<GameManager>();
-        player = FindAnyObjectByType<PlayerManger>();
-        playerHouseManager = FindAnyObjectByType<PlayerHouseManager>();
-        storageManager = FindAnyObjectByType<StorageManager>();
+        gameManager = gameManager != null ? gameManager : GameObject.Find("GameManager")?.GetComponent<GameManager>();
+        playerHouseManager = playerHouseManager != null ? playerHouseManager : GameObject.Find("PlayerHouse")?.GetComponent<PlayerHouseManager>();
+        storageManager = storageManager != null ? storageManager : GameObject.Find("Storage")?.GetComponent<StorageManager>();
         Shader shader = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
-        trunkMaterial = CreateMaterial(shader, trunkColor);
-        leavesMaterial = CreateMaterial(shader, leavesColor);
+        oakRuntimeMaterialTemplate = new Material(shader);
         spawnTimer = Mathf.Max(0.1f, spawnInterval);
-        woodCount = GameSaveData.Wood;
-        CreateWoodCounterUI();
-        UpdateWoodCounter();
+        if (showWoodCounter)
+        {
+            CreateWoodCounterUI();
+            UpdateWoodCounter();
+        }
+        if (showOccupiedTileMarkers)
+        {
+            CreateOccupiedTileMarkerMaterial();
+        }
     }
 
     private void Update()
     {
-        if (gameManager == null || player == null)
+        if (GameSaveData.IsInitialTutorialPending)
+        {
+            return;
+        }
+
+        UpdateWoodCounter();
+        if (gameManager == null)
         {
             gameManager = FindAnyObjectByType<GameManager>();
-            player = FindAnyObjectByType<PlayerManger>();
+        }
+
+        if (gameManager == null)
+        {
             return;
+        }
+
+        if (showOccupiedTileMarkers)
+        {
+            RefreshOccupiedTileMarkers();
+        }
+        else if (occupiedTileMarkers.Count > 0)
+        {
+            ClearOccupiedTileMarkers();
         }
 
         spawnTimer -= Time.deltaTime;
@@ -84,18 +135,237 @@ public class TreeManager : MonoBehaviour
             spawnTimer = Mathf.Max(0.1f, spawnInterval);
         }
 
-        if (activeTree != null)
+        UpdateChoppingAnimations();
+        AssignNearbyTreesToPlayers();
+    }
+
+    private void CreateOccupiedTileMarkerMaterial()
+    {
+        if (occupiedTileMarkerMaterial != null)
         {
-            UpdateChoppingAnimation();
+            return;
         }
-        else
+
+        Shader shader = Shader.Find("Universal Render Pipeline/Lit") ?? Shader.Find("Standard");
+        occupiedTileMarkerMaterial = new Material(shader)
         {
-            TryStartChoppingNearbyTree();
+            color = occupiedTileMarkerColor
+        };
+    }
+
+    private void RefreshOccupiedTileMarkers()
+    {
+        CreateOccupiedTileMarkerMaterial();
+        occupiedTiles.Clear();
+
+        foreach (TreeInstance tree in trees)
+        {
+            if (tree.Root != null)
+            {
+                occupiedTiles.Add(tree.GridPosition);
+            }
         }
+
+        if (playerHouseManager != null)
+        {
+            occupiedTiles.Add(playerHouseManager.HouseTile);
+        }
+        if (storageManager != null)
+        {
+            occupiedTiles.Add(storageManager.StorageTile);
+        }
+
+        foreach (PlayerManger player in players)
+        {
+            if (player == null)
+            {
+                continue;
+            }
+
+            for (int tileX = 0; tileX < gameManager.FloorWidth; tileX++)
+            {
+                for (int tileZ = 0; tileZ < gameManager.FloorDepth; tileZ++)
+                {
+                    Vector2Int tile = new Vector2Int(tileX, tileZ);
+                    if (player.IsTileReserved(tile))
+                    {
+                        occupiedTiles.Add(tile);
+                    }
+                }
+            }
+        }
+
+        foreach (Vector2Int tile in occupiedTiles)
+        {
+            if (occupiedTileMarkers.ContainsKey(tile))
+            {
+                continue;
+            }
+
+            GameObject marker = GameObject.CreatePrimitive(PrimitiveType.Cube);
+            marker.name = $"OccupiedTile_{tile.x}_{tile.y}";
+            Collider markerCollider = marker.GetComponent<Collider>();
+            if (markerCollider != null)
+            {
+                markerCollider.enabled = false;
+            }
+
+            marker.transform.SetParent(transform, true);
+            marker.transform.position = gameManager.GetTileCenter(tile.x, tile.y, worldOffset) + Vector3.up * (occupiedTileMarkerSize * 0.5f + 0.01f);
+            marker.transform.localScale = Vector3.one * occupiedTileMarkerSize;
+            marker.GetComponent<Renderer>().sharedMaterial = occupiedTileMarkerMaterial;
+            occupiedTileMarkers.Add(tile, marker);
+        }
+
+        staleOccupiedMarkers.Clear();
+        foreach (KeyValuePair<Vector2Int, GameObject> marker in occupiedTileMarkers)
+        {
+            if (!occupiedTiles.Contains(marker.Key))
+            {
+                staleOccupiedMarkers.Add(marker.Key);
+            }
+        }
+
+        foreach (Vector2Int staleTile in staleOccupiedMarkers)
+        {
+            Destroy(occupiedTileMarkers[staleTile]);
+            occupiedTileMarkers.Remove(staleTile);
+        }
+    }
+
+    private void ClearOccupiedTileMarkers()
+    {
+        foreach (GameObject marker in occupiedTileMarkers.Values)
+        {
+            if (marker != null)
+            {
+                Destroy(marker);
+            }
+        }
+
+        occupiedTileMarkers.Clear();
+    }
+
+    private void OnDestroy()
+    {
+        if (occupiedTileMarkerMaterial != null)
+        {
+            Destroy(occupiedTileMarkerMaterial);
+        }
+    }
+
+    public void RegisterPlayer(PlayerManger player)
+    {
+        if (player == null)
+        {
+            return;
+        }
+
+        if (player.WorldTreeManager != this || player.WorldNumber != worldNumber)
+        {
+            Debug.LogWarning($"玩家 {player.name} 的世界 {player.WorldNumber} 與 TreeManager 世界 {worldNumber} 不符，拒絕註冊。", this);
+            return;
+        }
+
+        if (!players.Contains(player))
+        {
+            players.Add(player);
+        }
+    }
+
+    private void NotifyPlayersTreesChanged()
+    {
+        foreach (PlayerManger player in players)
+        {
+            if (player != null)
+            {
+                player.ResetUnreachableTreeTargets();
+            }
+        }
+    }
+
+    public void UnregisterPlayer(PlayerManger player)
+    {
+        players.Remove(player);
+        ReleaseTreeReservation(player);
+    }
+
+    public bool TryReserveTree(Vector2Int tileCoordinates, PlayerManger player)
+    {
+        if (player == null || player.WorldTreeManager != this || player.WorldNumber != worldNumber)
+        {
+            return false;
+        }
+
+        TreeInstance requestedTree = null;
+        foreach (TreeInstance tree in trees)
+        {
+            if (tree.Root == null || tree.GridPosition != tileCoordinates)
+            {
+                continue;
+            }
+
+            if (tree.TargetPlayer != null && tree.TargetPlayer != player)
+            {
+                return false;
+            }
+
+            requestedTree = tree;
+            break;
+        }
+
+        if (requestedTree == null)
+        {
+            return false;
+        }
+
+        foreach (TreeInstance tree in trees)
+        {
+            if (tree != requestedTree && tree.TargetPlayer == player && tree.ChoppingPlayer != player)
+            {
+                tree.TargetPlayer = null;
+                tree.ReservationIdleTime = 0f;
+            }
+        }
+
+        requestedTree.TargetPlayer = player;
+        requestedTree.LastTargetPlayerPosition = player.transform.position;
+        requestedTree.ReservationIdleTime = 0f;
+        return true;
+    }
+
+    public void ReleaseTreeReservation(PlayerManger player)
+    {
+        foreach (TreeInstance tree in trees)
+        {
+            if (tree.TargetPlayer == player && tree.ChoppingPlayer != player)
+            {
+                tree.TargetPlayer = null;
+                tree.ReservationIdleTime = 0f;
+            }
+        }
+    }
+
+    public bool IsTileReservedByOtherPlayer(Vector2Int tileCoordinates, PlayerManger requestingPlayer)
+    {
+        foreach (PlayerManger player in players)
+        {
+            if (player != null && player.WorldTreeManager == this && player != requestingPlayer && player.IsTileReserved(tileCoordinates))
+            {
+                return true;
+            }
+        }
+
+        return false;
     }
 
     private void SpawnTreeOnRandomTile()
     {
+        if (trees.Count >= maxTreeCount)
+        {
+            return;
+        }
+
         List<Vector2Int> availableTiles = new List<Vector2Int>();
         int regionWidth = Mathf.Min(spawnRegionSize, gameManager.FloorWidth);
         int regionDepth = Mathf.Min(spawnRegionSize, gameManager.FloorDepth);
@@ -119,14 +389,23 @@ public class TreeManager : MonoBehaviour
         }
 
         Vector2Int gridPosition = availableTiles[Random.Range(0, availableTiles.Count)];
-        Vector3 spawnPosition = gameManager.GetTileCenter(gridPosition.x, gridPosition.y);
+        Vector3 spawnPosition = gameManager.GetTileCenter(gridPosition.x, gridPosition.y, worldOffset);
+        if (oakTreePrefab == null)
+        {
+            Debug.LogError("Oak Tree Prefab is not assigned on TreeManager.", this);
+            return;
+        }
+
         GameObject treeRoot = new GameObject("Tree");
         treeRoot.transform.position = spawnPosition;
-        BoxCollider treeCollider = treeRoot.AddComponent<BoxCollider>();
-        treeCollider.center = new Vector3(0f, (trunkHeight * 0.75f + leavesHeight) * 0.5f, 0f);
-        treeCollider.size = new Vector3(leavesRadius * 2f, trunkHeight * 0.75f + leavesHeight, leavesRadius * 2f);
-        CreateTrunk(treeRoot.transform);
-        CreateLeaves(treeRoot.transform);
+        GameObject treeVisual = Instantiate(oakTreePrefab, treeRoot.transform, false);
+        treeVisual.name = "OakTreeVisual";
+        treeVisual.transform.localPosition = Vector3.zero;
+        float randomYRotation = Random.Range(-90f, 90f);
+        treeVisual.transform.localRotation = Quaternion.Euler(0f, randomYRotation, 0f);
+        treeVisual.transform.localScale *= oakTreeScale;
+        ApplyOakMaterials(treeVisual);
+        AddColliderFromRenderers(treeRoot, treeVisual);
         trees.Add(new TreeInstance
         {
             Root = treeRoot.transform,
@@ -134,26 +413,88 @@ public class TreeManager : MonoBehaviour
             RestPosition = spawnPosition,
             ShakeAxis = GetScreenHorizontalAxis()
         });
+        NotifyPlayersTreesChanged();
+    }
+
+    private void ApplyOakMaterials(GameObject treeVisual)
+    {
+        Renderer[] renderers = treeVisual.GetComponentsInChildren<Renderer>(true);
+        foreach (Renderer treeRenderer in renderers)
+        {
+            Material[] sourceMaterials = treeRenderer.sharedMaterials;
+            Material[] runtimeMaterials = new Material[sourceMaterials.Length];
+            for (int index = 0; index < sourceMaterials.Length; index++)
+            {
+                Material source = sourceMaterials[index];
+                if (source == null)
+                {
+                    runtimeMaterials[index] = oakRuntimeMaterialTemplate;
+                    continue;
+                }
+
+                if (!oakMaterials.TryGetValue(source, out Material runtimeMaterial))
+                {
+                    runtimeMaterial = new Material(oakRuntimeMaterialTemplate)
+                    {
+                        name = source.name + " (URP)"
+                    };
+                    if (source.HasProperty("_BaseMap"))
+                    {
+                        runtimeMaterial.mainTexture = source.GetTexture("_BaseMap");
+                    }
+                    else if (source.HasProperty("_MainTex"))
+                    {
+                        runtimeMaterial.mainTexture = source.GetTexture("_MainTex");
+                    }
+
+                    runtimeMaterial.color = source.HasProperty("_BaseColor")
+                        ? source.GetColor("_BaseColor")
+                        : source.color;
+                    oakMaterials.Add(source, runtimeMaterial);
+                }
+
+                runtimeMaterials[index] = runtimeMaterial;
+            }
+
+            treeRenderer.sharedMaterials = runtimeMaterials;
+        }
+    }
+
+    private void AddColliderFromRenderers(GameObject treeRoot, GameObject treeVisual)
+    {
+        Renderer[] renderers = treeVisual.GetComponentsInChildren<Renderer>(true);
+        if (renderers.Length == 0)
+        {
+            return;
+        }
+
+        Bounds bounds = renderers[0].bounds;
+        for (int index = 1; index < renderers.Length; index++)
+        {
+            bounds.Encapsulate(renderers[index].bounds);
+        }
+
+        float verticalOffset = treeRoot.transform.position.y - bounds.min.y;
+        treeVisual.transform.position += Vector3.up * verticalOffset;
+        bounds.center += Vector3.up * verticalOffset;
+
+        BoxCollider treeCollider = treeRoot.AddComponent<BoxCollider>();
+        treeCollider.center = treeRoot.transform.InverseTransformPoint(bounds.center);
+        treeCollider.size = bounds.size + treeColliderPadding;
     }
 
     private bool IsTileOccupied(Vector2Int tileCoordinates)
     {
-        if (player.IsTileReserved(tileCoordinates))
+        foreach (PlayerManger player in players)
         {
-            return true;
+            if (player != null && player.IsTileReserved(tileCoordinates))
+            {
+                return true;
+            }
         }
 
         if ((playerHouseManager != null && playerHouseManager.IsHouseTile(tileCoordinates)) ||
             (storageManager != null && storageManager.IsStorageTile(tileCoordinates)))
-        {
-            return true;
-        }
-
-        Vector3 tileCenter = gameManager.GetTileCenter(tileCoordinates.x, tileCoordinates.y);
-        float occupancyRadius = gameManager.TileSize * 0.45f;
-        Vector3 playerPosition = player.transform.position;
-        playerPosition.y = 0f;
-        if ((playerPosition - tileCenter).sqrMagnitude < occupancyRadius * occupancyRadius)
         {
             return true;
         }
@@ -203,12 +544,18 @@ public class TreeManager : MonoBehaviour
         return false;
     }
 
-    public void GetTreeTiles(List<Vector2Int> tileCoordinates)
+    public void GetTreeTiles(List<Vector2Int> tileCoordinates, PlayerManger requestingPlayer)
     {
         tileCoordinates.Clear();
+        if (requestingPlayer == null || requestingPlayer.WorldTreeManager != this || requestingPlayer.WorldNumber != worldNumber)
+        {
+            return;
+        }
+
         foreach (TreeInstance tree in trees)
         {
-            if (tree.Root != null)
+            if (tree.Root != null && tree.ChoppingPlayer == null &&
+                (tree.TargetPlayer == null || tree.TargetPlayer == requestingPlayer))
             {
                 tileCoordinates.Add(tree.GridPosition);
             }
@@ -217,13 +564,13 @@ public class TreeManager : MonoBehaviour
 
     public bool TrySpendWood(int amount)
     {
+        int woodCount = GameSaveData.Wood;
         if (amount <= 0 || woodCount < amount)
         {
             return false;
         }
 
-        woodCount -= amount;
-        GameSaveData.SaveWood(woodCount);
+        GameSaveData.SaveWood(woodCount - amount);
         UpdateWoodCounter();
         return true;
     }
@@ -235,78 +582,165 @@ public class TreeManager : MonoBehaviour
             return;
         }
 
-        woodCount += amount;
-        GameSaveData.SaveWood(woodCount);
+        GameSaveData.SaveWood(GameSaveData.Wood + amount);
         UpdateWoodCounter();
     }
 
-    private void CreateTrunk(Transform treeRoot)
+    public void MultiplyTreeGrowthSpeed(float multiplier)
     {
-        GameObject trunk = GameObject.CreatePrimitive(PrimitiveType.Cylinder);
-        trunk.name = "Trunk";
-        trunk.transform.SetParent(treeRoot, false);
-        trunk.transform.localPosition = new Vector3(0f, trunkHeight * 0.5f, 0f);
-        trunk.transform.localScale = new Vector3(trunkRadius * 2f, trunkHeight * 0.5f, trunkRadius * 2f);
-        trunk.GetComponent<Renderer>().sharedMaterial = trunkMaterial;
-        Destroy(trunk.GetComponent<Collider>());
-    }
-
-    private void CreateLeaves(Transform treeRoot)
-    {
-        GameObject leaves = new GameObject("ConeLeaves");
-        leaves.transform.SetParent(treeRoot, false);
-        leaves.transform.localPosition = new Vector3(0f, trunkHeight * 0.75f, 0f);
-        leaves.AddComponent<MeshFilter>().sharedMesh = CreateConeMesh(leavesRadius, leavesHeight, 24);
-        leaves.AddComponent<MeshRenderer>().sharedMaterial = leavesMaterial;
-    }
-
-    private void TryStartChoppingNearbyTree()
-    {
-        if (!player.CanStartChopping || player.IsReturningToStorage)
+        if (multiplier > 0f)
         {
-            return;
+            spawnInterval = Mathf.Max(0.1f, spawnInterval / multiplier);
         }
+    }
 
-        float nearestDistance = chopDistance * chopDistance;
-        TreeInstance nearestTree = null;
-        foreach (TreeInstance tree in trees)
+    public void IncreaseMaxTreeCount(int amount)
+    {
+        maxTreeCount = Mathf.Max(0, maxTreeCount + amount);
+    }
+
+    public void MultiplyWoodDropAmount(float multiplier)
+    {
+        if (multiplier > 0f)
         {
-            if (tree.Root == null)
+            woodDropMultiplier *= multiplier;
+        }
+    }
+
+    private void AssignNearbyTreesToPlayers()
+    {
+        ReleaseStalledReservations();
+        foreach (PlayerManger player in players)
+        {
+            if (player == null || player.WorldTreeManager != this || player.WorldNumber != worldNumber ||
+                !player.CanStartChopping || player.IsReturningToStorage)
             {
                 continue;
             }
 
-            Vector3 offset = player.transform.position - tree.RestPosition;
-            offset.y = 0f;
-            float distance = offset.sqrMagnitude;
-            if (distance <= nearestDistance)
+            float nearestDistance = chopDistance * chopDistance;
+            TreeInstance nearestTree = null;
+            foreach (TreeInstance tree in trees)
             {
-                nearestDistance = distance;
-                nearestTree = tree;
-            }
-        }
+                if (tree.Root == null || tree.ChoppingPlayer != null || tree.TargetPlayer != player)
+                {
+                    continue;
+                }
 
-        if (nearestTree != null && player.TryStartChopping(chopDuration, playerHopHeight))
-        {
-            activeTree = nearestTree;
-            activeTree.ChopElapsed = 0f;
+                Vector3 offset = player.transform.position - tree.RestPosition;
+                offset.y = 0f;
+                float distance = offset.sqrMagnitude;
+                if (distance <= nearestDistance)
+                {
+                    nearestDistance = distance;
+                    nearestTree = tree;
+                }
+            }
+
+            if (nearestTree != null && player.TryStartChopping(chopDuration, nearestTree.RestPosition))
+            {
+                nearestTree.TargetPlayer = player;
+                nearestTree.ChoppingPlayer = player;
+                nearestTree.LastTargetPlayerPosition = player.transform.position;
+                nearestTree.ReservationIdleTime = 0f;
+                nearestTree.NextLeafSoundTime = 0f;
+                nearestTree.ChopElapsed = 0f;
+                player.SetActivity($"砍伐樹木 ({nearestTree.GridPosition.x}, {nearestTree.GridPosition.y})");
+            }
         }
     }
 
-    private void UpdateChoppingAnimation()
+    private void ReleaseStalledReservations()
     {
-        activeTree.ChopElapsed += Time.deltaTime;
-        float sway = Mathf.Sin(activeTree.ChopElapsed * shakeFrequency) * shakeDistance;
-        activeTree.Root.position = activeTree.RestPosition + activeTree.ShakeAxis * sway;
-
-        if (activeTree.ChopElapsed >= chopDuration)
+        float chopDistanceSquared = chopDistance * chopDistance;
+        foreach (TreeInstance tree in trees)
         {
-            Transform choppedTree = activeTree.Root;
-            choppedTree.position = activeTree.RestPosition;
-            trees.Remove(activeTree);
-            activeTree = null;
-            Destroy(choppedTree.gameObject);
-            player.AddCarriedWood(Random.Range(2, 4));
+            PlayerManger targetPlayer = tree.TargetPlayer;
+            if (targetPlayer == null || tree.ChoppingPlayer != null)
+            {
+                tree.ReservationIdleTime = 0f;
+                continue;
+            }
+
+            if (!targetPlayer.HasReservedTree)
+            {
+                tree.TargetPlayer = null;
+                tree.ReservationIdleTime = 0f;
+                continue;
+            }
+
+            Vector3 offset = targetPlayer.transform.position - tree.RestPosition;
+            offset.y = 0f;
+            Vector3 targetPlayerPosition = targetPlayer.transform.position;
+            if ((targetPlayerPosition - tree.LastTargetPlayerPosition).sqrMagnitude > 0.0025f)
+            {
+                tree.LastTargetPlayerPosition = targetPlayerPosition;
+                tree.ReservationIdleTime = 0f;
+                continue;
+            }
+
+            if (targetPlayer.IsReturningToStorage || offset.sqrMagnitude <= chopDistanceSquared)
+            {
+                tree.ReservationIdleTime = 0f;
+                continue;
+            }
+
+            tree.ReservationIdleTime += Time.deltaTime;
+            if (tree.ReservationIdleTime < 1.5f)
+            {
+                continue;
+            }
+
+            tree.TargetPlayer = null;
+            tree.ReservationIdleTime = 0f;
+            targetPlayer.CancelTreeTarget();
+            targetPlayer.ResetUnreachableTreeTargets();
+        }
+    }
+
+    private void UpdateChoppingAnimations()
+    {
+        for (int index = trees.Count - 1; index >= 0; index--)
+        {
+            TreeInstance tree = trees[index];
+            if (tree.ChoppingPlayer == null)
+            {
+                continue;
+            }
+
+            tree.ChopElapsed += Time.deltaTime;
+            float sway = Mathf.Sin(tree.ChopElapsed * shakeFrequency) * shakeDistance;
+            tree.Root.position = tree.RestPosition + tree.ShakeAxis * sway;
+            if (Time.time >= tree.NextLeafSoundTime)
+            {
+                GameAudio.PlayLeaf();
+                tree.NextLeafSoundTime = Time.time + leafSoundInterval;
+            }
+
+            if (tree.ChopElapsed >= chopDuration)
+            {
+                Transform choppedTree = tree.Root;
+                PlayerManger choppingPlayer = tree.ChoppingPlayer;
+                choppedTree.position = tree.RestPosition;
+                trees.RemoveAt(index);
+                NotifyPlayersTreesChanged();
+                GameAudio.PlayTreeChopped();
+                Destroy(choppedTree.gameObject);
+                if (choppingPlayer != null)
+                {
+                    int woodDrop = Mathf.CeilToInt(Random.Range(2, 4) * woodDropMultiplier);
+                    choppingPlayer.AddCarriedWood(woodDrop);
+                    choppingPlayer.ClearReservedTree();
+                }
+            }
+        }
+    }
+
+    public void MultiplyChopSpeed(float multiplier)
+    {
+        if (multiplier > 0f)
+        {
+            chopDuration = Mathf.Max(0.1f, chopDuration / multiplier);
         }
     }
 
@@ -330,20 +764,38 @@ public class TreeManager : MonoBehaviour
         panelImage.color = new Color(0.035f, 0.055f, 0.045f, 0.94f);
         panelImage.raycastTarget = false;
 
-        Image logIcon = CreateBlock(panel.transform, "WoodIcon", woodIconLayout, new Color(0.48f, 0.27f, 0.12f));
-        logIcon.rectTransform.localRotation = Quaternion.Euler(0f, 0f, -35f);
-        Image woodGrain = CreateBlock(panel.transform, "WoodGrain", woodGrainLayout, new Color(0.76f, 0.52f, 0.25f));
-        woodGrain.rectTransform.localRotation = Quaternion.Euler(0f, 0f, -35f);
+        Texture2D woodIconTexture = Resources.Load<Texture2D>("wood icon");
+        if (woodIconTexture != null)
+        {
+            Image logIcon = CreateBlock(panel.transform, "WoodIcon", woodIconLayout, Color.white);
+            logIcon.sprite = Sprite.Create(
+                woodIconTexture,
+                new Rect(0f, 0f, woodIconTexture.width, woodIconTexture.height),
+                new Vector2(0.5f, 0.5f));
+            logIcon.preserveAspect = true;
+            logIcon.raycastTarget = false;
+        }
+        else
+        {
+            Image logIcon = CreateBlock(panel.transform, "WoodIcon", woodIconLayout, new Color(0.48f, 0.27f, 0.12f));
+            logIcon.rectTransform.localRotation = Quaternion.Euler(0f, 0f, -35f);
+            Image woodGrain = CreateBlock(panel.transform, "WoodGrain", woodGrainLayout, new Color(0.76f, 0.52f, 0.25f));
+            woodGrain.rectTransform.localRotation = Quaternion.Euler(0f, 0f, -35f);
+        }
 
         Font font = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         woodCountText = CreateText(panel.transform, font, "WoodCount", woodCountLayout, new Color(0.98f, 0.91f, 0.72f), FontStyle.Bold);
+        if (GamePanelStyle.Apply(panelImage, rectangular: true))
+        {
+            GamePanelStyle.ApplyTextContrast(panel.transform);
+        }
     }
 
     private void UpdateWoodCounter()
     {
         if (woodCountText != null)
         {
-            woodCountText.text = string.Format(woodCountFormat, woodCount);
+            woodCountText.text = string.Format(woodCountFormat, GameSaveData.Wood);
         }
     }
 
@@ -396,50 +848,4 @@ public class TreeManager : MonoBehaviour
         return axis.sqrMagnitude > 0f ? axis : Vector3.right;
     }
 
-    private static Material CreateMaterial(Shader shader, Color color)
-    {
-        Material material = new Material(shader)
-        {
-            color = color
-        };
-        material.SetFloat("_Smoothness", 0.15f);
-        return material;
-    }
-
-    private static Mesh CreateConeMesh(float radius, float height, int segments)
-    {
-        Vector3[] vertices = new Vector3[segments + 2];
-        int[] triangles = new int[segments * 6];
-        vertices[0] = new Vector3(0f, height, 0f);
-        vertices[1] = Vector3.zero;
-
-        for (int i = 0; i < segments; i++)
-        {
-            float angle = i * Mathf.PI * 2f / segments;
-            vertices[i + 2] = new Vector3(Mathf.Cos(angle) * radius, 0f, Mathf.Sin(angle) * radius);
-        }
-
-        int triangleIndex = 0;
-        for (int i = 0; i < segments; i++)
-        {
-            int current = i + 2;
-            int next = (i + 1) % segments + 2;
-            triangles[triangleIndex++] = 0;
-            triangles[triangleIndex++] = next;
-            triangles[triangleIndex++] = current;
-            triangles[triangleIndex++] = 1;
-            triangles[triangleIndex++] = current;
-            triangles[triangleIndex++] = next;
-        }
-
-        Mesh mesh = new Mesh
-        {
-            name = "TreeCone"
-        };
-        mesh.vertices = vertices;
-        mesh.triangles = triangles;
-        mesh.RecalculateNormals();
-        mesh.RecalculateBounds();
-        return mesh;
-    }
 }
