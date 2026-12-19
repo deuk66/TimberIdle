@@ -175,3 +175,17 @@ git diff -- Assets/PlayerManger.cs Assets/GameManager2.cs Assets/PlayerUpgrades.
 - 已修正為 URP Lit；Wood 為棕色，Metal 為銀灰金屬。
 - Runtime 已讀到實際材質：Wood `RGBA(0.380, 0.160, 0.055, 1)`、Metal `RGBA(0.580, 0.580, 0.600, 1)`。
 - 下一步：確認點擊斧頭時的 warning 內容；若仍有 Unity Missing Prefab／legacy asset warning，再提供完整 Console 訊息。
+
+## 最新權威快照（2026-12-19）
+
+- 當前分支：`LLM_version`。
+- Local HEAD：`9a55e50`；`origin/LLM_version`：`56c414f`；本地領先 5 個提交。
+- 最新程式提交：`9a55e50` `fix: axe colors`。
+- 已完成：Axing 作為視覺子物件接入；移除 KayKit PlayableGraph；`status=0/1/2` 驅動 Animator；Root Motion 關閉。
+- 已完成：移除缺失巢狀 Axe GUID，改用 `Axe.FBX`；自動掛到 RightHand；移除 Missing Prefab 節點。
+- 已完成：Wood/Metal 材質修正為 URP Lit；Runtime 已確認棕色 Wood 與銀灰 Metal。
+- 已驗證：C# 編譯成功；第一世界玩家冷啟動已有可見斧頭且無 Missing Prefab；角色移動與無漂移正常。
+- 尚待確認：解鎖世界與額外玩家複製後的斧頭；砍樹姿勢與斧頭位移；點擊斧頭時警告的完整訊息。
+- 場景：`menu.unity` 與 `GameScene.unity` 目前均無 diff；兩場景未隨本輪工作保存。
+- 不提交：`Logs/`、UserSettings、ProjectSettings 中的 Unity 執行產物或既有設定修改。
+- 下一步：先取得點擊斧頭的完整 Warning；再確認多世界／額外玩家複製；最後跑編譯與 Play Mode 最終驗證。

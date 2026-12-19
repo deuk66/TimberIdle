@@ -10,7 +10,7 @@
 3. 只讀追查 model Prefab 的巢狀 Axe source GUID `58ff9614239dedc40bfb5eecc596d16f` 是否能在專案中解析；比較兩份 Prefab、Controller 的 GUID、Avatar、Animator 和 local transform。來源未證實前不把任一份 Prefab 複製覆蓋另一份。
 
 **Phase 2：最小替換實作**
-4. 在 `PlayerManger` 保留目前邏輯根物件，加入一個序列化的視覺 Prefab 引用；只在沒有 Axing 視覺子物件時建立一次，並以明確 local position/rotation/scale 校正骨架，不再自動生成 KayKit 模型。
+4. 在 `PlayerManger` 保留目前邏邏輯根物件，加入一個序列化的視覺 Prefab 引用；只在沒有 Axing 視覺子物件時建立一次，並以明確 local position/rotation/scale 校正骨架，不再自動生成 KayKit 模型。
 5. 停用 `PlayerManger.SetupCharacterAnimation()` 對 Animator Avatar 的 KayKit 強制覆寫與 KayKit PlayableGraph；改以 Prefab 自帶 Avatar/Controller 作為唯一動畫來源。確認 `status` 語意後，由 Idle/移動/砍樹狀態設定 Animator 參數；砍樹完成時允許立即轉移至 Run，並保留 clip/控制器需要的正常回 Idle 行為。
 6. 不替換或重構 `PlayerManger` 的移動、格位判定、旋轉、背包和砍樹邏輯；確認 Animator Root Motion 維持關閉，避免動畫驅動邏輯根 Transform。
 7. 驗證 `GameManager2.CreateWorldSystems()` 和 `PlayerUpgrades.AddPlayer()` 複製整個玩家時，模型不重複生成；若 Prefab 欄位複製正常，這兩處不改。只有測試證明缺失時才做窄幅補接。
@@ -84,3 +84,12 @@
 - `[completed]` Unity 編譯與冷啟動 Runtime 驗證成功；第一世界玩家可見斧頭且無 Missing 節點。
 - `[pending]` 解鎖世界與額外玩家複製後的斧頭可見性。
 - `[pending]` 砍樹動畫、斧頭位移與最終視覺調整。
+
+**Latest handoff snapshot**
+
+- Branch/HEAD: `LLM_version` / `9a55e50`；remote `56c414f`；ahead 5。
+- Completed: Axing model integration, Animator status control, Root Motion off, missing Axe prefab replacement, URP Wood/Metal colors.
+- Verified: compile success, GameScene cold start, visible axe on first player, no missing axe in that player, normal movement and no abnormal drift.
+- Pending: world/player cloning axe visibility, chopping pose/axe placement, exact warning seen when clicking the runtime axe.
+- Protected: no scene save/diff; do not commit Logs, UserSettings, or unrelated ProjectSettings changes.
+- Next window should start by rechecking Git status and the Unity Console warning, then test clone worlds/extra players and update both planning files after each verified step.
