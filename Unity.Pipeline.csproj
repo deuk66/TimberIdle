@@ -46,7 +46,7 @@
     <CodeAnalysisRuleSet>C:\deuk66\unity\tree idle final1\tree idle1013\Library\ImmutablePackage.ruleset</CodeAnalysisRuleSet>
   </PropertyGroup>
   <ItemGroup>
-    <Analyzer Include="C:\Users\benny\.vscode\extensions\visualstudiotoolsforunity.vstuc-1.3.2\Analyzers\Microsoft.Unity.Analyzers.dll" />
+    <Analyzer Include="C:\Users\benny\.vscode\extensions\visualstudiotoolsforunity.vstuc-1.3.3\Analyzers\Microsoft.Unity.Analyzers.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.SourceGenerators.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
@@ -71,8 +71,8 @@
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Compilation\InterpolationToFormatRewriter.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\PlayerSupport\RuntimePipelineBuildInfo.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Common\CommandLineBinder.cs" />
-    <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Common\FilePermissions.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\PlayerSupport\PipelineBuildSymbols.cs" />
+    <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Common\FilePermissions.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\PipelineService\PipelineProtocolTransport\PipelineProtocolTransport.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Common\MaxLengthStream.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Compilation\RoslynCompilationService.cs" />
@@ -85,8 +85,8 @@
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Common\LenientAnalyticDataConverter.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\PipelineService\PipelineProtocolTransport\PipelineProtocol.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Common\PipelineLogFile.cs" />
-    <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\CommandExecution\CommandRegistry\CommandIndex.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Commands\CaptureRuntimeElementCommand.cs" />
+    <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\CommandExecution\CommandRegistry\CommandIndex.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\PlayerSupport\RuntimePipelineDriver.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Common\RotatingFileBackup.cs" />
     <Compile Include="Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Telemetry\EvalAnalyticsDetails.cs" />

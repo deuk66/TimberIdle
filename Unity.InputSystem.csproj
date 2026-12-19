@@ -43,7 +43,7 @@
     <UnityVersion>6000.6.3f1</UnityVersion>
   </PropertyGroup>
   <ItemGroup>
-    <Analyzer Include="C:\Users\benny\.vscode\extensions\visualstudiotoolsforunity.vstuc-1.3.2\Analyzers\Microsoft.Unity.Analyzers.dll" />
+    <Analyzer Include="C:\Users\benny\.vscode\extensions\visualstudiotoolsforunity.vstuc-1.3.3\Analyzers\Microsoft.Unity.Analyzers.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.SourceGenerators.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.Properties.SourceGenerator.dll" />
     <Analyzer Include="C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Data\Tools\BuildPipeline\Unity.SourceGenerators\Unity.UIToolkit.SourceGenerator.dll" />
@@ -103,8 +103,8 @@
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Actions\InputActionState.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\Plugins\PlayerInput\PlayerInputEditor.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Plugins\PlayerInput\PlayerJoinBehavior.cs" />
-    <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Devices\InputDeviceDescription.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Actions\Interactions\TapInteraction.cs" />
+    <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Devices\InputDeviceDescription.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Devices\IInputUpdateCallbackReceiver.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Devices\Commands\RequestResetCommand.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Utilities\MemoryHelpers.cs" />
@@ -118,8 +118,8 @@
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Devices\IEventPreProcessor.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Controls\Processors\NormalizeProcessor.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\State\IInputStateChangeMonitor.cs" />
-    <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Devices\InputDevice.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\BuildPipeline\LinkFileGenerator.cs" />
+    <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Devices\InputDevice.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\Settings\EditorPlayerSettingHelpers.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\UITKAssetEditor\Views\ControlSchemesView.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Devices\Precompiled\FastKeyboard.cs" />
@@ -236,8 +236,8 @@
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\UITKAssetEditor\Views\ViewStateCollection.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\InputLayoutCodeGenerator.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\InputFeatureNames.cs" />
-    <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Devices\Haptics\IDualMotorRumble.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Plugins\XR\Haptics\SendHapticImpulseCommand.cs" />
+    <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Devices\Haptics\IDualMotorRumble.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\UITKAssetEditor\Views\PropertiesView.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\AssetEditor\PropertiesViewBase.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Actions\InputActionTrace.cs" />
@@ -334,8 +334,8 @@
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Devices\Commands\QueryKeyNameCommand.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\Plugins\UI\StandaloneInputModuleEditor.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\UITKAssetEditor\Views\CollectionViewSelectionChangeFilter.cs" />
-    <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\UITKAssetEditor\SerializedInputBinding.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Plugins\PlayerInput\DefaultInputActions.cs" />
+    <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\UITKAssetEditor\SerializedInputBinding.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\AssetImporter\InputActionCodeGenerator.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\Internal\BuildProviderHelpers.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Devices\Mouse.cs" />
@@ -390,8 +390,8 @@
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Utilities\Observables\Observer.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Utilities\ReadOnlyArray.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\NativeInputRuntime.cs" />
-    <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Plugins\Linux\LinuxSupport.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\AssetEditor\InputActionTreeViewItems.cs" />
+    <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Plugins\Linux\LinuxSupport.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\IInputRuntime.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\Devices\Remote\RemoteInputPlayerConnectionEditor.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\Debugger\InputActionDebuggerWindow.cs" />
@@ -438,8 +438,8 @@
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\State\InputStateBlock.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\Plugins\HID\HIDSupportEditorInitializer.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Plugins\XR\Devices\Oculus.cs" />
-    <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\Analytics\VirtualMouseInputEditorAnalytic.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Plugins\XR\Devices\OpenVR.cs" />
+    <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\Analytics\VirtualMouseInputEditorAnalytic.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Editor\PropertyDrawers\GamepadButtonPropertyDrawer.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Plugins\Linux\SDLDeviceBuilder.cs" />
     <Compile Include="Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194\InputSystem\Runtime\Controls\Processors\ClampProcessor.cs" />
@@ -1139,6 +1139,10 @@
       <HintPath>Library\PackageCache\com.unity.collections@10fff0607388\Unity.Collections.LowLevel.ILSupport\Unity.Collections.LowLevel.ILSupport.dll</HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="UnityPipeline.System.Runtime.CompilerServices.Unsafe">
+      <HintPath>Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Plugins\CodeAnalysis\UnityPipeline.System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="Unity.Plastic.Antlr3.Runtime">
       <HintPath>Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\Unity.Plastic.Antlr3.Runtime.dll</HintPath>
       <Private>False</Private>
@@ -1149,6 +1153,10 @@
     </Reference>
     <Reference Include="OnigwrapPlastic">
       <HintPath>Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4\Lib\Editor\TextMateSharp\Onigwrap\OnigwrapPlastic.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityPipeline.Microsoft.CodeAnalysis.CSharp">
+      <HintPath>Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Plugins\CodeAnalysis\UnityPipeline.Microsoft.CodeAnalysis.CSharp.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="nunit.framework">
@@ -1171,12 +1179,16 @@
       <HintPath>Library\PackageCache\com.unity.visualscripting@4edfcc09512f\Runtime\VisualScripting.Flow\Dependencies\NCalc\Unity.VisualScripting.Antlr3.Runtime.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="Newtonsoft.Json">
-      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64\Runtime\Newtonsoft.Json.dll</HintPath>
+    <Reference Include="UnityPipeline.System.Reflection.Metadata">
+      <HintPath>Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Plugins\CodeAnalysis\UnityPipeline.System.Reflection.Metadata.dll</HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="AiEditorToolsSdk">
-      <HintPath>Library\PackageCache\com.unity.ai.assistant@b3e9736707ce\Modules\Unity.AI.Toolkit.Sdk\Editor\AiEditorToolsSdk.dll</HintPath>
+    <Reference Include="UnityPipeline.System.Collections.Immutable">
+      <HintPath>Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Plugins\CodeAnalysis\UnityPipeline.System.Collections.Immutable.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>Library\PackageCache\com.unity.nuget.newtonsoft-json@4dfd81071c64\Runtime\Newtonsoft.Json.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="Unity.VisualScripting.TextureAssets">
@@ -1185,6 +1197,10 @@
     </Reference>
     <Reference Include="Mono.Cecil">
       <HintPath>Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff\Mono.Cecil.dll</HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="UnityPipeline.Microsoft.CodeAnalysis">
+      <HintPath>Library\PackageCache\com.unity.pipeline@5d81101b7228\Runtime\Plugins\CodeAnalysis\UnityPipeline.Microsoft.CodeAnalysis.dll</HintPath>
       <Private>False</Private>
     </Reference>
     <Reference Include="netstandard">
@@ -1717,8 +1733,8 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="UnityEngine.UI.csproj" />
     <ProjectReference Include="UnityEditor.UI.csproj" />
+    <ProjectReference Include="UnityEngine.UI.csproj" />
   </ItemGroup>
   <Import Project="Sdk.targets" Sdk="Microsoft.NET.Sdk" />
   <ItemGroup>
