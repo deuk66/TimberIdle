@@ -1,22 +1,22 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-deuk" at "2026-12-19T09:37:38.456736Z"
 Built from '6000.6/staging' branch; Version is '6000.6.3f1 (45d8eee7de74) revision 4577518'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-deuk" at "2026-12-19T09:27:57.9921336Z"
 OS: 'Windows 11  (10.0.26300) Core' Language: 'zh' Physical Memory: 15791 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-19T09:27:57Z
+Date: 2026-12-19T09:37:38Z
 [Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 1776, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.19.0+4cc3dda
-  Session Id:              c5aa281fd28844a497f768edde19a7fa
+  Session Id:              ec8097cbf7104a16a24eabffc8da6459
   Correlation Id:          8a9fc4f4492f824147983f46c631c440
-  External correlation Id: 5970834454936133566
+  External correlation Id: 7221032735148858359
   Machine Id:              WE8g4XzBHJJmEpjuncl2O8v4hnw=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-deuk" (connect: 0.00s, validation: 0.00s, handshake: 0.08s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-deuk-notifications" at "2026-12-19T09:27:58.0731812Z"
-[Licensing::Module] Licensing Background thread has ended after 0.08s
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-deuk" (connect: 0.00s, validation: 0.00s, handshake: 0.09s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-deuk-notifications" at "2026-12-19T09:37:38.5523332Z"
+[Licensing::Module] Licensing Background thread has ended after 0.10s
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Unity.exe
@@ -30,9 +30,9 @@ C:/deuk66/unity/tree idle final1/tree idle1013
 -logFile
 Logs/AssetImportWorkerHW0.log
 -srvPort
-60199
+58525
 -parentPid
-18392
+20504
 -analyticsCloudUserId
 anonymous
 -analyticsCloudProjectId
@@ -96,16 +96,16 @@ C:/deuk66/unity/tree idle final1/tree idle1013
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [18304]  Target information:
+Player connection [4820]  Target information:
 
-Player connection [18304]  * "[IP] 192.168.0.11 [Port] 0 [Flags] 2 [Guid] 3627590325 [EditorId] 3627590325 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [4820]  * "[IP] 192.168.0.11 [Port] 0 [Flags] 2 [Guid] 731799869 [EditorId] 731799869 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [18304]  * "[IP] 26.90.222.27 [Port] 0 [Flags] 2 [Guid] 3627590325 [EditorId] 3627590325 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [4820]  * "[IP] 26.90.222.27 [Port] 0 [Flags] 2 [Guid] 731799869 [EditorId] 731799869 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [18304]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 3627590325 [EditorId] 3627590325 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [4820]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 731799869 [EditorId] 731799869 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [18304] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [18304] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [4820] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [4820] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -120,7 +120,7 @@ Initialising UDS system complete:
   - Hashmap size: 4194304
   - Service connected: true
   - Service working directory: Library/DataStore/
-Refreshing native plugins compatible for Editor in 7.43 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 7.15 ms, found 5 plugins.
 [Physics::Module] Selected backend (deferred post-plugins).
 [Physics::Module] Name: PhysX
 [Physics::Module] Id: 0xf2b8ea05
@@ -147,12 +147,12 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56776
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56412
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.003032 seconds.
+Registered in 0.003553 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -161,21 +161,21 @@ Package Manager log level set to [2]
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
 - Finished resetting the current domain, in  0.694 seconds
-Domain Reload Profiling: 1464ms
-	BeginReloadAssembly (213ms)
+Domain Reload Profiling: 1575ms
+	BeginReloadAssembly (236ms)
 	RebuildCommonClasses (9ms)
-	RebuildNativeTypeToScriptingClass (26ms)
-	initialDomainReloadingComplete (98ms)
-	LoadAllAssembliesAndSetupDomain (422ms)
-		LoadAssemblies (207ms)
-		TypeCache.Refresh (285ms)
-			TypeCache.ScanAssembly (267ms)
-		AnalyzeDomain (1ms)
-	FinalizeReload (696ms)
+	RebuildNativeTypeToScriptingClass (30ms)
+	initialDomainReloadingComplete (113ms)
+	LoadAllAssembliesAndSetupDomain (492ms)
+		LoadAssemblies (230ms)
+		TypeCache.Refresh (333ms)
+			TypeCache.ScanAssembly (313ms)
+		AnalyzeDomain (2ms)
+	FinalizeReload (695ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (150ms)
-			ProcessInitializeOnLoadAttributes (139ms)
-			ProcessInitializeOnLoadMethodAttributes (269ms)
+			BeforeProcessingInitializeOnLoad (151ms)
+			ProcessInitializeOnLoadAttributes (136ms)
+			ProcessInitializeOnLoadMethodAttributes (283ms)
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -190,46 +190,48 @@ Begin MonoManager ReloadAssembly
 Symbol file LoadedFromMemory is not a mono symbol file
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 3.41 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 4.38 ms, found 5 plugins.
 Native extension for WindowsStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Refreshing native plugins compatible for Editor in 3.92 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 5.12 ms, found 5 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  1.241 seconds
-Domain Reload Profiling: 2867ms
-	BeginReloadAssembly (278ms)
+- Finished resetting the current domain, in  1.480 seconds
+Domain Reload Profiling: 3386ms
+	BeginReloadAssembly (342ms)
 		DisableScriptedObjects (12ms)
-		CreateAndSetChildDomain (40ms)
-	RebuildCommonClasses (11ms)
-	RebuildNativeTypeToScriptingClass (23ms)
-	initialDomainReloadingComplete (132ms)
-	LoadAllAssembliesAndSetupDomain (1181ms)
-		LoadAssemblies (593ms)
-		TypeCache.Refresh (356ms)
-			TypeCache.ScanAssembly (332ms)
-		AnalyzeDomain (123ms)
-			BuildScriptInfoCaches (114ms)
+		CreateAndSetChildDomain (51ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (29ms)
+	initialDomainReloadingComplete (172ms)
+	LoadAllAssembliesAndSetupDomain (1349ms)
+		LoadAssemblies (645ms)
+		TypeCache.Refresh (498ms)
+			TypeCache.ScanAssembly (468ms)
+		AnalyzeDomain (144ms)
+			BuildScriptInfoCaches (134ms)
 			ResolveRequiredComponents (7ms)
-	FinalizeReload (1242ms)
+	FinalizeReload (1481ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (171ms)
-			ProcessInitializeOnLoadAttributes (430ms)
-			ProcessInitializeOnLoadMethodAttributes (156ms)
-			AfterProcessingInitializeOnLoad (13ms)
-		AwakeInstancesAfterBackupRestoration (10ms)
+			BeforeProcessingInitializeOnLoad (190ms)
+			ProcessInitializeOnLoadAttributes (588ms)
+			ProcessInitializeOnLoadMethodAttributes (162ms)
+			AfterProcessingInitializeOnLoad (14ms)
+		AwakeInstancesAfterBackupRestoration (12ms)
 AcceleratorClientConnectionCallback - disconnected - :0
+Shader 'TextMeshPro/Distance Field - SpaceWarp': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Shader 'TextMeshPro/Distance Field SSD - SpaceWarp': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
 Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
-Refreshing native plugins compatible for Editor in 3.55 ms, found 5 plugins.
-Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7886 unused Assets / (7.2 MB). Loaded Objects now: 8866.
-Memory consumption went from 413.2 MB to 406.1 MB.
-Total: 20.239400 ms (FindLiveObjects: 1.378400 ms CreateObjectMapping: 1.508900 ms MarkObjects: 14.111800 ms  DeleteObjects: 2.976700 ms)
+Refreshing native plugins compatible for Editor in 5.09 ms, found 5 plugins.
+Unloading 29 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7890 unused Assets / (7.9 MB). Loaded Objects now: 8849.
+Memory consumption went from 414.7 MB to 406.8 MB.
+Total: 13.426400 ms (FindLiveObjects: 1.004000 ms CreateObjectMapping: 0.645100 ms MarkObjects: 8.286100 ms  DeleteObjects: 3.136400 ms)
 
 ========================================================================
 Received Prepare
@@ -238,7 +240,7 @@ Begin MonoManager ReloadAssembly
 Symbol file LoadedFromMemory is not a mono symbol file
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 3.93 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 3.72 ms, found 5 plugins.
 Native extension for WindowsStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
@@ -248,882 +250,31 @@ Native extension for WindowsStandalone target not found
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  1.178 seconds
-Domain Reload Profiling: 2552ms
-	BeginReloadAssembly (449ms)
-		DisableScriptedObjects (21ms)
-		CreateAndSetChildDomain (82ms)
+- Finished resetting the current domain, in  1.230 seconds
+Domain Reload Profiling: 2514ms
+	BeginReloadAssembly (392ms)
+		DisableScriptedObjects (22ms)
+		CreateAndSetChildDomain (87ms)
 	RebuildCommonClasses (13ms)
 	RebuildNativeTypeToScriptingClass (25ms)
-	initialDomainReloadingComplete (139ms)
-	LoadAllAssembliesAndSetupDomain (747ms)
-		LoadAssemblies (622ms)
-		TypeCache.Refresh (12ms)
-		AnalyzeDomain (14ms)
+	initialDomainReloadingComplete (138ms)
+	LoadAllAssembliesAndSetupDomain (715ms)
+		LoadAssemblies (605ms)
+		TypeCache.Refresh (10ms)
+		AnalyzeDomain (12ms)
 			ResolveRequiredComponents (8ms)
-	FinalizeReload (1179ms)
+	FinalizeReload (1231ms)
 		SetupLoadedEditorAssemblies (0ms)
-			LogAssemblyErrors (3ms)
-			BeforeProcessingInitializeOnLoad (164ms)
-			ProcessInitializeOnLoadAttributes (509ms)
-			ProcessInitializeOnLoadMethodAttributes (147ms)
+			LogAssemblyErrors (5ms)
+			BeforeProcessingInitializeOnLoad (168ms)
+			ProcessInitializeOnLoadAttributes (533ms)
+			ProcessInitializeOnLoadMethodAttributes (155ms)
 			AfterProcessingInitializeOnLoad (12ms)
-			EditorAssembliesLoaded (3ms)
-		AwakeInstancesAfterBackupRestoration (31ms)
-Refreshing native plugins compatible for Editor in 5.68 ms, found 5 plugins.
-Unloading 25 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7884 unused Assets / (6.9 MB). Loaded Objects now: 8870.
-Memory consumption went from 400.8 MB to 393.9 MB.
-Total: 12.993900 ms (FindLiveObjects: 1.291600 ms CreateObjectMapping: 0.796100 ms MarkObjects: 7.611900 ms  DeleteObjects: 3.012100 ms)
+		AwakeInstancesAfterBackupRestoration (32ms)
+Refreshing native plugins compatible for Editor in 3.85 ms, found 5 plugins.
+Unloading 29 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7888 unused Assets / (7.1 MB). Loaded Objects now: 8853.
+Memory consumption went from 400.2 MB to 393.1 MB.
+Total: 14.069200 ms (FindLiveObjects: 1.248800 ms CreateObjectMapping: 0.703400 ms MarkObjects: 9.242900 ms  DeleteObjects: 2.509400 ms)
 
-Prepare: number of updated asset objects reloaded= 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:23.4804403Z
-  Time since last request: 6300.57154629999968 seconds.
-  importAddress: GUID: 1e5b957111ec4570b9086c68b531c5d8 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Prefab/Stand.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 1e5b957111ec4570b9086c68b531c5d8 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Prefab/Stand.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 1e5b957111ec4570b9086c68b531c5d8' -> (Import Result ID: '2aeeb6f92b9384de5a8b86860a6ffd7f') in 0.212 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5a7e389a9ed82b4c2455c282458e59a4 DependenciesID=267cb20d60ab9ddff45282a231430598 StaticDependenciesID=f99abcee574cc87f9d39d8a33840d325 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 14
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:23.7467294Z
-  Time since last request: 0.0177789 seconds.
-  importAddress: GUID: aed5202a0efcea941a7823fbf1856762 - Path: Assets/URPDefaultResources/Default_Forward_Renderer.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: aed5202a0efcea941a7823fbf1856762 - Path: Assets/URPDefaultResources/Default_Forward_Renderer.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: aed5202a0efcea941a7823fbf1856762' -> (Import Result ID: 'a6d446b564346365e966c33fce18ae4f') in 0.089 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=21a111fa9a9fe349c71384a6421114b7 DependenciesID=c4fbe881d30632f02ccf86c13e2cf7cf StaticDependenciesID=5d9d81b663ff569ea4293e9ad5738635 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:23.8835827Z
-  Time since last request: 0.0008748 seconds.
-  importAddress: GUID: cd442cc74a5cfc045aac2d6f735bad5d - Path: Assets/3D Models/Props/Weapons/Axe/Example/Prefabs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: cd442cc74a5cfc045aac2d6f735bad5d - Path: Assets/3D Models/Props/Weapons/Axe/Example/Prefabs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: cd442cc74a5cfc045aac2d6f735bad5d' -> (Import Result ID: 'e93b5459d03f201f1e39315c8f609e29') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5d7e47827d4af8004178699bc8661815 DependenciesID=36d777aa1040790403b5d9da4b53c057 StaticDependenciesID=8eefafbfe3aca6c038edaa8fcd073fd4 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:23.9224931Z
-  Time since last request: 0.0007856 seconds.
-  importAddress: GUID: 838d96eceb6e4836a2f4e65d33227766 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/HDRenderPipelineAsset.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 838d96eceb6e4836a2f4e65d33227766 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/HDRenderPipelineAsset.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 838d96eceb6e4836a2f4e65d33227766' -> (Import Result ID: '3eb7591d19b48e42149a2f40bbc888f5') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5fdefbc4cf04d83b66b9f5fb48297019 DependenciesID=79c02274c8ff8b9115b48155f9b0da03 StaticDependenciesID=d010c0f72a0a7aff3b99d0f8e38fc79b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:23.9659611Z
-  Time since last request: 0.0008351 seconds.
-  importAddress: GUID: 2b1895ca1c0d7bc499016eab82d9ef86 - Path: Assets/3D Models/Props/Weapons - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 2b1895ca1c0d7bc499016eab82d9ef86 - Path: Assets/3D Models/Props/Weapons - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 2b1895ca1c0d7bc499016eab82d9ef86' -> (Import Result ID: '3516a1377b59ad084ff2f91c31a582b6') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c15b65d2afcbc89e6c6ff0cf3197b37f DependenciesID=962ffd156cbadbf2e9af6cb43d7d5903 StaticDependenciesID=69b60e0ff5a7f8a8fe27bfaff7eb62a9 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.010273Z
-  Time since last request: 0.0008542 seconds.
-  importAddress: GUID: aad08e878a094d1d83adaf8775822bfe - Path: Assets/model/Feyloom/Resources/URP_Resources/URPDefaultResources/UniversalRenderPipelineAsset_Renderer.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: aad08e878a094d1d83adaf8775822bfe - Path: Assets/model/Feyloom/Resources/URP_Resources/URPDefaultResources/UniversalRenderPipelineAsset_Renderer.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: aad08e878a094d1d83adaf8775822bfe' -> (Import Result ID: '8abd4e1d7324d133338baffe551a85ac') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c8a618d096553e77dc6068b39ccab305 DependenciesID=8e3eb140372660149f81bfcfd3278f91 StaticDependenciesID=7293e0e044f2c680eecd5195208380e3 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.065148Z
-  Time since last request: 0.0013187 seconds.
-  importAddress: GUID: 08007cebdefd4d7a959c46bb0bf94417 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Material - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 08007cebdefd4d7a959c46bb0bf94417 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Material - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 08007cebdefd4d7a959c46bb0bf94417' -> (Import Result ID: 'aa6448d283e0106754b67e78cc99242d') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d30e00331192b3d44490c4e3032a63ee DependenciesID=56c365ba03e86f3e84f0bea6f8703c6e StaticDependenciesID=5309badddf05c41b897474a83d8bab46 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.1097156Z
-  Time since last request: 0.0009957 seconds.
-  importAddress: GUID: a553fee14b6e478e9513972548c83cda - Path: Assets/model/Feyloom/Resources/URP_Resources/URPDefaultResources/UniversalRenderPipelineAsset.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: a553fee14b6e478e9513972548c83cda - Path: Assets/model/Feyloom/Resources/URP_Resources/URPDefaultResources/UniversalRenderPipelineAsset.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: a553fee14b6e478e9513972548c83cda' -> (Import Result ID: '51afd3ee6e0e1439de4019c461dc63de') in 0.071 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b63ca753f8a1ba7e17b6f7159aa77505 DependenciesID=f1524a643324c58724bba25f09c64841 StaticDependenciesID=4e898b3af3e518aabe1ce852bad218a5 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.2205359Z
-  Time since last request: 0.0008366 seconds.
-  importAddress: GUID: d9a5c072699e4efbaa78e273a28b087b - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Built-in.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d9a5c072699e4efbaa78e273a28b087b - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Built-in.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d9a5c072699e4efbaa78e273a28b087b' -> (Import Result ID: '8b5576111c76fbb7cf0c93052224ce83') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5bd35a0bcb26b749a338cf964a6ae155 DependenciesID=3ceb22b3797e5a60786b79d7eaeb4b75 StaticDependenciesID=5cac8859ce0f2a485d1d7e7766728896 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.2572808Z
-  Time since last request: 0.0006671 seconds.
-  importAddress: GUID: 9ad7d4ff174e16f4a81423b250e67226 - Path: Assets/TreeSkillTree.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 9ad7d4ff174e16f4a81423b250e67226 - Path: Assets/TreeSkillTree.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 9ad7d4ff174e16f4a81423b250e67226' -> (Import Result ID: '83f7b60aa75570289291d6fddb20e9ae') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8f057c57fa627c1adca3d4982d817c35 DependenciesID=1940c7af143b94d38f5e7763d28a0e10 StaticDependenciesID=5ca122b325331214eb60c0e3060ee56c 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.2903525Z
-  Time since last request: 0.0010255 seconds.
-  importAddress: GUID: f1c82a102637cdf40b97c2644bd3f105 - Path: Assets/PolyOne/Free Stickman/Texture/T_Stickmans_Color.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: f1c82a102637cdf40b97c2644bd3f105 - Path: Assets/PolyOne/Free Stickman/Texture/T_Stickmans_Color.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: f1c82a102637cdf40b97c2644bd3f105' -> (Import Result ID: '08520ec587ce38139dfffa9daec923fa') in 0.094 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7e4a5bb76484aafb1aba86399fe7bcd2 DependenciesID=ee3b67cd5b7c2f4f19892e16a5141202 StaticDependenciesID=9340c4a32b2c8f6ecc307ff95a8f6bf8 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.4249991Z
-  Time since last request: 0.0007584 seconds.
-  importAddress: GUID: 50e5e16351e51554b8441f170983ea81 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Metall_HEIGHT.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 50e5e16351e51554b8441f170983ea81 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Metall_HEIGHT.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 50e5e16351e51554b8441f170983ea81' -> (Import Result ID: '79b82b1f570b07073ca6f51911eee809') in 0.038 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d488e3dd30cc34dbab838640f4151eea DependenciesID=30b0d05761c64002393bb4fb11c2452c StaticDependenciesID=a61ffba9c78cdacfb715e5905aa668df 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.4996576Z
-  Time since last request: 0.0008986 seconds.
-  importAddress: GUID: f00504e61510463593a9ea913a4bdc08 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/Shaders - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: f00504e61510463593a9ea913a4bdc08 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/Shaders - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: f00504e61510463593a9ea913a4bdc08' -> (Import Result ID: 'c783cccde1eb58b911b43efc78bb596c') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2c1174d1e44ed60761529ae3e4d1845f DependenciesID=8c3f30c55ead74e79aa9e13622780edd StaticDependenciesID=0192fa44b5fb73f1c18f6a4b1ab77b64 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.5590259Z
-  Time since last request: 0.0007619 seconds.
-  importAddress: GUID: 3ab917ed85b3f734b94089df78a366d7 - Path: Assets/PlayerSkillTree.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 3ab917ed85b3f734b94089df78a366d7 - Path: Assets/PlayerSkillTree.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 3ab917ed85b3f734b94089df78a366d7' -> (Import Result ID: 'cde84076670c6d00a6858a3ccddcf43a') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=89eb374b5931fcce6b7ea24aca46d14b DependenciesID=7da9c54da634ca56b9e67e39eef4e097 StaticDependenciesID=7382787e58b74c7ae5e791238840cfdb 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 0
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.5992073Z
-  Time since last request: 0.0008199 seconds.
-  importAddress: GUID: c86f74681e6344a44b7fafcc8e075168 - Path: Assets/Scenes/TreeSkillTree.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: c86f74681e6344a44b7fafcc8e075168 - Path: Assets/Scenes/TreeSkillTree.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: c86f74681e6344a44b7fafcc8e075168' -> (Import Result ID: 'd21a38377f342a71eda427026b0eb064') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0cb84a710c445b2219f4625ff4faa96d DependenciesID=e73a7307feac58c7cdbf86c2962e2490 StaticDependenciesID=75da57a07d5a5a0107db7bab4c2c6707 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.6433227Z
-  Time since last request: 0.0008725 seconds.
-  importAddress: GUID: b6ad5fc48f82dcd4785eb0059dec22bb - Path: Assets/Resources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: b6ad5fc48f82dcd4785eb0059dec22bb - Path: Assets/Resources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: b6ad5fc48f82dcd4785eb0059dec22bb' -> (Import Result ID: '4e81b473cbf921767d54c764a70c5c49') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=bd71f086d74fcb2d7334c14fb33cf1d9 DependenciesID=6c7dc931778330008d3ea87a4f582964 StaticDependenciesID=80b3e962b849d6bc0195edba39025300 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.6811996Z
-  Time since last request: 0.0008555 seconds.
-  importAddress: GUID: 0508759cb2d64cb4b64230c298c07357 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/FoliageDiffusionProfile.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 0508759cb2d64cb4b64230c298c07357 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/FoliageDiffusionProfile.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 0508759cb2d64cb4b64230c298c07357' -> (Import Result ID: '3808eff1e9ce20a384e988abbd132cbd') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=87c2f44ea6a1afc96487254a5e5cffc1 DependenciesID=0d6ef899d1525fde4705ec0b97c2c68c StaticDependenciesID=5cbe46a8a5ad83d9348b0c418c4c328f 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.7331478Z
-  Time since last request: 0.0012118 seconds.
-  importAddress: GUID: bc541254f81d46888311ecf5fb8cc976 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/DefaultLookDevProfile.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: bc541254f81d46888311ecf5fb8cc976 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/DefaultLookDevProfile.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: bc541254f81d46888311ecf5fb8cc976' -> (Import Result ID: '5034c6eaa37651fecec05c0780928634') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=90d2e9c59962d8ba1e4b9a430cefd917 DependenciesID=4d70ab017cce89b4c2a2810921783bae StaticDependenciesID=d5a65d5cb2248208efd7ef158c6a2002 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 5
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.7743153Z
-  Time since last request: 0.0006309 seconds.
-  importAddress: GUID: 96db5002f69e4aa7a8d9487659bb2306 - Path: Assets/model/Feyloom/Resources/URP_Resources/URPDefaultResources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 96db5002f69e4aa7a8d9487659bb2306 - Path: Assets/model/Feyloom/Resources/URP_Resources/URPDefaultResources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 96db5002f69e4aa7a8d9487659bb2306' -> (Import Result ID: '3aac6bf13c377e7ae7d5cb69235038cf') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b6aae40298eb2e922b104563cc35dae2 DependenciesID=69f3688e117a62604f59f6cf4ebc64e1 StaticDependenciesID=ffb5d2e462c0a52a52b9beb21a25908d 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.8232211Z
-  Time since last request: 0.0009069 seconds.
-  importAddress: GUID: f1c2f368644022f4ab2c2bfa8500593c - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Metall_AO.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: f1c2f368644022f4ab2c2bfa8500593c - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Metall_AO.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: f1c2f368644022f4ab2c2bfa8500593c' -> (Import Result ID: 'db34dec16889715480bee12e85e844eb') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=80e0ed0734143dcb23fbbe9c7f6b922b DependenciesID=2f2df23d0159a777f85401b4dcfd34a4 StaticDependenciesID=f9285a505d5fd7974ac0c5b802cc2d57 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.8805645Z
-  Time since last request: 0.0008526 seconds.
-  importAddress: GUID: 86b40b02406fca6448e34fed6c1d6f21 - Path: Assets/3D Models/Props/Weapons/Axe/Example - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 86b40b02406fca6448e34fed6c1d6f21 - Path: Assets/3D Models/Props/Weapons/Axe/Example - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 86b40b02406fca6448e34fed6c1d6f21' -> (Import Result ID: '8f2aa59fc8052fee0a67950b12afb3f6') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=151ea440c804eb87823f52017cd25fa3 DependenciesID=df222bc8de6af95ab40503da4cd2b3a3 StaticDependenciesID=4568d18ed6d3259f21e10078eddfdc3d 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.9255275Z
-  Time since last request: 0.0008625 seconds.
-  importAddress: GUID: ef31624f587a4291b8b1e992764d65cf - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/Prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: ef31624f587a4291b8b1e992764d65cf - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/Prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: ef31624f587a4291b8b1e992764d65cf' -> (Import Result ID: 'bbf1dcdf511c94032acf77628c60ab91') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a21837c0eb4bbd922801b5cdf04e74c3 DependenciesID=06606a23761747e0c53f8878153f3325 StaticDependenciesID=859f5a9cff0b24d394036a840156fbed 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:24.9736371Z
-  Time since last request: 0.0009314 seconds.
-  importAddress: GUID: fc8e39ce01e90df49a82d05a98c90e08 - Path: Assets/PolyOne/Free Stickman - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: fc8e39ce01e90df49a82d05a98c90e08 - Path: Assets/PolyOne/Free Stickman - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: fc8e39ce01e90df49a82d05a98c90e08' -> (Import Result ID: 'b7bc5b0e40410f1215b69fbb2fa020a0') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9276585e596839d617658c7316eda890 DependenciesID=47da76f596d99c0758320a44086452b5 StaticDependenciesID=b8d03aa3c0857c5823b45bf14cb20720 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.0122504Z
-  Time since last request: 0.0007937 seconds.
-  importAddress: GUID: ea0dfc6bc246404eb370d76c28f331ab - Path: Assets/model/Feyloom/Resources/Built-in_Resources/Shader/Base Shader Built-in.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: ea0dfc6bc246404eb370d76c28f331ab - Path: Assets/model/Feyloom/Resources/Built-in_Resources/Shader/Base Shader Built-in.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: ea0dfc6bc246404eb370d76c28f331ab' -> (Import Result ID: 'a917fa0b5c0fc07dd693b6c1825362be') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4c74ef3613f3f8feffd279010d39f1f1 DependenciesID=5d199d94cc79c29142ee767d02335fe1 StaticDependenciesID=565d73ea013bd5cb9b03b2a7b07ca6e6 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.063508Z
-  Time since last request: 0.0008309 seconds.
-  importAddress: GUID: cdd3686ffa05b0c45955c2e708a016f1 - Path: Assets/model/Feyloom/Resources/Built-in_Resources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: cdd3686ffa05b0c45955c2e708a016f1 - Path: Assets/model/Feyloom/Resources/Built-in_Resources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: cdd3686ffa05b0c45955c2e708a016f1' -> (Import Result ID: '2b2a6cdca2fb024dfefd918718819ace') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=641c5c375ed9460184324b5dfc0b34a6 DependenciesID=17ca299d20e557e0b302035094adb6df StaticDependenciesID=c2862fa7aa2debb1d0f296ba07510e9d 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.1044909Z
-  Time since last request: 0.0006967 seconds.
-  importAddress: GUID: a0cf7003dafef0f448f9153936268b0d - Path: Assets/3D Models - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: a0cf7003dafef0f448f9153936268b0d - Path: Assets/3D Models - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: a0cf7003dafef0f448f9153936268b0d' -> (Import Result ID: '487117a5bff0fd36bf95bd455871f3a3') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=24e0db3fee6db8b1f877dfc2da9f2610 DependenciesID=2803d448c83f6760337175e6d9f0696c StaticDependenciesID=97fc1a9ad62ad768278f1de01d2baae4 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.1372487Z
-  Time since last request: 0.0007439 seconds.
-  importAddress: GUID: c29feac75af764a4a99172e8b0ba49c3 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Wood_NORMAL.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: c29feac75af764a4a99172e8b0ba49c3 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Wood_NORMAL.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: c29feac75af764a4a99172e8b0ba49c3' -> (Import Result ID: '65573709067f26aa3be6d0145e96b1b1') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=973577c4d554b4410394eae05dc7f1e7 DependenciesID=01d56a785dd4a4812159ce0be86851a6 StaticDependenciesID=830124a115a1316eaa18f6b4e2ef7fe4 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.1745773Z
-  Time since last request: 0.0007148 seconds.
-  importAddress: GUID: f00d36f284eb0be44b13a0555d0335e4 - Path: Assets/2d pics/night.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: f00d36f284eb0be44b13a0555d0335e4 - Path: Assets/2d pics/night.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: f00d36f284eb0be44b13a0555d0335e4' -> (Import Result ID: 'a02527346da608f8dccc44e08343f19e') in 0.031 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=932fe92641caf4b8146302b7f6b0b6a9 DependenciesID=038d279ac9db18e97070f32d0d34486f StaticDependenciesID=016a5805663e189a080e1613dfcdae4a 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.2358458Z
-  Time since last request: 0.000969 seconds.
-  importAddress: GUID: 2bb1fc9fbb28d544aa06b475c5cfb56f - Path: Assets/3D Models/Props/Weapons/Axe - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 2bb1fc9fbb28d544aa06b475c5cfb56f - Path: Assets/3D Models/Props/Weapons/Axe - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 2bb1fc9fbb28d544aa06b475c5cfb56f' -> (Import Result ID: 'ed801a48d376d1891cddc431843b4c2f') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0c7bd86ae067bed2152df84e7ed0de58 DependenciesID=470b63c5354c892658d9960d52e3cbe6 StaticDependenciesID=b0142e4888089bfee1cd9abc77389973 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.2738933Z
-  Time since last request: 0.0006331 seconds.
-  importAddress: GUID: c6df65dcbf19221478af2aa2763e3196 - Path: Assets/Handpainted_Grass_and_Ground_Textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: c6df65dcbf19221478af2aa2763e3196 - Path: Assets/Handpainted_Grass_and_Ground_Textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: c6df65dcbf19221478af2aa2763e3196' -> (Import Result ID: 'b03da0bb62f7b7ba3f010f5f44f007af') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dc0a5e6102bfe7a07b5e9f8763c5b3c3 DependenciesID=67367e0713b24568c08f11c83ca1dfc3 StaticDependenciesID=91f36e39f36424687b667070a79e8c16 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.3093149Z
-  Time since last request: 0.00083 seconds.
-  importAddress: GUID: 17260f1b1eaa4282b4d73dd21518b8e9 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/URP.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 17260f1b1eaa4282b4d73dd21518b8e9 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/URP.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 17260f1b1eaa4282b4d73dd21518b8e9' -> (Import Result ID: 'b6839867ef5f53305288dc82fba05027') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d5d8086b3601766d3226586a3536857b DependenciesID=7eb43b01c0bcdf0eabc53885721a9c4f StaticDependenciesID=3b20335c8efcf4f1c787414a3a720c8a 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.3426934Z
-  Time since last request: 0.0006925 seconds.
-  importAddress: GUID: 1bc37c5c74b2441e9becf2c4a6cb7e36 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/DefaultSettingsVolumeProfile.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 1bc37c5c74b2441e9becf2c4a6cb7e36 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/DefaultSettingsVolumeProfile.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 1bc37c5c74b2441e9becf2c4a6cb7e36' -> (Import Result ID: 'd57b2a255945c8837a7b94da1f40ecd8') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ba360854b9774c9d10a2d36dbef3c962 DependenciesID=34c7d7f7affdfc00047d3cfc80c7fa6a StaticDependenciesID=732121a04c504b1ae7ed868facab5eef 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 11
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.3863304Z
-  Time since last request: 0.0004437 seconds.
-  importAddress: GUID: 36e8f8b875104644a2969341b0ba631b - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Prefab/Stand.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 36e8f8b875104644a2969341b0ba631b - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Prefab/Stand.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 36e8f8b875104644a2969341b0ba631b' -> (Import Result ID: '7872768d9fec801e9826a9474ac612e0') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b66898410484889ba69ce2bdd971a8a0 DependenciesID=e66e0f7bb50d1517e948936adf36382f StaticDependenciesID=93813ec4da49c301521314aeccf81c1b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 14
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.4260245Z
-  Time since last request: 0.0005506 seconds.
-  importAddress: GUID: 91885ca43b084e4f81fc4be3f654a07a - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Prefab/SM_Wooden_Axe.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 91885ca43b084e4f81fc4be3f654a07a - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Prefab/SM_Wooden_Axe.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 91885ca43b084e4f81fc4be3f654a07a' -> (Import Result ID: '56a141d58b749745fa98f0e46af01eae') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e982ec218be299999434bd3b12bf901a DependenciesID=365d6f3db5bc264ba56a1b88d1711b69 StaticDependenciesID=87f6aa9a370ef42f6d2d9bbdb8be98a9 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 15
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.4617368Z
-  Time since last request: 0.0002856 seconds.
-  importAddress: GUID: 113d5d9603776374790657503b20dafc - Path: Assets/model/Feyloom/Resources/HDRP_Resources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 113d5d9603776374790657503b20dafc - Path: Assets/model/Feyloom/Resources/HDRP_Resources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 113d5d9603776374790657503b20dafc' -> (Import Result ID: '93200653212122ead99d6f4936c01223') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=56648808375c700f7879bca22d27037e DependenciesID=f84167d9ab1695927b8fdfaa425c1502 StaticDependenciesID=b9a35f9bf05aaeb0d2a55e51f61ef058 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.4958785Z
-  Time since last request: 0.0006389 seconds.
-  importAddress: GUID: 19682540d8a014522a319b1cf788aee2 - Path: Assets/Darth_Artisan/Free_Trees/Prefabs/Fir_Tree.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 19682540d8a014522a319b1cf788aee2 - Path: Assets/Darth_Artisan/Free_Trees/Prefabs/Fir_Tree.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-The file 'Assets/Darth_Artisan/Free_Trees/Prefabs/Fir_Tree.prefab' seems to have merge conflicts. Please open it in a text editor and fix the merge.
-UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
-UnityEngine.StackTraceUtility:ExtractStackTrace ()
-UnityEditor.AssetDatabase:GetDependencies (string,bool)
-UnityEditor.Search.AssetIndexer:IndexDependencies (int&,string&)
-UnityEditor.Search.AssetIndexer:IndexDocument (string,bool)
-UnityEditor.Search.SearchIndexArtifactImporter:OnImportAsset (UnityEditor.AssetImporters.AssetImportContext)
-UnityEditor.AssetImporters.ScriptedImporter:GenerateAssetData (UnityEditor.AssetImporters.AssetImportContext)
-
-[ line 0]
-
-Imported 'GUID: 19682540d8a014522a319b1cf788aee2' -> (Import Result ID: '4202dcc0906540efa1c264d49e8567cb') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6612c9830fbced5b763b3d13023f766d DependenciesID=7f3b9346ba44148f08ab8123c196d380 StaticDependenciesID=16f042417e0cd958c4bf3aa01926ee94 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.5339088Z
-  Time since last request: 0.000598 seconds.
-  importAddress: GUID: 9d7651f57343adf499ef0d35e7ef67eb - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Metall_SPECULAR.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 9d7651f57343adf499ef0d35e7ef67eb - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Metall_SPECULAR.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 9d7651f57343adf499ef0d35e7ef67eb' -> (Import Result ID: '6afa74f9ca00ddc298bc3418bfd3c0f0') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fe2d2171f7057d1c2583231e8d14d85c DependenciesID=7d3816e9cee833e5da708fd247f87ee0 StaticDependenciesID=b9a0ad5b7eba8b6e2c5cbd8430dc0250 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.573786Z
-  Time since last request: 0.0006961 seconds.
-  importAddress: GUID: 91c75439b3af4f7fbb6ebd185ca7e89e - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/HDRenderPipelineGlobalSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 91c75439b3af4f7fbb6ebd185ca7e89e - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/HDRenderPipelineGlobalSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 91c75439b3af4f7fbb6ebd185ca7e89e' -> (Import Result ID: '8620fe4201930644afa64d8bcdbda404') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=37f6fdada60c4697ed0aee10cfa2fc2f DependenciesID=5e5c9808816393dedccd0759e8742e1e StaticDependenciesID=b336ae85c138ee74853150a2afa841c6 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.6105373Z
-  Time since last request: 0.0005642 seconds.
-  importAddress: GUID: e32a985c29be48678f0e8b13fd2e4401 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Material/M_Wooden_Axe.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: e32a985c29be48678f0e8b13fd2e4401 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Material/M_Wooden_Axe.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: e32a985c29be48678f0e8b13fd2e4401' -> (Import Result ID: 'ceac7b4d81efcfa4022cd94e53408d38') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d8b1613ce2e1811bd664bc4daa80599e DependenciesID=530478c591e62f3574b5c3bb18c71b44 StaticDependenciesID=bd3edadc68e62239a3bbf4bafe6003bd 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 4
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.6695774Z
-  Time since last request: 0.0007141 seconds.
-  importAddress: GUID: 795744829352bce47b86ef44d1d8e660 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Wood_SPECULAR.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 795744829352bce47b86ef44d1d8e660 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Wood_SPECULAR.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 795744829352bce47b86ef44d1d8e660' -> (Import Result ID: 'dfb02ce501df871e663fd5ce15ce25f2') in 0.026 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=588c517ff201ae06ffaf17b17d08cda7 DependenciesID=9ded42801aeca607df9c30cf7a6e1aee StaticDependenciesID=be2870da37e3f6b7b0db66728630936b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.7349791Z
-  Time since last request: 0.0007485 seconds.
-  importAddress: GUID: bb85a9e6eda3b3b48aa7d59715e0967e - Path: Assets/Resources/KayKit/Mannequin_Medium.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: bb85a9e6eda3b3b48aa7d59715e0967e - Path: Assets/Resources/KayKit/Mannequin_Medium.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: bb85a9e6eda3b3b48aa7d59715e0967e' -> (Import Result ID: 'a75d90966789851519635d26b388268e') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6a936253af77b3e59bbf095bbdeb7c69 DependenciesID=107001a94b91c45d9652c1f09124ba49 StaticDependenciesID=0fe554307822862303654c8e19da386b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 74
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.7800378Z
-  Time since last request: 0.0006418 seconds.
-  importAddress: GUID: 4b4802b362894416814689b81d0e9be0 - Path: Assets/model/Feyloom/Wooden_Axe/Mesh/Stand.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 4b4802b362894416814689b81d0e9be0 - Path: Assets/model/Feyloom/Wooden_Axe/Mesh/Stand.fbx - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 4b4802b362894416814689b81d0e9be0' -> (Import Result ID: 'd113c8a91b134c1298b64f588caa3263') in 0.043 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=105c4cb9ce44bcdfe943aac83c118125 DependenciesID=d777cbe90dffb287d7c073a3c70d3c27 StaticDependenciesID=2925b738fdc7db53f1157e4528296aea 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 9
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.8504542Z
-  Time since last request: 0.0004769 seconds.
-  importAddress: GUID: 91c28596dbc7c6e4abc3e4b17db6b770 - Path: Assets/3D Models/Props/Weapons/Axe/Textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 91c28596dbc7c6e4abc3e4b17db6b770 - Path: Assets/3D Models/Props/Weapons/Axe/Textures - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 91c28596dbc7c6e4abc3e4b17db6b770' -> (Import Result ID: '2e6ef3573efadbec27b1334fbdbf42ef') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=75e7ed1fcd4964360caf097bf193e726 DependenciesID=fe4534c1cc775702ec4aafe80e269930 StaticDependenciesID=ae80711899c5c68e96d99f9baa957438 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.8834598Z
-  Time since last request: 0.0006674 seconds.
-  importAddress: GUID: 0aee8bc2cbd44c5dac90fbb34c47fde2 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Material/M_Stand.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 0aee8bc2cbd44c5dac90fbb34c47fde2 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Material/M_Stand.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 0aee8bc2cbd44c5dac90fbb34c47fde2' -> (Import Result ID: 'e38f990c6bf71be6e4c6eeb903bd747d') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c89682079710f01e38f23f265b343b5b DependenciesID=3104cdf1024b783f25da77c9dabd0094 StaticDependenciesID=3017871157af197facf9a3eea499121b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.9226424Z
-  Time since last request: 0.0007731 seconds.
-  importAddress: GUID: 7840097257bb4088b3f359fafed2f460 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Material/M_Stand.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 7840097257bb4088b3f359fafed2f460 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Material/M_Stand.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 7840097257bb4088b3f359fafed2f460' -> (Import Result ID: 'deb72c6e6cd37b86297a32f5cbe70244') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=03f45610eec60fe30d0312385408ae35 DependenciesID=8892f0f01bdd8e26e83c3ea43d79bbb9 StaticDependenciesID=b67fa853c87758776b087734fbac82a5 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:25.9616039Z
-  Time since last request: 0.0006873 seconds.
-  importAddress: GUID: e0a029d5848f44208ba9443848f72a04 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/Prefab/SM_Wooden_Axe.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: e0a029d5848f44208ba9443848f72a04 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/Prefab/SM_Wooden_Axe.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: e0a029d5848f44208ba9443848f72a04' -> (Import Result ID: '95f40f4b063856107cde309f4d675886') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3df4f33fce651f17ac5e246f0489ef3f DependenciesID=0bfa0d2f87c557598f118f9e108b7855 StaticDependenciesID=ba76f8152072b07369418c353dc64e87 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 14
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.007991Z
-  Time since last request: 0.0005144 seconds.
-  importAddress: GUID: 63b93065507145b194441b76f4bca58d - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Prefab/SM_Wooden_Axe.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 63b93065507145b194441b76f4bca58d - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Prefab/SM_Wooden_Axe.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 63b93065507145b194441b76f4bca58d' -> (Import Result ID: '57adc1733dec8ef790c05133d4c07f0b') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e7137cbdd4ba465464ffa72f5b01a8e1 DependenciesID=6ba12428aa01f51893391204c69d280d StaticDependenciesID=b726bf9920f3e3699ae6a1c8290be81e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 15
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.0423035Z
-  Time since last request: 0.000418 seconds.
-  importAddress: GUID: 701615ea76f189742b1bdf1a7fd9d92a - Path: Assets/Scenes/PlayerSkillTree.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 701615ea76f189742b1bdf1a7fd9d92a - Path: Assets/Scenes/PlayerSkillTree.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 701615ea76f189742b1bdf1a7fd9d92a' -> (Import Result ID: '1adbf7a52df1457df0e3a812a678e63b') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a143694d4494880ffabaae79636119f4 DependenciesID=0a8662221545f98b75a398e4ac628266 StaticDependenciesID=67b634f03b72269db6467e1bb4c90069 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.074934Z
-  Time since last request: 0.000669 seconds.
-  importAddress: GUID: df9f6241361845dda50ee7e71971d305 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/SkyBox.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: df9f6241361845dda50ee7e71971d305 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/SkyBox.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: df9f6241361845dda50ee7e71971d305' -> (Import Result ID: 'ecbc8b538efd2b7a28b9ff2441070607') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5cf939591df16138cdd14cde35d4fb38 DependenciesID=87407452fd7df029c2cbb185d15741c0 StaticDependenciesID=b9310d43e28b8db819a1a67b647e2da7 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.1097038Z
-  Time since last request: 0.0007666 seconds.
-  importAddress: GUID: b80c28557e0d4aa49ed45bb42832b598 - Path: Assets/model/Feyloom/Resources/Built-in_Resources/Shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: b80c28557e0d4aa49ed45bb42832b598 - Path: Assets/model/Feyloom/Resources/Built-in_Resources/Shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: b80c28557e0d4aa49ed45bb42832b598' -> (Import Result ID: '36b3f3ff6d903b7dcbfc140f54662c33') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b1829f0763396f25daaa482e17191906 DependenciesID=7375a5c1eb7f2adb56c26aa4c45c1a1d StaticDependenciesID=d7cdd40744526f46892121b4787bf660 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.1401237Z
-  Time since last request: 0.0006546 seconds.
-  importAddress: GUID: 5084da9177d2b9145813b7382da84794 - Path: Assets/3D Models/Props - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 5084da9177d2b9145813b7382da84794 - Path: Assets/3D Models/Props - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 5084da9177d2b9145813b7382da84794' -> (Import Result ID: 'a7c5894a80763c6b8034e2d992c830e6') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef7fdb9aa0f20c05905f52d774b6180c DependenciesID=44f48afe57a654ca71753f44887c8b97 StaticDependenciesID=a19602dc0de1836fb635c06bd5d494d3 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.1727683Z
-  Time since last request: 0.0007338 seconds.
-  importAddress: GUID: 8f7c67339f00b284da781ea803026542 - Path: Assets/LowpolyBakersHouse - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 8f7c67339f00b284da781ea803026542 - Path: Assets/LowpolyBakersHouse - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 8f7c67339f00b284da781ea803026542' -> (Import Result ID: '69745bce66a411deb69c806c710f0c51') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6e1c8c89fb901da700d85650403e4690 DependenciesID=75b92710c6a18035724054f68562255a StaticDependenciesID=45e9494ee67a6ddc096dbc5555b21e18 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.2047677Z
-  Time since last request: 0.0007957 seconds.
-  importAddress: GUID: e9f693669af91aa45ad615fc681ed29f - Path: Assets/TextMesh Pro/Shaders - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: e9f693669af91aa45ad615fc681ed29f - Path: Assets/TextMesh Pro/Shaders - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: e9f693669af91aa45ad615fc681ed29f' -> (Import Result ID: '8541ba4ec4ffb5c2c830a37e5c230d8c') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3b5546c02283151f01278d811a1e96fa DependenciesID=428ad118b19b557ef1e5f5c49432fb72 StaticDependenciesID=84d7ed11888875c1503e95fc9c53067b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.237057Z
-  Time since last request: 0.0006833 seconds.
-  importAddress: GUID: 67c04bc1b6ff4922b0ff03b43eacd290 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 67c04bc1b6ff4922b0ff03b43eacd290 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 67c04bc1b6ff4922b0ff03b43eacd290' -> (Import Result ID: '577529bdbcf37b1f6a7789373d8ad304') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f585fc4f4ab078b3b5667c44b038afda DependenciesID=c340c3cf090a8ed01aa573b13cc93ce8 StaticDependenciesID=afe9937d48976b922e617ec8afd500f7 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.2715161Z
-  Time since last request: 0.0006323 seconds.
-  importAddress: GUID: f31859dbadd854a4d9bc42fec08f4443 - Path: Assets/3D Models/Props/Weapons/Axe/Mesh/Axe.FBX - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: f31859dbadd854a4d9bc42fec08f4443 - Path: Assets/3D Models/Props/Weapons/Axe/Mesh/Axe.FBX - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-MaterialLocation.External is obsolete. External Material Location is no longer supported. (Assets/3D Models/Props/Weapons/Axe/Mesh/Axe.FBX)
-Imported 'GUID: f31859dbadd854a4d9bc42fec08f4443' -> (Import Result ID: 'e59ba1c9f71fd8ee24b0a1c1e55b37f5') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=17bb1087a9c3b49d503d4dcbef42c9b0 DependenciesID=77ba80c3ddddfeb255e778e1c1db34c2 StaticDependenciesID=4fa5b2687fecb2f392787d3373cb6628 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 14
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.3173877Z
-  Time since last request: 0.0006022 seconds.
-  importAddress: GUID: f54d1bd14bd3ca042bd867b519fee8cc - Path: Assets/TextMesh Pro - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: f54d1bd14bd3ca042bd867b519fee8cc - Path: Assets/TextMesh Pro - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: f54d1bd14bd3ca042bd867b519fee8cc' -> (Import Result ID: '3727a2f469ee21115a451c80a8a62c3c') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=17fa6a3e3c3a3ffd554d0948c8cad202 DependenciesID=869e37da398f0a16f5400818402e8aca StaticDependenciesID=531864a20cf5c91c3f01f74fc756604d 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.3560116Z
-  Time since last request: 0.0008479 seconds.
-  importAddress: GUID: 82ef5db76d1243f2816ca65b9566f3cd - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/Lighting Settings.lighting - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 82ef5db76d1243f2816ca65b9566f3cd - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/Lighting Settings.lighting - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-LightingSettings: switching bake backend from 2 to 1.
-Imported 'GUID: 82ef5db76d1243f2816ca65b9566f3cd' -> (Import Result ID: '162a9a2930eff5d4a5fb53b5917ca287') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=159760e90f1496a2832d6315d3e2e3fd DependenciesID=253b6c4236c653e3dc16af2303fb3c63 StaticDependenciesID=5279fe5cecd61fcea3c392b77d9f33f7 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.4144619Z
-  Time since last request: 0.0005339 seconds.
-  importAddress: GUID: f7073ed7510e8734ea3de71b1659f3a8 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Wood_DIFFUSE.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: f7073ed7510e8734ea3de71b1659f3a8 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Wood_DIFFUSE.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: f7073ed7510e8734ea3de71b1659f3a8' -> (Import Result ID: 'f114d0f8be9eef9d78df001699667afc') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=625291131f9344f9f26adeb74df6b635 DependenciesID=6c77daabcbe9e1a69359a55c6cf03963 StaticDependenciesID=d1e0152ab8dd4177d7361903f01261f4 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.4531285Z
-  Time since last request: 0.0008844 seconds.
-  importAddress: GUID: e40d7fe61ba8438ea8206c05675a5713 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Material/M_Wooden_Axe.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: e40d7fe61ba8438ea8206c05675a5713 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Material/M_Wooden_Axe.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: e40d7fe61ba8438ea8206c05675a5713' -> (Import Result ID: '6de1ae6aa9b9e76d588eae560737eb18') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0a9cabe6b8f45e373f24e27d9e8ff47b DependenciesID=aa04fb68bbab6bf971563903cd6ba5c2 StaticDependenciesID=c386d262fd0a92ad0a730783631656c2 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 4
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.4946587Z
-  Time since last request: 0.0003142 seconds.
-  importAddress: GUID: 4a5126d53c4a45b893df0ae347f54460 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 4a5126d53c4a45b893df0ae347f54460 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 4a5126d53c4a45b893df0ae347f54460' -> (Import Result ID: '258454284f4208c2e6d161980f542a99') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d1505490a25b8d212ca8626b38602d42 DependenciesID=5986431b718d10b82aeafbbe3984ded4 StaticDependenciesID=a899bc5decab346ebe97a43aeff9e784 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.5269171Z
-  Time since last request: 0.0006017 seconds.
-  importAddress: GUID: 9187e68d9a4b44ca8be47d2bd5187610 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Skybox.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 9187e68d9a4b44ca8be47d2bd5187610 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Skybox.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 9187e68d9a4b44ca8be47d2bd5187610' -> (Import Result ID: '83e24930656bacc4d4a98310710d3238') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9f6717eb6ad8dce4051785f5471e1073 DependenciesID=5358c8fe97dbc0349ea2e34615626b46 StaticDependenciesID=6ac3d32c545c90292032dcbae0477911 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.559143Z
-  Time since last request: 0.0005763 seconds.
-  importAddress: GUID: d8ba861b0d6e2ac4ea55b3c2ca21b95e - Path: Assets/URPDefaultResources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d8ba861b0d6e2ac4ea55b3c2ca21b95e - Path: Assets/URPDefaultResources - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d8ba861b0d6e2ac4ea55b3c2ca21b95e' -> (Import Result ID: 'a3dfa2ca8ec5b89faa38c0bf8204218a') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=40ca5554a3d776ed4e58c17521dec8a1 DependenciesID=08ccdc779cbfc2171c0237a45ecb44a4 StaticDependenciesID=6f276cf1bf360bb82c3426f48201dadc 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.5901172Z
-  Time since last request: 0.0006874 seconds.
-  importAddress: GUID: 8d8be48a6277441fbd25ab4d6f8f034d - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 8d8be48a6277441fbd25ab4d6f8f034d - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 8d8be48a6277441fbd25ab4d6f8f034d' -> (Import Result ID: 'a0ad7e6cc8ffce49e731425a1e82e255') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6a0c5dc09f97e4392572b005b138535 DependenciesID=fcab2f240b8a73d5e0f183e4732ff245 StaticDependenciesID=8a6032e438f55767f7b31fd258353ad1 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.6229517Z
-  Time since last request: 0.000734 seconds.
-  importAddress: GUID: 0be933345f4d4c07a4239517f28880de - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 0be933345f4d4c07a4239517f28880de - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 0be933345f4d4c07a4239517f28880de' -> (Import Result ID: 'b8b6a6830627728aad9b9e591f2e6e73') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=354768dc6b5bfb330c6d04313d17c1dc DependenciesID=19a54796771388fcdea5fde10cd3ffe8 StaticDependenciesID=688765333cdc716c2f80b8f7383d7046 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.6740425Z
-  Time since last request: 0.0213195 seconds.
-  importAddress: GUID: 028955d41e79a4e4695f4aad445137b9 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Metall_DIFFUSE.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 028955d41e79a4e4695f4aad445137b9 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Metall_DIFFUSE.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 028955d41e79a4e4695f4aad445137b9' -> (Import Result ID: '6b9ede7522a94c7523855a53819238d4') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c52f44d42ef394a6875975a06fb0fcda DependenciesID=a2b279ed8ba070dd356668a4a4c328c0 StaticDependenciesID=c5e51e6de62000a7ac0185553679ddb0 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.7085139Z
-  Time since last request: 0.0007148 seconds.
-  importAddress: GUID: d245a2a41598460b9e1043b3e9fc273c - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/Prefab/Stand.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: d245a2a41598460b9e1043b3e9fc273c - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/Prefab/Stand.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: d245a2a41598460b9e1043b3e9fc273c' -> (Import Result ID: 'c46443aeb68913e847efb23fcd7eeeff') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3434c824c297e697e08d93ef0d0822e7 DependenciesID=617d074a27d9a2c41094177b1cab28c9 StaticDependenciesID=646460ae0ab53d9453ccc70c33109a33 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 14
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.7459978Z
-  Time since last request: 0.0006427 seconds.
-  importAddress: GUID: 0dc0de93653245ad858e0cf94fdc8320 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Material - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 0dc0de93653245ad858e0cf94fdc8320 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/Built-in/Material - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 0dc0de93653245ad858e0cf94fdc8320' -> (Import Result ID: '30ad05778a2953f7bd3cb7277f1a8ba2') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c3fbebd142f3c4e011213a1e42f98b7a DependenciesID=ff03d0b23324f75bb345936d99628d9b StaticDependenciesID=46fdc5b42eb8e20efcfb3a6fcf69bd5f 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.7788393Z
-  Time since last request: 0.0007361 seconds.
-  importAddress: GUID: 9c4f3d64e5380c9418aac7b2a2ddae96 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Wood_AO.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 9c4f3d64e5380c9418aac7b2a2ddae96 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Wood_AO.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 9c4f3d64e5380c9418aac7b2a2ddae96' -> (Import Result ID: 'b14c6f179c2e52442f5b6ed6f6d60070') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b615b235c464422b7a5b18389cade184 DependenciesID=24269eb3787a4bb549d2578ae54c52df StaticDependenciesID=230cbacae636a8a937d69b68e2bb158a 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.8151508Z
-  Time since last request: 0.0008117 seconds.
-  importAddress: GUID: b335693ee4bf4b543ae67d62b97fafd2 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Metall_NORMAL.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: b335693ee4bf4b543ae67d62b97fafd2 - Path: Assets/3D Models/Props/Weapons/Axe/Textures/Metall_NORMAL.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: b335693ee4bf4b543ae67d62b97fafd2' -> (Import Result ID: 'cb8d86a3c017e6c25d881066c44c25b2') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c787a577945f897486cfac26b063f398 DependenciesID=b3ea0cf3bd31f2b4565d86a1bd2f56ba StaticDependenciesID=d5a89d3dd1cce235a1ec0796f02ebf4b 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.8571541Z
-  Time since last request: 0.0009125 seconds.
-  importAddress: GUID: 6782eb4762367ed4badae0f1e7f8f81d - Path: Assets/URPDefaultResources/DefaultRenderPipeline.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 6782eb4762367ed4badae0f1e7f8f81d - Path: Assets/URPDefaultResources/DefaultRenderPipeline.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 6782eb4762367ed4badae0f1e7f8f81d' -> (Import Result ID: '7fe21422910c1a3e25c4d88f0a42c529') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=621987108b699ef293b9eb53106acdf8 DependenciesID=2be7c6bb8ae9ae25881b16ac1d28e64f StaticDependenciesID=035a02ec104c7ee892ddd25cd8d71270 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.8992038Z
-  Time since last request: 0.0009459 seconds.
-  importAddress: GUID: f2136ccb437c1844c87143e3955a76aa - Path: Assets/2d pics/grass3.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: f2136ccb437c1844c87143e3955a76aa - Path: Assets/2d pics/grass3.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: f2136ccb437c1844c87143e3955a76aa' -> (Import Result ID: '7c42e213c52d2bb0ff464d6ea5f30bb3') in 0.017 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4c5717a6e816e21ebea2dc7f12d8c04d DependenciesID=8a73cbdb5fb4e524cda6ebaffcbba8fe StaticDependenciesID=af24ecaaba8ea83bd442bf53a2a5a8f6 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.9453336Z
-  Time since last request: 0.0005783 seconds.
-  importAddress: GUID: 18044d0b09874fbd876289d1e876e8e7 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 18044d0b09874fbd876289d1e876e8e7 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/Prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 18044d0b09874fbd876289d1e876e8e7' -> (Import Result ID: '141de439182baf6f65094a65c26305a1') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eb00c9704fad55ab9d3c1c90f11844db DependenciesID=658c20a557793c651a922d5d254f31ca StaticDependenciesID=2745d8e90dd1e6752f64f5a9718023ec 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:26.9774Z
-  Time since last request: 0.0009004 seconds.
-  importAddress: GUID: 91ed430ee5babdc4891a37b318a7a2fb - Path: Assets/2d pics/paneldark2ui.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 91ed430ee5babdc4891a37b318a7a2fb - Path: Assets/2d pics/paneldark2ui.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 91ed430ee5babdc4891a37b318a7a2fb' -> (Import Result ID: '1001f3320898711d7193fbcb29a457a1') in 0.282 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=756a8eb5588a7fb8f65836b65ee5ecfa DependenciesID=e1127d0934435c4baeed7b82d72df90b StaticDependenciesID=c8f0d4079ff7bce25b6a196aba323f7f 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:27.288945Z
-  Time since last request: 0.0007827 seconds.
-  importAddress: GUID: f2d1a74135047ae40a2e92e106bf117c - Path: Assets/3D Models/Props/Weapons/Axe/Example/Materials - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: f2d1a74135047ae40a2e92e106bf117c - Path: Assets/3D Models/Props/Weapons/Axe/Example/Materials - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: f2d1a74135047ae40a2e92e106bf117c' -> (Import Result ID: 'f75be773381edd8792a68168e3b2316c') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=19a9c8715d9d935afeace7b84394080a DependenciesID=3e8cc5bc69f0b23023d537d9e824a23b StaticDependenciesID=1b73c178e84fcdf621bd9d420b2b7b62 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:27.3224648Z
-  Time since last request: 0.0010782 seconds.
-  importAddress: GUID: 0178fcb869bafef4690d177d31d17db8 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 0178fcb869bafef4690d177d31d17db8 - Path: Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile-2-Pass.shader - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 0178fcb869bafef4690d177d31d17db8' -> (Import Result ID: '05e5a572608fb8b66839c5294db7a632') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b3c6fbce5f50e902888d190bc2bf34ef DependenciesID=c2f0fbff25e54b310fba3bfbcc4ec35f StaticDependenciesID=91662f986ce5ff93d73c8446d09ea6ad 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:27.3624566Z
-  Time since last request: 0.0007501 seconds.
-  importAddress: GUID: 02d8f68279652be439f4fea3bad1fa24 - Path: Assets/Scenes/main_game.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 02d8f68279652be439f4fea3bad1fa24 - Path: Assets/Scenes/main_game.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 02d8f68279652be439f4fea3bad1fa24' -> (Import Result ID: 'df2e47a643799b1e44d822139429c5d8') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b398928855d4fc2b575e97096f590961 DependenciesID=4305ecdd75dac5b6468e80a9323cc3e9 StaticDependenciesID=a33339c796268a7a1afe59a285c18e90 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:27.4136425Z
-  Time since last request: 0.0009199 seconds.
-  importAddress: GUID: 23feda8d289c1244d967302bfddb0698 - Path: Assets/2d pics/coin icon.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 23feda8d289c1244d967302bfddb0698 - Path: Assets/2d pics/coin icon.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 23feda8d289c1244d967302bfddb0698' -> (Import Result ID: 'be9d35f22eb7172c693fea3bee3f1ceb') in 0.132 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0b291c5a5ec0c151e3edb58231742c3e DependenciesID=6ec7542b31434a9f54e75ff1e7c8f151 StaticDependenciesID=38e6559726287938e641c609607286cc 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:27.580408Z
-  Time since last request: 0.0007637 seconds.
-  importAddress: GUID: 635f436accdefc34eb745c56e16a326f - Path: Assets/3D Models/Props/Weapons/Axe/Mesh/Materials/Metal.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 635f436accdefc34eb745c56e16a326f - Path: Assets/3D Models/Props/Weapons/Axe/Mesh/Materials/Metal.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 635f436accdefc34eb745c56e16a326f' -> (Import Result ID: '772a0199d3ec924dcad9597f939db5d5') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ea525bf9ca433bc401f049e6def74199 DependenciesID=b50085ec619ec3b0009e462ec2b502c4 StaticDependenciesID=bb0fc064fa9049407023de27244a67f0 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 6
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:27.6337284Z
-  Time since last request: 0.0009832 seconds.
-  importAddress: GUID: 17c35d682310730499e91da28f0929bb - Path: Assets/KayKit - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 17c35d682310730499e91da28f0929bb - Path: Assets/KayKit - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 17c35d682310730499e91da28f0929bb' -> (Import Result ID: '4b0a0ef61bcf7f75d1bc28af14b2f176') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=78872bbc24d72d6cad849f93b97b32e4 DependenciesID=e5d9ec188b01fa32ab3dc5d5403e51ea StaticDependenciesID=f416f284fbc84f7706cfe851b8338ff9 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:27.6950215Z
-  Time since last request: 0.0000566 seconds.
-  importAddress: GUID: 832aca675d360e1458c4fd1a192337bc - Path: Assets/3D Models/Props/Weapons/Axe/Mesh/Materials/Wood.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 832aca675d360e1458c4fd1a192337bc - Path: Assets/3D Models/Props/Weapons/Axe/Mesh/Materials/Wood.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 832aca675d360e1458c4fd1a192337bc' -> (Import Result ID: 'eff1162ef8e37e91d2de26bfdf7fc4d9') in 0.040 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5653afcf909be77b2371a68039cb74bc DependenciesID=3ecfd21e6807d885ecc5baef1578b2b7 StaticDependenciesID=a08254da03486e2f7bca4b007a910ea8 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 5
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:27.7672774Z
-  Time since last request: 0.000885 seconds.
-  importAddress: GUID: da073a3722494c1aa8d930940194085a - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/Sky and Fog Settings Profile.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: da073a3722494c1aa8d930940194085a - Path: Assets/model/Feyloom/Resources/HDRP_Resources/HDRPDefaultResources/Sky and Fog Settings Profile.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: da073a3722494c1aa8d930940194085a' -> (Import Result ID: '21eb1b57a3c3f74e6a99a7a692e9476b') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=93365dcdabb7ab45451f77b03fbce099 DependenciesID=14b514d166356ffdc725576365d85dbb StaticDependenciesID=c3c95a49d3683e7ca1a3eafbb80ddde5 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 4
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:27.8129747Z
-  Time since last request: 0.0005016 seconds.
-  importAddress: GUID: 1b92c0a3d23d4ccf807e80c9d0b04618 - Path: Assets/model/Feyloom/Resources/URP_Resources/URPDefaultResources/UniversalRenderPipelineGlobalSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 1b92c0a3d23d4ccf807e80c9d0b04618 - Path: Assets/model/Feyloom/Resources/URP_Resources/URPDefaultResources/UniversalRenderPipelineGlobalSettings.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 1b92c0a3d23d4ccf807e80c9d0b04618' -> (Import Result ID: '44e36eff8bba8f25ee990161850906c2') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e75df6815354c35ca5689e5fede75929 DependenciesID=728a0afa9e3d4883300b448e40f047ef StaticDependenciesID=7d159ff937f7c74744d549a3819a9fbf 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:27.8567485Z
-  Time since last request: 0.0008197 seconds.
-  importAddress: GUID: c41694e4ecdd7ab429d7cfde31d533ce - Path: Assets/3D Models/Props/Weapons/Axe/Example/Materials/FloorMaterial.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: c41694e4ecdd7ab429d7cfde31d533ce - Path: Assets/3D Models/Props/Weapons/Axe/Example/Materials/FloorMaterial.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: c41694e4ecdd7ab429d7cfde31d533ce' -> (Import Result ID: '693a64388118d448f5e1db0200ec9669') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d0c1fca21db33a8eef2a04ba0338708c DependenciesID=516fbf51cba92882b1ca5336d0befb5c StaticDependenciesID=e4d7e3f8d300c31bb674bbed87171729 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:27.8968281Z
-  Time since last request: 0.0007884 seconds.
-  importAddress: GUID: e50462f367fcbee47b3a1d5161d284a4 - Path: Assets/2d pics/Minecraft Grass Block Pixel Art.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: e50462f367fcbee47b3a1d5161d284a4 - Path: Assets/2d pics/Minecraft Grass Block Pixel Art.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: e50462f367fcbee47b3a1d5161d284a4' -> (Import Result ID: 'a7cd0071bcec0957ac3db12f272c2936') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=25255d4466c941c251f748886e7e01ac DependenciesID=447e47eb4b052a48d18784e79ce32450 StaticDependenciesID=ce2703660ae571e8a75beb60c94f544d 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:27.9414313Z
-  Time since last request: 0.001005 seconds.
-  importAddress: GUID: 669b4d08a69e7414494dcb6cdc158b99 - Path: Assets/3D Models/Props/Weapons/Axe/Mesh/Materials - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 669b4d08a69e7414494dcb6cdc158b99 - Path: Assets/3D Models/Props/Weapons/Axe/Mesh/Materials - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 669b4d08a69e7414494dcb6cdc158b99' -> (Import Result ID: '39e028210e61744f5d9dad36b7fa51e6') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=46070b8d275df9c21c4dca3f2bc432c8 DependenciesID=72a326b31e8a4a92bbcddcc4c895cb0b StaticDependenciesID=163357bd9e39ae76f1a7fb66fc308d1e 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:27.9720894Z
-  Time since last request: 0.0008199 seconds.
-  importAddress: GUID: a7739d2051e215a40a3d4f572faa270c - Path: Assets/3D Models/Props/Weapons/Axe/Mesh - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: a7739d2051e215a40a3d4f572faa270c - Path: Assets/3D Models/Props/Weapons/Axe/Mesh - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: a7739d2051e215a40a3d4f572faa270c' -> (Import Result ID: '33da94d38cd02ffdce1e550e2e527bb0') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=30cc57a8379c4c626259b3224ad59ef4 DependenciesID=8ac5974d029cb3a2650d89369057a958 StaticDependenciesID=b09bc1fb3ce210ac1e5ba17968740862 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:28.0061496Z
-  Time since last request: 0.0007352 seconds.
-  importAddress: GUID: 02faffc0488beeb46929f1128313babb - Path: Assets/2d pics/Grass block.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 02faffc0488beeb46929f1128313babb - Path: Assets/2d pics/Grass block.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 02faffc0488beeb46929f1128313babb' -> (Import Result ID: '4067b1ea781e827c4bac6f45329aea00') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c5d3e07ff1e2bbc295418fe003028117 DependenciesID=8745ad3ba250b5776e6ba610a623d9f8 StaticDependenciesID=3097295b5111d8e13770e13f76f628a6 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 3
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:28.048558Z
-  Time since last request: 0.0006369 seconds.
-  importAddress: GUID: b61b5b39d1ac476e93044724e6660596 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/HDRP.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: b61b5b39d1ac476e93044724e6660596 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/HDRP/HDRP.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: b61b5b39d1ac476e93044724e6660596' -> (Import Result ID: '0bab2f903ef459527305d531f88f7605') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=186f7c33bec9dc077e1f020a18fded0e DependenciesID=aacc2ae0d9e9496699f9319919d7d0ba StaticDependenciesID=4cd730a36d74966e5deb7785ec4113e2 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:28.08231Z
-  Time since last request: 0.00099 seconds.
-  importAddress: GUID: 50848a30e75a5ba4993f648541a39f88 - Path: Assets/3D Models/Props/Weapons/Axe/Example/Prefabs/ShowRoom.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 50848a30e75a5ba4993f648541a39f88 - Path: Assets/3D Models/Props/Weapons/Axe/Example/Prefabs/ShowRoom.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 50848a30e75a5ba4993f648541a39f88' -> (Import Result ID: '6fb24f242e5011e39798b5d1de752b05') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cee786a6ecf75a199f2d31de1198bb90 DependenciesID=9b584b92e296a4b8b0c3cbc48b3da8cc StaticDependenciesID=87639c8c0787b4b983c553ff7f7aa9e2 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 62
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:28.1395845Z
-  Time since last request: 0.0003991 seconds.
-  importAddress: GUID: e6ac42fa9ef44c4ba7ea33ce1f294732 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/Shaders/Base Shader HDRP.shadergraph - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: e6ac42fa9ef44c4ba7ea33ce1f294732 - Path: Assets/model/Feyloom/Resources/HDRP_Resources/Shaders/Base Shader HDRP.shadergraph - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: e6ac42fa9ef44c4ba7ea33ce1f294732' -> (Import Result ID: '173a12174e244c037d2b1925b7dbe7d1') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=cc92d7ce7f3a4433f7cb74f279771517 DependenciesID=e201943addf74c68ae84e6652a80f098 StaticDependenciesID=4aafa63cc50b1f51c8647cff3ebc8fea 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 4
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:28.1797955Z
-  Time since last request: 0.0006528 seconds.
-  importAddress: GUID: 1f9bcdf4941f03d499d955675a9dbac7 - Path: Assets/2d pics/forest.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 1f9bcdf4941f03d499d955675a9dbac7 - Path: Assets/2d pics/forest.jpg - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 1f9bcdf4941f03d499d955675a9dbac7' -> (Import Result ID: '52dbe885131e39d491ccb8f64dadfd94') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a03427a1715234305d22ce2638e4292e DependenciesID=417f52820cc5f59ddaa09736235fe883 StaticDependenciesID=8831bf2d46e802f26432f007d4fcaa11 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:28.2215931Z
-  Time since last request: 0.0010437 seconds.
-  importAddress: GUID: 48440327ac6241f0993081ede88557a1 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/Material/M_Stand.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: 48440327ac6241f0993081ede88557a1 - Path: Assets/model/Feyloom/Wooden_Axe/Renders/URP/Material/M_Stand.mat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: 48440327ac6241f0993081ede88557a1' -> (Import Result ID: 'dfdb48892c663b917f7dce771fc595b3') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=892cc4e5f2d470f0855fa12810fe24c1 DependenciesID=6d83cd4e33c435fbba9adad1177f1e89 StaticDependenciesID=4279e980ea08123f3673545353dfa4c1 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 2
-========================================================================
-Received Import Request.
-  Time of request: 2026-12-19T09:28:28.2584617Z
-  Time since last request: 0.0008346 seconds.
-  importAddress: GUID: c18dcdaab990a904cab2d87119975415 - Path: Assets/3D Models/Props/Weapons/Axe/README.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
-Importing 'GUID: c18dcdaab990a904cab2d87119975415 - Path: Assets/3D Models/Props/Weapons/Axe/README.md - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
-Imported 'GUID: c18dcdaab990a904cab2d87119975415' -> (Import Result ID: 'ac2b22ebf7197b832eea6f21f16c562f') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c728bbd9b7ac16505b8920e82d26bde9 DependenciesID=cf35f3a8697ec0150473bb28756bb9fb StaticDependenciesID=59fa434b26a96186cfedec7f9b8b9d75 
-Number of updated asset objects reloaded before import = 0
-Number of asset objects unloaded after import = 1
+Prepare: number of updated asset objects reloaded= 0

@@ -1,30 +1,22 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-deuk" at "2026-12-19T09:28:23.9535306Z"
 Built from '6000.6/staging' branch; Version is '6000.6.3f1 (45d8eee7de74) revision 4577518'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26300) Core' Language: 'zh' Physical Memory: 15791 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-12-18T15:52:51Z
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-deuk" at "2026-12-18T15:52:51.9619401Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 16476, path: "C:/Program Files/Unity/Hub/Editor/6000.4.11f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
-[Licensing::Module] LicensingClient has failed validation; ignoring
-[Licensing::Client] Error: HandshakeResponse reported an error:
-	ResponseCode: 505
-	ResponseStatus: Unsupported protocol version '1.18.3'.
-[Licensing::Module] Error: Failed to handshake to channel: "LicenseClient-deuk"
-[Licensing::IpcConnector] LicenseClient-deuk channel disconnected successfully.
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-deuk-6000.6.3" at "2026-12-18T15:52:52.1015648Z"
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 12412, path: "C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/Resources/Licensing/Client/Unity.Licensing.Client.exe")
+Date: 2026-12-19T09:28:23Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 1776, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
-  Version:                 1.18.3+d7ffd15
-  Session Id:              6ef0610f15ea4c6e8c07a16971e792cb
-  Correlation Id:          1c572dcbf0c23b1159938a7213ccfb53
-  External correlation Id: 3876041998487529579
+  Version:                 1.19.0+4cc3dda
+  Session Id:              00a36d7463bf4842a6257576bd8b4fe9
+  Correlation Id:          8a9fc4f4492f824147983f46c631c440
+  External correlation Id: 177982496512256835
   Machine Id:              WE8g4XzBHJJmEpjuncl2O8v4hnw=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-deuk-6000.6.3" (connect: 0.00s, validation: 0.00s, handshake: 0.03s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-deuk-6000.6.3-notifications" at "2026-12-18T15:52:52.1338238Z"
-[Licensing::Module] Licensing Background thread has ended after 0.18s
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-deuk" (connect: 0.00s, validation: 0.00s, handshake: 0.10s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-deuk-notifications" at "2026-12-19T09:28:24.0591392Z"
+[Licensing::Module] Licensing Background thread has ended after 0.11s
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Unity.exe
@@ -32,15 +24,15 @@ C:\Program Files\Unity\Hub\Editor\6000.6.3f1\Editor\Unity.exe
 -batchMode
 -noUpm
 -name
-AssetImportWorkerHW10
+AssetImportWorkerHW2
 -projectPath
 C:/deuk66/unity/tree idle final1/tree idle1013
 -logFile
-Logs/AssetImportWorkerHW10.log
+Logs/AssetImportWorkerHW2.log
 -srvPort
-55421
+60199
 -parentPid
-17944
+18392
 -analyticsCloudUserId
 33264375220629
 -analyticsCloudProjectId
@@ -104,16 +96,16 @@ C:/deuk66/unity/tree idle final1/tree idle1013
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [11848]  Target information:
+Player connection [17484]  Target information:
 
-Player connection [11848]  * "[IP] 192.168.0.11 [Port] 0 [Flags] 2 [Guid] 4267049200 [EditorId] 4267049200 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [17484]  * "[IP] 192.168.0.11 [Port] 0 [Flags] 2 [Guid] 770298700 [EditorId] 770298700 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [11848]  * "[IP] 26.90.222.27 [Port] 0 [Flags] 2 [Guid] 4267049200 [EditorId] 4267049200 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [17484]  * "[IP] 26.90.222.27 [Port] 0 [Flags] 2 [Guid] 770298700 [EditorId] 770298700 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [11848]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 4267049200 [EditorId] 4267049200 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [17484]  * "[IP] 172.16.0.2 [Port] 0 [Flags] 2 [Guid] 770298700 [EditorId] 770298700 [Version] 1048832 [Id] WindowsEditor(7,desktop-deuk) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [11848] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [11848] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [17484] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [17484] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 7
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -128,7 +120,7 @@ Initialising UDS system complete:
   - Hashmap size: 4194304
   - Service connected: true
   - Service working directory: Library/DataStore/
-Refreshing native plugins compatible for Editor in 23.92 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 10.11 ms, found 5 plugins.
 [Physics::Module] Selected backend (deferred post-plugins).
 [Physics::Module] Name: PhysX
 [Physics::Module] Id: 0xf2b8ea05
@@ -155,12 +147,12 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56572
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56156
 CodeReloadManager initialized
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.3f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
-Registered in 0.002870 seconds.
+Registered in 0.004882 seconds.
 Native extension for WindowsStandalone target not found
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
@@ -168,22 +160,24 @@ Package Manager log level set to [2]
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  1.149 seconds
-Domain Reload Profiling: 1956ms
-	BeginReloadAssembly (191ms)
-	RebuildCommonClasses (7ms)
-	RebuildNativeTypeToScriptingClass (26ms)
-	initialDomainReloadingComplete (113ms)
-	LoadAllAssembliesAndSetupDomain (469ms)
-		LoadAssemblies (185ms)
-		TypeCache.Refresh (326ms)
-			TypeCache.ScanAssembly (306ms)
+- Finished resetting the current domain, in  1.052 seconds
+Domain Reload Profiling: 2019ms
+	BeginReloadAssembly (242ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (28ms)
+	initialDomainReloadingComplete (134ms)
+	LoadAllAssembliesAndSetupDomain (552ms)
+		LoadAssemblies (235ms)
+		TypeCache.Refresh (377ms)
+			TypeCache.ScanAssembly (352ms)
 		AnalyzeDomain (1ms)
-	FinalizeReload (1150ms)
+	FinalizeReload (1055ms)
 		SetupLoadedEditorAssemblies (0ms)
-			BeforeProcessingInitializeOnLoad (151ms)
-			ProcessInitializeOnLoadAttributes (125ms)
-			ProcessInitializeOnLoadMethodAttributes (738ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (180ms)
+			ProcessInitializeOnLoadAttributes (161ms)
+			ProcessInitializeOnLoadMethodAttributes (519ms)
 Initializing Unity extensions:
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
@@ -198,49 +192,60 @@ Begin MonoManager ReloadAssembly
 Symbol file LoadedFromMemory is not a mono symbol file
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 7.62 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 3.40 ms, found 5 plugins.
 Native extension for WindowsStandalone target not found
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
-Refreshing native plugins compatible for Editor in 3.77 ms, found 5 plugins.
+Refreshing native plugins compatible for Editor in 4.27 ms, found 5 plugins.
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in 11.348 seconds
-Domain Reload Profiling: 13256ms
-	BeginReloadAssembly (299ms)
-		DisableScriptedObjects (12ms)
-		CreateAndSetChildDomain (40ms)
-	RebuildCommonClasses (12ms)
-	RebuildNativeTypeToScriptingClass (25ms)
-	initialDomainReloadingComplete (146ms)
-	LoadAllAssembliesAndSetupDomain (1422ms)
-		LoadAssemblies (784ms)
-		TypeCache.Refresh (398ms)
-			TypeCache.ScanAssembly (369ms)
-		AnalyzeDomain (154ms)
-			BuildScriptInfoCaches (140ms)
-			ResolveRequiredComponents (8ms)
-	FinalizeReload (11351ms)
+- Finished resetting the current domain, in  1.364 seconds
+Domain Reload Profiling: 3156ms
+	BeginReloadAssembly (321ms)
+		DisableScriptedObjects (14ms)
+		CreateAndSetChildDomain (47ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (26ms)
+	initialDomainReloadingComplete (170ms)
+	LoadAllAssembliesAndSetupDomain (1260ms)
+		LoadAssemblies (648ms)
+		TypeCache.Refresh (402ms)
+			TypeCache.ScanAssembly (374ms)
+		AnalyzeDomain (135ms)
+			BuildScriptInfoCaches (126ms)
+			ResolveRequiredComponents (7ms)
+	FinalizeReload (1365ms)
 		SetupLoadedEditorAssemblies (0ms)
 			LogAssemblyErrors (3ms)
-			BeforeProcessingInitializeOnLoad (161ms)
-			ProcessInitializeOnLoadAttributes (10431ms)
-			ProcessInitializeOnLoadMethodAttributes (222ms)
-			AfterProcessingInitializeOnLoad (16ms)
-			EditorAssembliesLoaded (4ms)
-		AwakeInstancesAfterBackupRestoration (17ms)
+			BeforeProcessingInitializeOnLoad (170ms)
+			ProcessInitializeOnLoadAttributes (545ms)
+			ProcessInitializeOnLoadMethodAttributes (159ms)
+			AfterProcessingInitializeOnLoad (12ms)
+		AwakeInstancesAfterBackupRestoration (11ms)
 AcceleratorClientConnectionCallback - disconnected - :0
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
-Refreshing native plugins compatible for Editor in 4.12 ms, found 5 plugins.
-Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 7883 unused Assets / (6.1 MB). Loaded Objects now: 8864.
-Memory consumption went from 412.7 MB to 406.6 MB.
-Total: 17.233600 ms (FindLiveObjects: 1.507300 ms CreateObjectMapping: 1.824500 ms MarkObjects: 10.107600 ms  DeleteObjects: 3.414600 ms)
+Shader 'TextMeshPro/Distance Field - SpaceWarp': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Shader 'TextMeshPro/Distance Field SSD - SpaceWarp': fallback shader 'TextMeshPro/Mobile/Distance Field' not found
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 4.57 ms, found 5 plugins.
+Unloading 29 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7890 unused Assets / (7.5 MB). Loaded Objects now: 8849.
+Memory consumption went from 413.0 MB to 405.5 MB.
+Total: 14.159700 ms (FindLiveObjects: 1.347700 ms CreateObjectMapping: 0.776400 ms MarkObjects: 8.343000 ms  DeleteObjects: 3.255700 ms)
 
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 5.88 ms, found 5 plugins.
+Unloading 29 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 29 unused Assets / (3.3 MB). Loaded Objects now: 8849.
+Memory consumption went from 404.4 MB to 401.1 MB.
+Total: 17.544600 ms (FindLiveObjects: 1.433400 ms CreateObjectMapping: 1.021400 ms MarkObjects: 13.090500 ms  DeleteObjects: 1.568900 ms)
+
+Prepare: number of updated asset objects reloaded= 0
 Editor requested this worker to shutdown with reason: Editor is closing down
 AcceleratorClientConnectionCallback - disconnected - :0
 AssetImportWorker is now disconnected from the server
