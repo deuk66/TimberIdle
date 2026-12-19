@@ -124,3 +124,9 @@ git diff -- Assets/PlayerManger.cs Assets/GameManager2.cs Assets/PlayerUpgrades.
 - tracking：HEAD 與遠端追蹤點一致。
 - 目前已知非本任務變更：`Logs/` 內有修改及未追蹤檔案；計畫執行前不得提交這些檔案。
 - 完整計畫與接手紀錄目前均為未追蹤檔案；本輪先補入逐步執行規則並建立第一個計畫文件提交。
+
+## 最新提交與進度
+
+- 計畫規則提交：`d3e8e9f`（`docs: add Axing Stick implementation plan and handoff`）
+- 已完成：工作流規則已寫入完整計畫與接手紀錄；分支與 remote tracking 已確認一致。
+- 下一步：執行 Phase 1 的資產與工作目錄基線檢查，只讀比對 Axing Prefab、Controller、clip 與 nested Axe GUID，不修改資產或場景。

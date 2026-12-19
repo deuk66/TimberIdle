@@ -52,3 +52,12 @@
 - 動畫以 Prefab 自帶 Animator Controller 為唯一權威，不同時並行 PlayableGraph 和 Animator Controller。
 - 暫不決定兩份候選 Prefab 的正式來源，先確認巢狀 `Axe_v1` GUID 是否存在、是否必須保留手持斧頭，再選定；不能因 Resources 路徑方便就忽略其缺少斧頭的差異。
 - 目前動畫 Controller/clip 已有前一輪工作區修改；執行計畫前必須先以 Git diff 確認並保留，不可重置或覆寫使用者同檔修改。
+
+**Progress**
+
+- `[completed]` 已建立完整計畫與接手紀錄。
+- `[completed]` 已確認目前分支為 `LLM_version`，local/remote 均為 `d8f53853b160`。
+- `[completed]` 已建立規則提交 `d3e8e9f`。
+- `[pending]` Phase 1 資產與工作目錄基線檢查。
+- `[pending]` Phase 2 `PlayerManger` 最小替換。
+- `[pending]` Phase 3 編譯與 Play Mode 驗證。
