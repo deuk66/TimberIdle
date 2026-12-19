@@ -169,8 +169,9 @@ git diff -- Assets/PlayerManger.cs Assets/GameManager2.cs Assets/PlayerUpgrades.
 - 已退出 Play Mode，GameScene 未 dirty，Editor auto tick 已恢復關閉。
 - 待驗證：解鎖世界與額外玩家複製後的斧頭可見性、砍樹動畫切換與最終樹／斧頭位移。
 
-## 最新提交
+## Axe 材質修正
 
-- `f804b05` `fix: visible axe`
-- `da08ddb` `fix: axe materials`
-- 下一步：驗證解鎖世界與額外玩家複製後的斧頭；若斧頭方向／手持位置異常，再調整 Axe local transform，不改玩家根位移。
+- 根因：匯入的 Wood/Metal 材質使用 2D Sprite-Lit-Default shader，Wood 顏色仍為灰色預設。
+- 已修正為 URP Lit；Wood 為棕色，Metal 為銀灰金屬。
+- Runtime 已讀到實際材質：Wood `RGBA(0.380, 0.160, 0.055, 1)`、Metal `RGBA(0.580, 0.580, 0.600, 1)`。
+- 下一步：確認點擊斧頭時的 warning 內容；若仍有 Unity Missing Prefab／legacy asset warning，再提供完整 Console 訊息。
