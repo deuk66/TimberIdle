@@ -1,0 +1,126 @@
+# Axing Stick 接手紀錄
+
+## 用途
+
+當上下文不足或開啟新視窗時，先讀本檔案，再讀完整計畫：`.github/plans/LLM-version-axing-stick-player.md`。
+
+## 任務目標
+
+在分支 `LLM_version` 中，保留 `PlayerManger` 作為遊戲邏輯根，將 Axing Stick 作為視覺子物件接入；移除或停用 KayKit 的模型建立與 PlayableGraph，改用 Axing Prefab 自帶的 Animator Controller，但維持 Animator Root Motion 關閉。
+
+## 回合已知狀態
+
+- 專案：`c:\deuk66\unity\tree idle final1\tree idle1013`
+- GitHub repository：`deuk66/TimberIdle`
+- 工作分支：`LLM_version`
+- default branch：`main`
+- 已知 HEAD／remote tracking：先前查到均為 `5a3207823564226a1df46f29a8f59c7137bb3f1a`；新視窗開始前必須重新確認。
+- Unity：`6000.6.3f1`
+- Unity Pipeline：已知可用，但新視窗開始前應重新確認連線與參數。
+- 本次建立計畫前，最新直接查到的工作目錄狀態主要是 `Logs/` 的匯入工作紀錄變更；相關資產與場景狀態仍須重新取得最新 diff，不可假設仍相同。
+
+## 已完成
+
+- 確認 GitHub repository 與分支方向。
+- 查到並記錄現有玩家架構、Axing 候選資產和 Animator 狀況。
+- 調整過 Axing Controller 的若干動畫轉場；調整過 `Idle.anim`、`Run.anim` 與砍樹 FBX clip 的根方向／位移設定。
+- 建立完整分階段實作計畫。
+- 尚未修改 `PlayerManger.cs` 或把 Axing 接入正式玩家流程。
+
+## 尚未決定／尚未完成
+
+- 正式使用哪一份 Axing Prefab。
+- 巢狀 source GUID `58ff9614239dedc40bfb5eecc596d16f` 是否仍存在且可解析。
+- `PlayerManger` 的最小修改範圍與精確 Prefab 欄位綁定方式。
+- 是否需要修改場景來序列化 Prefab 引用。
+- Play Mode 行為測試尚未完成。
+
+## 開新視窗後的第一步
+
+不要先改檔案。依序執行以下唯讀基線：
+
+```powershell
+git status --short --branch --untracked-files=all
+git diff --stat
+git diff -- Assets/PlayerManger.cs Assets/GameManager2.cs Assets/PlayerUpgrades.cs Assets/model Assets/Resources/StickModel Assets/Scenes/menu.unity Assets/Scenes/GameScene.unity
+```
+
+然後確認：
+
+1. 目前分支仍是 `LLM_version`。
+2. 是否已有尚未完成的使用者修改。
+3. `menu.unity` 是否為 dirty 或有 Axing 實例差異。
+4. Axing Controller、clip、Prefab 是否在工作目錄中已有變更。
+5. 工作目錄的使用者修改與本任務修改是否有重疊。
+
+只有基線確認無誤後才進入完整計畫的 Phase 1。
+
+## 修改限制
+
+- 不切換、合併、fetch、pull、commit 或 push 到 `main`。
+- 不重置、checkout、stash 或覆寫任何既有修改。
+- 不保存或丟棄 `menu.unity`，除非使用者明確要求處理該場景。
+- 不以角色 Prefab 替代 `PlayerManger` 邏輯根。
+- 不同時讓 KayKit PlayableGraph 與 Axing Animator Controller 控制角色。
+- 不使用會寫入或儲存 Prefab 的工具／命令來做唯讀檢查。
+- Animator Root Motion 維持關閉。
+- 不在尚未確認 Prefab 可解析前選定正式 Prefab。
+
+## 第一個實作目標
+
+完整計畫的 Phase 1，優先完成：
+
+1. 再確認 Git 基線。
+2. 唯讀比對 Axing 相關 Prefab、Controller 和 nested Axe GUID。
+3. 確認最小替換位置與正式候選 Prefab。
+4. 取得使用者確認後才開始修改 `PlayerManger.cs`。
+
+## 執行與提交規則
+
+每完成一個小階段，必須依序：
+
+1. 儲存本階段修改的檔案。
+2. 更新完整計畫中的階段狀態。
+3. 更新本接手紀錄的 HEAD、已完成／未完成項目、驗證與下一步。
+4. 檢查相關 Git diff/status。
+5. 只提交本階段有意義且已驗證的目標檔案。
+6. 在 `LLM_version` 建立 Git commit；不得自行 push。
+
+若環境或驗證失敗，只提交可確認無誤的文件／紀錄，並在接手紀錄明確寫下阻擋與下一步。不要提交已知會破壞編譯或混入無關使用者變更的內容。
+
+## 相關檔案
+
+- `.github/plans/LLM-version-axing-stick-player.md`：完整計畫。
+- `Assets/PlayerManger.cs`：邏輯根、移動、砍樹、視覺建立與動畫控制。
+- `Assets/GameManager2.cs`：多世界玩家複製。
+- `Assets/PlayerUpgrades.cs`：額外玩家複製。
+- `Assets/model/axing_stick 2 1.prefab`：候選 model Prefab。
+- `Assets/Resources/StickModel/axing_stick 2.prefab`：候選 Resources Prefab。
+- `Assets/model/stickanimation.controller`：已調整的候選 Controller。
+- `Assets/model/Idle.anim`：Idle clip。
+- `Assets/model/Run.anim`：Run clip。
+- `Assets/model/axe_clip.fbx.meta`：砍樹 clip匯入設定。
+- `Assets/Scenes/menu.unity`：使用者已有 Axing 相關場景變更，需保護。
+- `Assets/Scenes/GameScene.unity`：正式玩家／場景綁定候選位置。
+
+## 更新規則
+
+每完成一個階段，應立即更新本檔案，至少記錄：
+
+- 已完成的事。
+- 已修改的檔案。
+- Git diff 摘要。
+- 編譯或 Play Mode 結果。
+- 下一個可直接執行的動作。
+- 任何阻擋／未解風險。
+
+不要在此檔案只寫「進度良好」，要寫可讓下一個視窗直接繼續的事實與下一步。
+
+## 最新基線
+
+- 分支：`LLM_version`
+- local HEAD：`d8f53853b160`
+- `origin/LLM_version`：`d8f53853b160`
+- tracking：HEAD 與遠端追蹤點一致。
+- 目前已知非本任務變更：`Logs/` 內有修改及未追蹤檔案；計畫執行前不得提交這些檔案。
+- 完整計畫與接手紀錄目前均為未追蹤檔案；本輪先補入逐步執行規則並建立第一個計畫文件提交。
