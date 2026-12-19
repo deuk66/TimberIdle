@@ -168,3 +168,9 @@ git diff -- Assets/PlayerManger.cs Assets/GameManager2.cs Assets/PlayerUpgrades.
 - Unity 重新編譯成功；冷啟動 GameScene 驗證 `Player_World1_1` 已有 1 個 `Axe_v1_Visible`，Missing Prefab 計數為 0。
 - 已退出 Play Mode，GameScene 未 dirty，Editor auto tick 已恢復關閉。
 - 待驗證：解鎖世界與額外玩家複製後的斧頭可見性、砍樹動畫切換與最終樹／斧頭位移。
+
+## 最新提交
+
+- `f804b05` `fix: visible axe`
+- `da08ddb` `fix: axe materials`
+- 下一步：驗證解鎖世界與額外玩家複製後的斧頭；若斧頭方向／手持位置異常，再調整 Axe local transform，不改玩家根位移。
