@@ -150,3 +150,12 @@ git diff -- Assets/PlayerManger.cs Assets/GameManager2.cs Assets/PlayerUpgrades.
 - 編譯驗證：Unity Pipeline `script recompile --wait` 成功，`compilationFailed=false`，沒有編譯錯誤。
 - 尚未驗證：Player Prefab 是否自動複製 Axing 子物件、多世界與額外玩家複製、Play Mode 動畫與位移。
 - 下一步：先驗證場景內現有玩家是否已自動取得 Axing 子物件，再檢查多世界／額外玩家複製與場景保存狀態。
+
+## Runtime 驗證結果
+
+- 已退出 menu scene，正式開啟 `Assets/Scenes/GameScene.unity`，`isDirty=false`。
+- Play Mode 已結束，Editor auto tick 已恢復為 false，`GameScene` 仍為未 dirty。
+- GameScene Runtime 中共找到 4 位 `PlayerManger`。
+- `Player_World1_1` 已找到 1 個 `AxingStickCharacter`、1 個 Animator，`applyRootMotion=false`，當前 `status=1`（Run）。
+- 尚需逐一確認剩餘複製玩家的 Axing數量；目前已確認腳本可返回 4 位玩家，但這輪 Console 日誌需完整抽取剩餘記錄。
+- 無法將場景驗證視為完整完成前，不新增場景 Prefab 序列化欄位綁定。

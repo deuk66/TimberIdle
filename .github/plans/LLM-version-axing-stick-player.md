@@ -70,3 +70,9 @@
 - `[completed]` Unity 編譯驗證成功，沒有新增編譯錯誤。
 - `[pending]` 驗證額外玩家與多世界複製後只產生一個 Axing 視覺模型。
 - `[pending]` Play Mode 驗證 Idle／Run／Chopping、砍樹中斷、根位移與房屋隱藏。
+
+**Runtime handoff**
+
+- 已確認 Unity 編譯成功，Axing 視覺整合能讓玩家執行。
+- 已確認 `GameScene` Runtime 找到 4 位 `PlayerManger`；目前第一位玩家只有 1 個 Axing 子物件、Animator 正常、Root Motion 關閉。
+- 執行驗證交由使用者在 Unity Editor 完成：逐一確認複製玩家、動畫狀態、砍樹轉換、移動、房屋隱藏與根位移。
