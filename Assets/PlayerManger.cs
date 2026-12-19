@@ -1,8 +1,6 @@
 using System.Collections.Generic;
-using UnityEngine.Animations;
 using UnityEngine;
 using UnityEngine.InputSystem;
-using UnityEngine.Playables;
 
 public class PlayerManger : MonoBehaviour
 {
@@ -18,6 +16,10 @@ public class PlayerManger : MonoBehaviour
     [SerializeField] private float headRadius = 0.24f;
     [SerializeField] private Color bodyColor = new Color(0.86f, 0.32f, 0.12f);
     [SerializeField] private Color headColor = new Color(0.96f, 0.78f, 0.55f);
+    [SerializeField] private GameObject axingStickPrefab;
+    [SerializeField] private Vector3 axingLocalPosition = Vector3.zero;
+    [SerializeField] private Vector3 axingLocalEulerAngles = Vector3.zero;
+    [SerializeField] private Vector3 axingLocalScale = Vector3.one;
 
     private GameManager gameManager;
     private TreeManager treeManager;
@@ -38,8 +40,7 @@ public class PlayerManger : MonoBehaviour
     private int carriedWood;
     private float carryCapacityMultiplier = 1f;
     private float moveSpeedMultiplier = 1f;
-    private PlayableGraph characterAnimationGraph;
-    private AnimationMixerPlayable characterAnimationMixer;
+    private Animator characterAnimator;
     private float idleAnimationWeight = 1f;
     private float walkingAnimationWeight;
     private float choppingAnimationWeight;
@@ -183,10 +184,6 @@ public class PlayerManger : MonoBehaviour
         if (storageManager != null)
         {
             storageManager.UnregisterPlayer(this);
-        }
-        if (characterAnimationGraph.IsValid())
-        {
-            characterAnimationGraph.Destroy();
         }
     }
 
@@ -668,36 +665,57 @@ public class PlayerManger : MonoBehaviour
 
     private void CreatePlayerModel()
     {
-        Transform character = transform.Find("KayKitCharacter");
-        if (character == null)
+        Transform axing = transform.Find("AxingStickCharacter");
+        if (axing == null)
         {
-            GameObject characterPrefab = Resources.Load<GameObject>("KayKit/Mannequin_Medium");
-            if (characterPrefab != null)
+            GameObject prefab = axingStickPrefab;
+            if (prefab == null)
             {
-                GameObject characterObject = Instantiate(characterPrefab, transform, false);
-                characterObject.name = "KayKitCharacter";
-                character = characterObject.transform;
-                ScaleCharacterToPlayer(characterObject);
-                ConvertCharacterMaterials(characterObject.GetComponentsInChildren<Renderer>(true));
+                prefab = Resources.Load<GameObject>("StickModel/axing_stick 2");
+            }
+
+            if (prefab != null)
+            {
+                GameObject axingObject = Instantiate(prefab, transform, false);
+                axingObject.name = "AxingStickCharacter";
+                axingObject.transform.localPosition = axingLocalPosition;
+                axingObject.transform.localEulerAngles = axingLocalEulerAngles;
+                axingObject.transform.localScale = axingLocalScale;
+                axing = axingObject.transform;
             }
         }
 
-        if (character != null)
+        if (axing != null)
         {
-            Transform oldCone = transform.Find("ConeBody");
-            if (oldCone != null)
-            {
-                Destroy(oldCone.gameObject);
-            }
-            Transform oldHead = transform.Find("RoundHead");
-            if (oldHead != null)
-            {
-                Destroy(oldHead.gameObject);
-            }
-            SetupCharacterAnimation(character.gameObject);
+            DestroyOldFallbackModels();
+            SetupCharacterAnimation(axing.gameObject);
             return;
         }
 
+        CreateFallbackModel();
+    }
+
+    private void DestroyOldFallbackModels()
+    {
+        Transform oldCone = transform.Find("ConeBody");
+        if (oldCone != null)
+        {
+            Destroy(oldCone.gameObject);
+        }
+        Transform oldHead = transform.Find("RoundHead");
+        if (oldHead != null)
+        {
+            Destroy(oldHead.gameObject);
+        }
+        Transform kayKit = transform.Find("KayKitCharacter");
+        if (kayKit != null)
+        {
+            Destroy(kayKit.gameObject);
+        }
+    }
+
+    private void CreateFallbackModel()
+    {
         if (transform.Find("ConeBody") != null)
         {
             return;
@@ -803,66 +821,59 @@ public class PlayerManger : MonoBehaviour
 
     private void SetupCharacterAnimation(GameObject character)
     {
-        if (characterAnimationGraph.IsValid())
+        characterAnimator = character.GetComponent<Animator>();
+        if (characterAnimator == null)
         {
-            characterAnimationGraph.Destroy();
+            characterAnimator = character.GetComponentInChildren<Animator>();
         }
 
-        Animator animator = character.GetComponent<Animator>();
-        if (animator == null)
+        if (characterAnimator == null)
         {
-            animator = character.AddComponent<Animator>();
-        }
-
-        Avatar mediumAvatar = Resources.Load<Avatar>("KayKit/Rig_Medium_Avatar");
-        AnimationClip idleClip = Resources.Load<AnimationClip>("KayKit/Animations/Idle_A");
-        AnimationClip walkingClip = Resources.Load<AnimationClip>("KayKit/Animations/Walking_A");
-        AnimationClip choppingClip = Resources.Load<AnimationClip>("KayKit/Animations/Chopping");
-        if (mediumAvatar == null || idleClip == null || walkingClip == null || choppingClip == null)
-        {
-            Debug.LogWarning("KayKit Medium avatar or animation clips could not be loaded.", this);
+            Debug.LogWarning("Axing Stick animator could not be found.", this);
             return;
         }
 
-        animator.avatar = mediumAvatar;
-        animator.applyRootMotion = false;
-
-        characterAnimationGraph = PlayableGraph.Create($"PlayerAnimation_{name}");
-        characterAnimationGraph.SetTimeUpdateMode(DirectorUpdateMode.GameTime);
-        characterAnimationMixer = AnimationMixerPlayable.Create(characterAnimationGraph, 3);
-        characterAnimationMixer.ConnectInput(0, AnimationClipPlayable.Create(characterAnimationGraph, idleClip), 0);
-        characterAnimationMixer.ConnectInput(1, AnimationClipPlayable.Create(characterAnimationGraph, walkingClip), 0);
-        characterAnimationMixer.ConnectInput(2, AnimationClipPlayable.Create(characterAnimationGraph, choppingClip), 0);
-        characterAnimationMixer.SetInputWeight(0, 1f);
-        characterAnimationMixer.SetInputWeight(1, 0f);
-        characterAnimationMixer.SetInputWeight(2, 0f);
-
-        AnimationPlayableOutput output = AnimationPlayableOutput.Create(characterAnimationGraph, "Character", animator);
-        output.SetSourcePlayable(characterAnimationMixer);
-        characterAnimationGraph.Play();
-        idleAnimationWeight = 1f;
-        walkingAnimationWeight = 0f;
-        choppingAnimationWeight = 0f;
+        characterAnimator.applyRootMotion = false;
+        UpdateCharacterAnimation();
     }
 
     private void UpdateCharacterAnimation()
     {
-        if (!characterAnimationGraph.IsValid())
+        if (characterAnimator == null)
         {
             return;
         }
 
-        float idleTarget = isChopping || IsMoving ? 0f : 1f;
-        float walkingTarget = !isChopping && IsMoving ? 1f : 0f;
-        float choppingTarget = isChopping ? 1f : 0f;
-        float blendSpeed = Time.deltaTime * 8f;
-        idleAnimationWeight = Mathf.MoveTowards(idleAnimationWeight, idleTarget, blendSpeed);
-        walkingAnimationWeight = Mathf.MoveTowards(walkingAnimationWeight, walkingTarget, blendSpeed);
-        choppingAnimationWeight = Mathf.MoveTowards(choppingAnimationWeight, choppingTarget, blendSpeed);
+        int targetStatus;
+        if (isChopping)
+        {
+            targetStatus = 2;
+        }
+        else if (IsMoving)
+        {
+            targetStatus = 1;
+        }
+        else
+        {
+            targetStatus = 0;
+        }
 
-        characterAnimationMixer.SetInputWeight(0, idleAnimationWeight);
-        characterAnimationMixer.SetInputWeight(1, walkingAnimationWeight);
-        characterAnimationMixer.SetInputWeight(2, choppingAnimationWeight);
+        if (HasIntegerParameter(characterAnimator, "status"))
+        {
+            characterAnimator.SetInteger("status", targetStatus);
+        }
+    }
+
+    private static bool HasIntegerParameter(Animator animator, string parameterName)
+    {
+        foreach (AnimatorControllerParameter parameter in animator.parameters)
+        {
+            if (parameter.name == parameterName && parameter.type == AnimatorControllerParameterType.Int)
+            {
+                return true;
+            }
+        }
+        return false;
     }
 
     private static Material CreateMaterial(Shader shader, Color color)
