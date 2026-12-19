@@ -130,3 +130,23 @@ git diff -- Assets/PlayerManger.cs Assets/GameManager2.cs Assets/PlayerUpgrades.
 - 計畫規則提交：`d3e8e9f`（`docs: add Axing Stick implementation plan and handoff`）
 - 已完成：工作流規則已寫入完整計畫與接手紀錄；分支與 remote tracking 已確認一致。
 - 下一步：執行 Phase 1 的資產與工作目錄基線檢查，只讀比對 Axing Prefab、Controller、clip 與 nested Axe GUID，不修改資產或場景。
+
+## Phase 1 基線結果
+
+- local HEAD 珽在已前進到計畫提交；目前分支是 `LLM_version`，比 `origin/LLM_version` 提前 2 個本地提交。
+- 相關玩家／Axing／場景 diff 在目前基線中未回報內容；只有 `Logs/` 有既有修改與未追蹤檔案，且不得混入本任務提交。
+- 全專案讀取不到巢狀 Axe source GUID `58ff9614239dedc40bfb5eecc596d16f`，因此目前不能確認任何候選 Prefab 內可解析的 `Axe_v1` source Prefab。
+- `PlayerManger.cs` 的動作邏輯已確認：`TryStartChopping()` 設定砍樹，`UpdateChopping()` 結束砍樹，`Update()` 在砍樹時仍呼叫動畫更新。
+- Axing Controller 的整數參數是 `status`：`0=Idle`、`1=Run`、`2=Chopping` 的結構已由轉場條件與預設值確認。
+- 正式 Prefab 尚未選定；下一步是實作前再比較 Prefab 根名稱、local transform、Animator 與 Root Motion，但不修改資產。
+
+## 最新實作進度
+
+- 分支：`LLM_version`
+- 最新實作提交：`cb1ab51`（`feat: add Axing Stick visual to player`）
+- 已完成：`PlayerManger.cs` 改為優先載入 `Resources/StickModel/axing_stick 2.prefab`，並建立名為 `AxingStickCharacter` 的子物件。
+- 已完成：移除 `PlayerManger` 的 KayKit PlayableGraph 動畫權重控制；改由 `Animator.SetInteger("status", ...)` 驅動。
+- 狀態對應：砍樹 `2`、移動 `1`、閒置 `0`；Animator Root Motion 設為關閉。
+- 編譯驗證：Unity Pipeline `script recompile --wait` 成功，`compilationFailed=false`，沒有編譯錯誤。
+- 尚未驗證：Player Prefab 是否自動複製 Axing 子物件、多世界與額外玩家複製、Play Mode 動畫與位移。
+- 下一步：先驗證場景內現有玩家是否已自動取得 Axing 子物件，再檢查多世界／額外玩家複製與場景保存狀態。

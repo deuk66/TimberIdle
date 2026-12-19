@@ -61,3 +61,12 @@
 - `[pending]` Phase 1 資產與工作目錄基線檢查。
 - `[pending]` Phase 2 `PlayerManger` 最小替換。
 - `[pending]` Phase 3 編譯與 Play Mode 驗證。
+
+**Progress update**
+
+- `[completed]` Phase 1 Git／資產基線與 nested Axe source 查核。
+- `[completed]` 已確認 Axing 資產候選中的 `Axe_v1` source reference 位於 Resources Prefab；正式執行優先載入該 Prefab。
+- `[completed]` `PlayerManger.cs` 最小 Axing 視覺整合已提交為 `cb1ab51`。
+- `[completed]` Unity 編譯驗證成功，沒有新增編譯錯誤。
+- `[pending]` 驗證額外玩家與多世界複製後只產生一個 Axing 視覺模型。
+- `[pending]` Play Mode 驗證 Idle／Run／Chopping、砍樹中斷、根位移與房屋隱藏。
